@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-20 05:51\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 16:53\n"
 "Last-Translator: \n"
 "Language-Team: Thai\n"
 "Language: th_TH\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -218,6 +218,9 @@ msgstr "หลังจากที่ธุรกรรมการระดม
 msgid "The funding transaction has been detected."
 msgstr "ตรวจพบธุรกรรมการโอนเงินแล้ว"
 
+msgid "Your claiming transaction will be broadcast when the funding transaction is confirmed."
+msgstr "รายการธุรกรรมการขอรับเงินของคุณจะถูกเผยแพร่เมื่อธุรกรรมการโอนเงินได้รับการยืนยันแล้ว"
+
 msgid "If you go offline before broadcasting the claiming transaction and let the swap time out, you will not get back the already pre-paid mining fees."
 msgstr "หากคุณออฟไลน์ก่อนที่จะประกาศธุรกรรมการเรียกร้อง และปล่อยให้การแลกเปลี่ยนหมดเวลา คุณจะไม่ได้รับค่าธรรมเนียมการขุดที่ชำระล่วงหน้าไปแล้วคืน"
 
@@ -419,6 +422,9 @@ msgstr "ไม่สามารถแก้ไขที่อยู่ได้
 msgid "Could not resolve LNURL"
 msgstr "ไม่สามารถแก้ไข LNURL ได้"
 
+msgid "Could not resolve"
+msgstr "ไม่สามารถแก้ไขได้"
+
 msgid "Failed to create payment request for withdrawal: {}"
 msgstr "ไม่สามารถสร้างคำขอชำระเงินสำหรับการถอนเงินได้: {}"
 
@@ -470,8 +476,14 @@ msgstr "คุณออฟไลน์อยู่"
 msgid "Confirm Lightning swap?"
 msgstr "ยืนยันการแลกเปลี่ยน Lightning หรือไม่?"
 
+msgid "Invalid transaction"
+msgstr "ธุรกรรมไม่ถูกต้อง"
+
 msgid "removed"
 msgstr "ลบออก"
+
+msgid "Transaction not found"
+msgstr "ไม่พบธุรกรรม"
 
 msgid "Are you sure you want to remove this transaction?"
 msgstr "คุณแน่ใจหรือไม่ว่าต้องการลบรายการธุรกรรมนี้?"
@@ -576,7 +588,7 @@ msgid "Plugins"
 msgstr "ส่วนขยาย"
 
 msgid "Network"
-msgstr "เน็ตเวิร์ก"
+msgstr "เครือข่าย"
 
 msgid "Lightning Network"
 msgstr "เครือข่ายสายฟ้า"
@@ -666,7 +678,7 @@ msgid "Label"
 msgstr "ป้าย"
 
 msgid "Balance"
-msgstr "Balance"
+msgstr "ยอดคงเหลือ"
 
 msgid "Tx"
 msgstr "รายการธุรกรรม"
@@ -726,7 +738,7 @@ msgid "Unconfirmed"
 msgstr "ไม่ได้รับการยืนยัน"
 
 msgid "On-chain"
-msgstr "บน-โซ๋"
+msgstr "บน-โซ่"
 
 msgid "Lightning"
 msgstr "สายฟ้า"
@@ -742,6 +754,9 @@ msgstr "การกู้คืน BIP39"
 
 msgid "Scanning common paths for existing accounts..."
 msgstr "กำลังสแกนเส้นทางทั่วไปสำหรับบัญชีที่มีอยู่..."
+
+msgid "No existing accounts found."
+msgstr "ไม่พบบัญชีที่มีอยู่"
 
 msgid "Choose an account to restore."
 msgstr "เลือกบัญชีที่จะกู้คืน"
@@ -1008,10 +1023,13 @@ msgid "To somewhat protect your privacy, Electrum tries to create change with si
 msgstr "เพื่อเป็นการปกป้องความเป็นส่วนตัวของคุณในระดับหนึ่ง Electrum พยายามสร้างการเปลี่ยนแปลงด้วยความแม่นยำในระดับเดียวกับผลลัพธ์อื่นๆ"
 
 msgid "At most 100 satoshis might be lost due to this rounding."
-msgstr "อาจเสียไปอย่างมากที่สุด 100 satoshi เนื่องจากการปัดเศษนี้"
+msgstr "อาจเสียไปอย่างมากที่สุด 100 แส็ต เนื่องจากการปัดเศษนี้"
 
 msgid "You can disable this setting in '{}'."
 msgstr "คุณสามารถปิดใช้งานการตั้งค่านี้ได้ใน '{}'"
+
+msgid "Preferences"
+msgstr "การตั้งค่า"
 
 msgid "Also, dust is not kept as change, but added to the fee."
 msgstr "นอกจากนี้ ฝุ่นจะไม่ถูกเก็บไว้เป็นเงินทอน แต่จะถูกบวกเพิ่มเข้าไปในค่าธรรมเนียม"
@@ -1023,7 +1041,7 @@ msgid "Fee rounding"
 msgstr "การปัดเศษค่าธรรมเนียม"
 
 msgid "Onchain Transaction"
-msgstr "ธุรกรรมบนโซ่"
+msgstr "ธุรกรรมคำอธิบายคำขอชำระเงิน"
 
 msgid "Submarine Payment"
 msgstr "การชำระเงินเรือดำน้ำ"
@@ -1035,7 +1053,7 @@ msgid "Submarine Payments don't support 'Max' value spends."
 msgstr "ระบบการชำระเงินผ่านเรือดำน้ำไม่รองรับการกำหนดวงเงินใช้จ่ายสูงสุด"
 
 msgid "Additional {} satoshis are going to be added."
-msgstr "จะมีการเพิ่ม {} ซาโตชิเพิ่มเติม"
+msgstr "จะมีการเพิ่ม {} แส็ตเพิ่มเติม"
 
 msgid "Preview"
 msgstr "ตัวอย่าง"
@@ -1067,7 +1085,7 @@ msgstr "ใช้ที่อยู่การเปลี่ยนแปลง
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "ในบางกรณี อาจใช้ที่อยู่สำหรับเงินทอนได้มากถึง 3 ที่อยู่ เพื่อแบ่งเงินทอนจำนวนมากออกเป็นส่วนๆ และปกปิดที่อยู่ของผู้รับ"
 
-msgid "This may result in higher transactions fees."
+msgid "This may result in higher transaction fees."
 msgstr "อาจส่งผลให้ค่าธรรมเนียมการทำธุรกรรมสูงขึ้น"
 
 msgid "Tools"
@@ -1199,17 +1217,86 @@ msgstr "ผู้ส่งสามารถกำหนดค่าธรรม
 msgid "A suggested fee is automatically added to this field. You may override it. The suggested fee increases with the size of the transaction."
 msgstr "ระบบจะเพิ่มค่าธรรมเนียมที่แนะนำลงในช่องนี้โดยอัตโนมัติ คุณสามารถแก้ไขได้ ค่าธรรมเนียมที่แนะนำจะเพิ่มขึ้นตามขนาดของธุรกรรม"
 
+msgid "Mining Fee"
+msgstr "ค่าธรรมเนียมการขุด"
+
+msgid "Fee policy"
+msgstr "นโยบายค่าธรรมเนียม"
+
+msgid "Additional fees"
+msgstr "ค่าธรรมเนียมเพิ่มเติม"
+
+msgid "Do not paste code here that you don't understand. Executing the wrong code could lead to your coins being irreversibly lost."
+msgstr "อย่าวางโค้ดที่คุณไม่เข้าใจลงในช่องนี้ การรันโค้ดผิดอาจทำให้เหรียญของคุณสูญหายอย่างถาวร"
+
 msgid "Click here to hide this message."
 msgstr "คลิกที่นี่เพื่อซ่อนข้อความนี้"
+
+msgid "Name"
+msgstr "ชื่อ"
 
 msgid "Copy {}"
 msgstr "คัดลอก {}"
 
+msgid "Pay to"
+msgstr "ชำระเงินที่"
+
+msgid "&New contact"
+msgstr "&ผู้ติดต่อใหม่"
+
+msgid "Import"
+msgstr "นำเข้า"
+
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid "An Error Occurred"
+msgstr "เกิดข้อผิดพลาด"
+
+msgid "Show report contents"
+msgstr "แสดงเนื้อหารายงาน"
+
+msgid "Send Bug Report"
+msgstr "ส่งรายงานข้อผิดพลาด"
+
+msgid "Not Now"
+msgstr "ไม่ใช่ตอนนี้"
+
 msgid "Crash report"
 msgstr "รายงานความผิดพลาด"
 
+msgid "Sending crash report..."
+msgstr "กำลังส่งรายงานข้อผิดพลาด..."
+
+msgid "Report contents"
+msgstr "รายงานเนื้อหา"
+
+msgid "Feerate: the fee slider uses static feerate values"
+msgstr "อัตราค่าธรรมเนียม: แถบเลื่อนค่าธรรมเนียมใช้ค่าอัตราค่าธรรมเนียมคงที่"
+
+msgid "ETA: fee rate is based on average confirmation time estimates"
+msgstr "ETA: อัตราค่าธรรมเนียมคำนวณจากเวลายืนยันโดยเฉลี่ย"
+
+msgid "Mempool based: fee rate is targeting a depth in the memory pool"
+msgstr "ค่าธรรมเนียมแบบอิงตามเมมพูล: อัตราค่าธรรมเนียมจะกำหนดเป้าหมายที่ระดับความลึกในเมมพูล"
+
+msgid ""
+"This transaction is only available on your local machine.\n"
+"The currently connected server does not know about it.\n"
+"You can either broadcast it now, or simply remove it."
+msgstr "ธุรกรรมนี้ใช้งานได้เฉพาะบนเครื่องของคุณเท่านั้น เซิร์ฟเวอร์ที่เชื่อมต่ออยู่ขณะนี้ไม่ทราบเกี่ยวกับธุรกรรมนี้ คุณสามารถประกาศธุรกรรมนี้ได้ทันที หรือลบออกก็ได้"
+
 msgid " confirmation"
 msgstr "การยืนยัน"
+
+msgid "{} transactions"
+msgstr "{} ธุรกรรม"
+
+msgid "Value"
+msgstr "ค่า"
+
+msgid "Acquisition price"
+msgstr "ราคาซื้อกิจการ"
 
 msgid "Capital Gains"
 msgstr "กำไรจากทุน"
@@ -1217,8 +1304,50 @@ msgstr "กำไรจากทุน"
 msgid "Date"
 msgstr "วันที่"
 
+msgid "Description"
+msgstr "คำอธิบาย"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
 msgid "Custom"
 msgstr "กำหนดเอง"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "From"
+msgstr "จาก"
+
+msgid "To"
+msgstr "ถึง"
+
+msgid "Filter by Date"
+msgstr "กรองตามวันที่"
+
+msgid "Show Fiat Values"
+msgstr "แสดงค่าเฟียต"
+
+msgid "&Summary"
+msgstr "&สรุป"
+
+msgid "&Plot"
+msgstr "&โครงเรื่อง"
+
+msgid "&Export"
+msgstr "&ส่งออก"
+
+msgid "Select date"
+msgstr "เลือกวันที่"
+
+msgid "Enable fiat exchange rate with history."
+msgstr "เปิดใช้งานอัตราแลกเปลี่ยนเงินเฟียตพร้อมประวัติการเปลี่ยนแปลง"
+
+msgid "Nothing to summarize."
+msgstr "ไม่มีอะไรจะสรุป"
+
+msgid "Summary"
+msgstr "สรุป"
 
 msgid "Begin"
 msgstr "เริ่มต้น"
@@ -1232,17 +1361,68 @@ msgstr "จำนวน BTC คงเหลือ"
 msgid "BTC Fiat price"
 msgstr "ราคา BTC"
 
+msgid "Fiat balance"
+msgstr "ยอดคงเหลือของเฟียต"
+
+msgid "Unrealized capital gains"
+msgstr "กำไรจากส่วนต่างราคาที่ยังไม่เกิดขึ้นจริง"
+
 msgid "BTC incoming"
 msgstr "รับ BTC"
+
+msgid "Fiat incoming"
+msgstr "เฟียตซึ่งจะมาถึง"
 
 msgid "BTC outgoing"
 msgstr "ส่ง BTC"
 
+msgid "Fiat outgoing"
+msgstr "เฟียตซึ่งจะออกไป"
+
+msgid "Realized capital gains"
+msgstr "กำไรจากส่วนทุนที่รับรู้แล้ว"
+
 msgid "Cash flow"
 msgstr "กระแสเงินสด"
 
+msgid "This feature requires the 'matplotlib' Python library which is not included in Electrum by default."
+msgstr "ฟังก์ชันนี้ต้องการไลบรารี Python 'matplotlib' ซึ่งไม่ได้รวมอยู่ใน Electrum โดยค่าเริ่มต้น"
+
+msgid "If you run Electrum from source you can install matplotlib to use this feature."
+msgstr "หากคุณรัน Electrum จากซอร์สโค้ด คุณสามารถติดตั้ง matplotlib เพื่อใช้คุณสมบัตินี้ได้"
+
+msgid "It is not possible to install matplotlib inside the binary executables (e.g. AppImage or Windows installation)."
+msgstr "ไม่สามารถติดตั้ง matplotlib ภายในไฟล์ปฏิบัติการแบบไบนารี (เช่น การติดตั้งผ่าน AppImage หรือ Windows) ได้"
+
 msgid "Copy"
 msgstr "คัดลอก"
+
+msgid "Payment Hash"
+msgstr "แฮชการชำระเงิน"
+
+msgid "Preimage"
+msgstr "พรีอิมเมจ"
+
+msgid "View log"
+msgstr "ดูบันทึก"
+
+msgid "Remove"
+msgstr "ลบออก"
+
+msgid "Transaction ID"
+msgstr "รหัสธุรกรรม"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "{}"
+msgstr "{}"
+
+msgid "View Channel"
+msgstr "ดูช่องทาง"
+
+msgid "Increase fee"
+msgstr "เพิ่มค่าธรรมเนียม"
 
 msgid "Child pays for parent"
 msgstr "Child Pays for Parent"
@@ -1250,14 +1430,98 @@ msgstr "Child Pays for Parent"
 msgid "Cancel (double-spend)"
 msgstr "ยกเลิก (มีการทำธุรกรรมซ้ำ)"
 
+msgid "View invoice"
+msgstr "ดูใบแจ้งหนี้"
+
+msgid "Related invoices"
+msgstr "ใบแจ้งหนี้ที่เกี่ยวข้อง"
+
+msgid "Please confirm"
+msgstr "โปรดยืนยัน"
+
+msgid "Export History"
+msgstr "ส่งออกประวัติ"
+
+msgid "Select file to export your wallet transactions to"
+msgstr "เลือกไฟล์เพื่อส่งออกรายการธุรกรรมกระเป๋าเงินของคุณ"
+
+msgid "Electrum was unable to produce a transaction export."
+msgstr "Electrum ไม่สามารถสร้างการส่งออกธุรกรรมได้"
+
+msgid "Unable to export history"
+msgstr "ไม่สามารถส่งออกประวัติได้"
+
+msgid "Your wallet history has been successfully exported."
+msgstr "ประวัติการใช้งานกระเป๋าเงินของคุณถูกส่งออกเรียบร้อยแล้ว"
+
+msgid "Unknown"
+msgstr "ไม่มีชื่อ"
+
 msgid "Batch pay invoices"
 msgstr "ใบแจ้งหนี้แบบจ่ายเป็นชุด"
+
+msgid "Delete invoices"
+msgstr "ลบใบแจ้งหนี้"
+
+msgid "Pay"
+msgstr "จ่าย"
+
+msgid "Retry"
+msgstr "ลองอีกครั้ง"
+
+msgid "Payment log"
+msgstr "รายการบันทึกชำระเงิน"
+
+msgid "Hops"
+msgstr "ฮอปส์"
+
+msgid "Message"
+msgstr "ข้อความม"
+
+msgid "Lightning gossip not active."
+msgstr "แอป Lightning gossip ไม่ทำงาน"
+
+msgid "{} nodes"
+msgstr "{} โหนด"
+
+msgid "{} channels"
+msgstr "{} ช่อง"
 
 msgid "Connected to {} peers"
 msgstr "เชื่อมต่อกับ {} เพียร์"
 
+msgid "Requesting {} channels..."
+msgstr "กำลังร้องขอ {} ช่องสัญญาณ..."
+
+msgid "Lightning Payment"
+msgstr "การจ่ายสายฟ้า"
+
+msgid "Fee: {}"
+msgstr "ค่าธรรมเนียม: {}"
+
+msgid "Description:"
+msgstr "คำอธิบาย:"
+
+msgid "Lightning Invoice"
+msgstr "ใบแจ้งหนี้"
+
+msgid "Raw"
+msgstr "ดิบ"
+
 msgid "Block height"
 msgstr "เลขที่บล็อค"
+
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Send"
+msgstr "ส่ง"
+
+msgid "Receive"
+msgstr "รับ"
+
+msgid "&Addresses"
+msgstr "&ที่อยู่"
 
 msgid "Co&ins"
 msgstr "Co&ins"
@@ -1268,20 +1532,203 @@ msgstr "Con&tacts"
 msgid "Con&sole"
 msgstr "Con&sole"
 
+msgid "&Notes"
+msgstr "&หมายเหตุ"
+
 msgid "Enable update check"
 msgstr "เปิดใช้งานอัพเดทเช็ค"
+
+msgid "For security reasons we advise that you always use the latest version of Electrum."
+msgstr "เพื่อความปลอดภัย เราขอแนะนำให้คุณใช้ Electrum เวอร์ชันล่าสุดเสมอ"
+
+msgid "Would you like to be notified when there is a newer version of Electrum available?"
+msgstr "คุณต้องการรับการแจ้งเตือนเมื่อมี Electrum เวอร์ชันใหม่กว่าออกมาหรือไม่?"
+
+msgid "Update to Electrum {} is available"
+msgstr "การอัปเดต Electrum {} พร้อมใช้งานแล้ว"
+
+msgid "Your wallet is locked."
+msgstr "กระเป๋าเงินของคุณถูกล็อกอยู่"
+
+msgid "If you unlock it, its password will not be required to sign transactions."
+msgstr "หากคุณปลดล็อกแล้ว คุณจะไม่จำเป็นต้องใช้รหัสผ่านในการลงนามธุรกรรมอีกต่อไป"
+
+msgid "Enter your password to unlock your wallet:"
+msgstr "ป้อนรหัสผ่านของคุณเพื่อปลดล็อกกระเป๋าเงินดิจิทัล:"
+
+msgid "Lock"
+msgstr "ล็อค"
+
+msgid "Unlock"
+msgstr "ปลดล็อก"
+
+msgid "Your wallet is unlocked."
+msgstr "กระเป๋าเงินของคุณถูกปลดล็อกแล้ว"
+
+msgid "Its password will not be required to sign transactions."
+msgstr "ไม่จำเป็นต้องใช้รหัสผ่านในการลงนามธุรกรรม"
+
+msgid "Its password will be required to sign transactions."
+msgstr "จะต้องใช้รหัสผ่านนี้ในการลงนามธุรกรรม"
+
+msgid "Your password is needed to sign the following transactions:"
+msgstr "คุณต้องใช้รหัสผ่านเพื่อลงนามในธุรกรรมต่อไปนี้:"
+
+msgid "watching only"
+msgstr "ดูเท่านั้น"
+
+msgid "This wallet is watching-only."
+msgstr "กระเป๋าเงินดิจิทัลนี้อยู่ในโหมดรับชมอย่างเดียว"
+
+msgid "This means you will not be able to spend Bitcoins with it."
+msgstr "หมายความว่าคุณจะไม่สามารถใช้บัตรนี้จ่ายบิตคอยน์ได้"
+
+msgid "Make sure you own the seed phrase or the private keys, before you request Bitcoins to be sent to this wallet."
+msgstr "โปรดตรวจสอบให้แน่ใจว่าคุณเป็นเจ้าของวลีรหัสลับหรือรหัสส่วนตัว ก่อนที่จะขอให้ส่งบิตคอยน์ไปยังกระเป๋าเงินนี้"
+
+msgid "Watch-only wallet"
+msgstr "กระเป๋าเงินสำหรับดูเท่านั้น"
+
+msgid "You are in testnet mode."
+msgstr "คุณกำลังอยู่ในโหมดเครือข่ายทดสอบ"
+
+msgid "Testnet coins are worthless."
+msgstr "เหรียญในเครือข่ายทดสอบนั้นไม่มีค่าอะไรเลย"
+
+msgid "Testnet is separate from the main Bitcoin network. It is used for testing."
+msgstr "เครือข่ายทดสอบแยกต่างหากจากเครือข่ายบิตคอยน์หลัก ใช้สำหรับการทดสอบ"
+
+msgid "Don't show this again."
+msgstr "อย่าแสดงสิ่งนี้อีก"
+
+msgid "Testnet"
+msgstr "เครือข่ายทดสอบ"
+
+msgid "File Backup"
+msgstr "สำรองเอกสาร"
 
 msgid "Backup directory"
 msgstr "ไดเรกทอรีสำรอง"
 
+msgid "Please select a backup directory"
+msgstr "โปรดเลือกแฟ้มสำรองข้อมูล"
+
+msgid "Note that lightning channels will be converted to channel backups."
+msgstr "โปรดทราบว่าช่องสัญญาณสายฟ้าจะถูกแปลงเป็นช่องสัญญาณสำรอง"
+
+msgid "You cannot use channel backups to perform lightning payments."
+msgstr "คุณไม่สามารถใช้การสำรองข้อมูลช่องทางเพื่อทำการชำระเงินผ่านสายฟ้าได้"
+
+msgid "Channel backups can only be used to request your channels to be closed."
+msgstr "การสำรองข้อมูลช่องสามารถใช้เพื่อขอปิดช่องของคุณเท่านั้น"
+
+msgid "You need to configure a backup directory in your preferences"
+msgstr "คุณต้องกำหนดค่าไดเร็กทอรีสำรองข้อมูลในการตั้งค่าของคุณ"
+
 msgid "Backup not configured"
 msgstr "ไม่ได้ตั้งค่าการสำรองข้อมูล"
+
+msgid "Electrum was unable to copy your wallet file to the specified location."
+msgstr "อิเล็กตรัมไม่สามารถคัดลอกไฟล์กระเป๋าเงินของคุณไปยังตำแหน่งที่ระบุได้"
+
+msgid "Unable to create backup"
+msgstr "ไม่สามารถสร้างไฟล์สำรองข้อมูลได้"
+
+msgid "A copy of your wallet file was created in"
+msgstr "ไฟล์กระเป๋าเงินของคุณได้รับการสร้างสำเนาแล้วใน"
+
+msgid "Wallet backup created"
+msgstr "สร้างข้อมูลสำรองกระเป๋าแล้ว"
+
+msgid "&File"
+msgstr "&เอกสาร"
+
+msgid "&Recently open"
+msgstr "&เพิ่งเปิดใหม่เมื่อเร็ว ๆ นี้"
+
+msgid "&Open"
+msgstr "&เปิด"
+
+msgid "&New/Restore"
+msgstr "&ใหม่/กู้คืน"
 
 msgid "&Save backup"
 msgstr "บันทึกข้อมูลสำรอง"
 
+msgid "&Wallet"
+msgstr "&กระเป๋า"
+
+msgid "&Information"
+msgstr "&ข้อมูล"
+
+msgid "&Password"
+msgstr "&รหัสผ่าน"
+
+msgid "&Unlock"
+msgstr "&ปลดล็อก"
+
+msgid "&Seed"
+msgstr "&เมล็ดพันธุ์"
+
+msgid "&Private keys"
+msgstr "&กุญแจส่วนตัว"
+
+msgid "&Sweep"
+msgstr "&กวาด"
+
+msgid "&Import"
+msgstr "&นำเข้า"
+
+msgid "Import addresses"
+msgstr "&นำเข้าที่อยู่"
+
+msgid "&Labels"
+msgstr "&ป้าย"
+
+msgid "Find"
+msgstr "ค้นหา"
+
+msgid "&View"
+msgstr "&ดู"
+
+msgid "&Tools"
+msgstr "&เครื่องมือ"
+
+msgid "Electrum preferences"
+msgstr "การตั้งค่าอิเล็กตรัม"
+
+msgid "&Network"
+msgstr "&เครือข่าย"
+
+msgid "&Plugins"
+msgstr "&ส่วนขยาย"
+
+msgid "&Sign/verify message"
+msgstr "&ลงชื่อ/ยืนยันข้อความ"
+
+msgid "&Encrypt/decrypt message"
+msgstr "&เข้ารหัส/ถอดรหัสข้อความ"
+
+msgid "&Load transaction"
+msgstr "&โหลดธุรกรรม"
+
+msgid "&From file"
+msgstr "&จากเอกสาร"
+
+msgid "&From text"
+msgstr "&จาก"
+
+msgid "&From the blockchain"
+msgstr "&จากข้อความ"
+
 msgid "&From QR code"
 msgstr "&จากคิวอาร์โค้ด"
+
+msgid "&Help"
+msgstr "&ช่วยเหลือ"
+
+msgid "&About"
+msgstr "&เกี่ยวกับ"
 
 msgid "&Check for updates"
 msgstr "Check for Updates"
@@ -1306,6 +1753,9 @@ msgstr "ต้องการสร้างแชนแนลแรกของ
 
 msgid "QR code"
 msgstr "คิวอาร์โค้ด"
+
+msgid "Sign/verify Message"
+msgstr "ลงชื่อ/ยืนยันข้อความ"
 
 msgid "Encrypt/decrypt Message"
 msgstr "ข้อความ เข้ารหัส/ถอดรหัส"
@@ -1333,6 +1783,9 @@ msgstr "CPFP คือธุรกรรมที่ส่งผลลัพธ�
 
 msgid "Certificate mismatch"
 msgstr "ใบรับรองไม่ถูกต้อง"
+
+msgid "Server"
+msgstr "แม่ข่าย"
 
 msgid "Proxy"
 msgstr "พร็อกซี"
@@ -1415,6 +1868,9 @@ msgstr "ค่าธรรมเนียมเพิ่มเติม"
 msgid "Cancel transaction"
 msgstr "ยกเลิกธุรกรรม"
 
+msgid "Onchain"
+msgstr "บนโซ่"
+
 msgid "BIP39 seed"
 msgstr "เมล็ดพันธุ์ BIP39"
 
@@ -1427,6 +1883,9 @@ msgstr "เมล็ดพันธุ์ BIP39 ไม่มีหมายเ�
 msgid "2fa fee: {} (for the next batch of transactions)"
 msgstr "ค่าธรรมเนียม 2fa: {} (สำหรับธุรกรรมชุดถัดไป)"
 
+msgid "Amount must be between {} and {} sat."
+msgstr "จำนวนเงินต้องอยู่ระหว่าง {} และ {} แส็ต."
+
 msgid "Bitcoin Address is None"
 msgstr "ไม่มีที่อยู่ Bitcoin"
 
@@ -1438,6 +1897,9 @@ msgstr "หน่วยฐาน"
 
 msgid "Custom URL"
 msgstr "URL ที่กำหนดเอง"
+
+msgid "Fiat currency"
+msgstr "สกุลเงินเฟียต"
 
 msgid "Change Address"
 msgstr "เปลี่ยนที่อยู่แอดเดรส"
@@ -1459,6 +1921,9 @@ msgstr "วันที่: {}"
 
 msgid "At block height: {}"
 msgstr "ที่ความสูงบล็อก: {}"
+
+msgid "Add transaction to history, without broadcasting it"
+msgstr "เพิ่มรายการธุรกรรมลงในประวัติ โดยไม่ต้องเผยแพร่ออกไป"
 
 msgid "Current version: {}"
 msgstr "เวอร์ชั่นปัจจุบัน: {}"
@@ -1529,14 +1994,29 @@ msgstr "รายชื่อผู้ติดต่อ"
 msgid "Banner"
 msgstr "แบนเนอร์"
 
+msgid "[Onchain]"
+msgstr "[บนโซ่]"
+
 msgid "Default"
 msgstr "ค่าเริ่มต้น"
 
 msgid "Consider trying to connect to a different server, or updating Electrum."
 msgstr "ลองเชื่อมต่อกับเซิร์ฟเวอร์อื่น หรืออัปเดต Electrum"
 
+msgid "Never"
+msgstr "ไม่เลย"
+
 msgid "10 minutes"
 msgstr "10 นาที"
+
+msgid "1 hour"
+msgstr "1 ชม."
+
+msgid "1 day"
+msgstr "1 วัน"
+
+msgid "1 week"
+msgstr "1 สัปดาห์"
 
 msgid "Address unknown for node:"
 msgstr "ไม่ทราบที่อยู่สำหรับโหนด:"
@@ -1580,18 +2060,6 @@ msgstr "ขณะนี้ยังไม่รองรับการเข้
 
 msgid "Coldcard Status"
 msgstr "สถานะ Coldcard"
-
-msgid "Enter password:"
-msgstr "ป้อนรหัสผ่าน"
-
-msgid "Create a wallet using the current seed"
-msgstr "สร้างกระเป๋าโดยใช้ Seed ที่มีอยู่"
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "เลือกวิธีเริ่มต้น Digital Bitbox ของคุณ:"
-
-msgid "Choose a backup file:"
-msgstr "เลือกไฟล์สำรอง:"
 
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "การเข้ารหัสและถอดรหัสไม่ได้ใช้งานโดย {}"
@@ -1644,6 +2112,9 @@ msgstr "เปลี่ยน PIN"
 msgid "Confirm Device Wipe"
 msgstr "ยืนยันการล้างข้อมูลอุปกรณ์"
 
+msgid "Language"
+msgstr "ภาษา"
+
 msgid "Clear the session after the specified period of inactivity.  Once a session has timed out, your PIN and passphrase (if enabled) must be re-entered to use the device."
 msgstr "ล้างเซสชันหลังจากไม่มีการใช้งานในช่วงเวลาที่กำหนด เมื่อเซสชันหมดเวลา PIN และรหัสผ่านของคุณ (หากเปิดใช้งาน) จะต้องถูกป้อนอีกครั้งเพื่อใช้อุปกรณ์"
 
@@ -1675,20 +2146,20 @@ msgstr "แผ่นสอบเทียบ"
 msgid "Calibration values:"
 msgstr "ค่าการปรับเทียบ"
 
+msgid "Complete the initialization process on your {} device"
+msgstr "ทำตามขั้นตอนการเริ่มต้นบนอุปกรณ์ {} ของคุณ"
+
 msgid "Choose on your {} device where to enter your passphrase"
 msgstr "เลือกบนอุปกรณ์ {} ของคุณที่จะป้อนรหัสผ่านของคุณ"
+
+msgid "Enter Passphrase on Device"
+msgstr "ป้อนข้อความรหัสผ่านบนอุปกรณ์"
 
 msgid "Choose Homescreen"
 msgstr "เลือกหน้าจอหลัก"
 
 msgid "Change..."
 msgstr "เปลี่ยน..."
-
-msgid "Complete the initialization process on your {} device"
-msgstr "ทำตามขั้นตอนการเริ่มต้นบนอุปกรณ์ {} ของคุณ"
-
-msgid "Enter Passphrase on Device"
-msgstr "ป้อนข้อความรหัสผ่านบนอุปกรณ์"
 
 msgid "Choose how you want to initialize your {}."
 msgstr "เลือกวิธีที่คุณต้องการเริ่มต้น {} ของคุณ."
@@ -1702,11 +2173,14 @@ msgstr "โค้ด"
 msgid "Create or restore"
 msgstr "สร้าง หรือกู้คืน"
 
+msgid "Download historical rates"
+msgstr "ดาวน์โหลดอัตราในอดีต"
+
 msgid "Color theme"
 msgstr "ธีมสี"
 
 msgid "Add thousand separators to bitcoin amounts"
-msgstr "เพิ่มตัวคั่นพันตัวในจำนวน bitcoin"
+msgstr "เพิ่มเครื่องหมายคั่นหลักพันให้กับจำนวนบิตคอยน์"
 
 msgid "Choose which online block explorer to use for functions that open a web browser"
 msgstr "เลือกว่าจะใช้ block explorer ออนไลน์ใดสำหรับฟังก์ชันที่เปิดเว็บเบราว์เซอร์"
@@ -1737,7 +2211,7 @@ msgstr "แช่แข็ง"
 
 msgctxt "AddressDetails|"
 msgid "Balance"
-msgstr "Balance"
+msgstr "ยอดคงเหลือ"
 
 msgctxt "AddressDetails|"
 msgid "Label"
@@ -1756,6 +2230,10 @@ msgid "Private key"
 msgstr "กุญแจส่วนตัว"
 
 msgctxt "AddressDetails|"
+msgid "Sign/Verify"
+msgstr "ลงชื่อ/ยืนยันข้อความ"
+
+msgctxt "AddressDetails|"
 msgid "Delete"
 msgstr "ลบ"
 
@@ -1771,13 +2249,17 @@ msgctxt "BIP39RecoveryDialog|"
 msgid "Choose an account to restore."
 msgstr "เลือกบัญชีที่จะกู้คืน"
 
+msgctxt "BIP39RecoveryDialog|"
+msgid "No existing accounts found."
+msgstr "ไม่พบบัญชีที่มีอยู่"
+
 msgctxt "BalanceDetails|"
 msgid "Lightning"
 msgstr "สายฟ้า"
 
 msgctxt "BalanceDetails|"
 msgid "On-chain"
-msgstr "บน-โซ๋"
+msgstr "บน-โซ่"
 
 msgctxt "BalanceDetails|"
 msgid "Unconfirmed"
@@ -1801,7 +2283,7 @@ msgstr "สามารถรับ"
 
 msgctxt "BalanceSummary|"
 msgid "Balance"
-msgstr "Balance"
+msgstr "ยอดคงเหลือ"
 
 msgctxt "BalanceSummary|"
 msgid "Lightning"
@@ -1809,7 +2291,7 @@ msgstr "สายฟ้า"
 
 msgctxt "BalanceSummary|"
 msgid "On-chain"
-msgstr "บน-โซ๋"
+msgstr "บน-โซ่"
 
 msgctxt "BtcField|"
 msgid "Amount"
@@ -1892,7 +2374,7 @@ msgid "In some cases, use up to 3 change addresses in order to break up large co
 msgstr "ในบางกรณี อาจใช้ที่อยู่สำหรับเงินทอนได้มากถึง 3 ที่อยู่ เพื่อแบ่งเงินทอนจำนวนมากออกเป็นส่วนๆ และปกปิดที่อยู่ของผู้รับ"
 
 msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
+msgid "This may result in higher transaction fees."
 msgstr "อาจส่งผลให้ค่าธรรมเนียมการทำธุรกรรมสูงขึ้น"
 
 msgctxt "CpfpBumpFeeDialog|"
@@ -1916,12 +2398,24 @@ msgid "To help us diagnose and fix the problem, you can send us a bug report tha
 msgstr "เพื่อช่วยเราในการวินิจฉัยและแก้ไขปัญหา, คุณสามารถส่งรายงานข้อผิดพลาดที่มีข้อมูลการแก้ไขข้อผิดพลาดที่เป็นประโยชน์มาให้เราได้:"
 
 msgctxt "ExceptionDialog|"
+msgid "Show report contents"
+msgstr "แสดงเนื้อหารายงาน"
+
+msgctxt "ExceptionDialog|"
 msgid "Please briefly describe what led to the error (optional):"
 msgstr "โปรดอธิบายสั้นๆว่าอะไรเป็นสาเหตุที่ทำให้เกิดข้อผิดพลาด (ไม่บังคับ):"
 
 msgctxt "ExceptionDialog|"
 msgid "Do you want to send this report?"
 msgstr "คุณต้องการส่งรายงานฉบับนี้หรือไม่"
+
+msgctxt "ExceptionDialog|"
+msgid "Send Bug Report"
+msgstr "ส่งรายงานข้อผิดพลาด"
+
+msgctxt "ExceptionDialog|"
+msgid "Not Now"
+msgstr "ไม่ใช่ตอนนี้"
 
 msgctxt "ExceptionDialog|"
 msgid "Error"
@@ -1963,9 +2457,25 @@ msgctxt "History|"
 msgid "Mempool"
 msgstr "สระน้ำความทรงจำ "
 
+msgctxt "History|"
+msgid "No transactions in this wallet yet"
+msgstr "ยังไม่มีรายการธุรกรรมใดๆ ในกระเป๋าเงินนี้"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Import"
+msgstr "นำเข้า"
+
+msgctxt "InvoiceDialog|"
+msgid "Lightning Invoice"
+msgstr "ใบแจ้งหนี้"
+
 msgctxt "InvoiceDialog|"
 msgid "Address"
 msgstr "ที่อยู่"
+
+msgctxt "InvoiceDialog|"
+msgid "Description"
+msgstr "คำอธิบาย"
 
 msgctxt "InvoiceDialog|"
 msgid "Payment hash"
@@ -1987,29 +2497,69 @@ msgctxt "LightningPaymentDetails|"
 msgid "Payment hash"
 msgstr "แฮชการชำระเงิน"
 
+msgctxt "LightningPaymentDetails|"
+msgid "Preimage"
+msgstr "พรีอิมเมจ"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Description"
+msgstr "คำอธิบาย"
+
 msgctxt "LnurlPayRequestDialog|"
 msgid "Amount"
 msgstr "จำนวนเงิน"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Message"
+msgstr "ข้อความม"
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Description"
+msgstr "คำอธิบาย"
 
 msgctxt "LnurlWithdrawRequestDialog|"
 msgid "Amount"
 msgstr "จำนวนเงิน"
 
+msgctxt "MessageDialog|"
+msgid "Message"
+msgstr "ข้อความม"
+
 msgctxt "NetworkOverview|"
 msgid "Network"
-msgstr "เน็ตเวิร์ก"
+msgstr "เครือข่าย"
 
 msgctxt "NetworkOverview|"
 msgid "On-chain"
-msgstr "บน-โซ๋"
+msgstr "บน-โซ่"
 
 msgctxt "NetworkOverview|"
 msgid "Status"
 msgstr "สถานะ"
 
 msgctxt "NetworkOverview|"
+msgid "Server"
+msgstr "แม่ข่าย"
+
+msgctxt "NetworkOverview|"
+msgid "Local Height:"
+msgstr "ความสูงท้องถิ่น:"
+
+msgctxt "NetworkOverview|"
+msgid "Mempool fees"
+msgstr "ค่าธรรมเนียมสระน้ำความทรงจำ"
+
+msgctxt "NetworkOverview|"
 msgid "Lightning"
 msgstr "สายฟ้า"
+
+msgctxt "NetworkOverview|"
+msgid "Trampoline"
+msgstr "แป้นกระโดด"
+
+msgctxt "NetworkOverview|"
+msgid "Channel peers:"
+msgstr "เพื่อนร่วมช่อง:"
 
 msgctxt "NetworkOverview|"
 msgid "Proxy"
@@ -2032,8 +2582,16 @@ msgid "Channel established."
 msgstr "ก่อตั้งช่องแล้ว"
 
 msgctxt "OpenWalletDialog|"
+msgid "Open Wallet"
+msgstr "เปิดกระเป๋า"
+
+msgctxt "OpenWalletDialog|"
 msgid "Password"
 msgstr "รหัสผ่าน:"
+
+msgctxt "OpenWalletDialog|"
+msgid "Unlock"
+msgstr "ปลดล็อก"
 
 msgctxt "PasswordDialog|"
 msgid "Enter Password"
@@ -2060,12 +2618,88 @@ msgid "Very Strong"
 msgstr "แข็งแรงมาก"
 
 msgctxt "Preferences|"
+msgid "Preferences"
+msgstr "การตั้งค่า"
+
+msgctxt "Preferences|"
+msgid "User Interface"
+msgstr "ส่วนต่อประสานกับผู้ใช้"
+
+msgctxt "Preferences|"
+msgid "Language"
+msgstr "ภาษา"
+
+msgctxt "Preferences|"
 msgid "Base unit"
 msgstr "หน่วยฐาน"
 
 msgctxt "Preferences|"
+msgid "Add thousands separators to bitcoin amounts"
+msgstr "เพิ่มเครื่องหมายคั่นหลักพันให้กับจำนวนบิตคอยน์"
+
+msgctxt "Preferences|"
+msgid "Fiat Currency"
+msgstr "สกุลเงินเฟียต"
+
+msgctxt "Preferences|"
+msgid "Historic rates"
+msgstr "อัตราในอดีต"
+
+msgctxt "Preferences|"
+msgid "Exchange rate provider"
+msgstr "ผู้ให้บริการอัตราแลกเปลี่ยน"
+
+msgctxt "Preferences|"
+msgid "Synchronize labels"
+msgstr "ซิงโครไนซ์ป้ายกำกับ"
+
+msgctxt "Preferences|"
+msgid "Nostr Cosigner"
+msgstr "โนสตร์ ผู้ร่วมลงนาม"
+
+msgctxt "Preferences|"
+msgid "Increase brightness when displaying QR codes"
+msgstr "เพิ่มความสว่างเมื่อแสดงคิวอาร์โค้ด"
+
+msgctxt "Preferences|"
+msgid "Security"
+msgstr "ความปลอดภัย"
+
+msgctxt "Preferences|"
+msgid "Request authentication for payments"
+msgstr "ขอการรับรองความถูกต้องสำหรับการชำระเงิน"
+
+msgctxt "Preferences|"
+msgid "Biometric authentication"
+msgstr "การรับรองความถูกต้องทางชีวภาพ"
+
+msgctxt "Preferences|"
+msgid "Protect secrets from screenshots"
+msgstr "ปกป้องข้อมูลลับจากการจับภาพหน้าจอ"
+
+msgctxt "Preferences|"
+msgid "Wallet behavior"
+msgstr "พฤติกรรมกระเป๋า"
+
+msgctxt "Preferences|"
+msgid "Spend unconfirmed"
+msgstr "การใช้จ่ายที่ยังไม่ได้รับการยืนยัน"
+
+msgctxt "Preferences|"
 msgid "Lightning"
 msgstr "สายฟ้า"
+
+msgctxt "Preferences|"
+msgid "<b>%1%</b> of payment"
+msgstr "<b>1%</b> ของการชำระเงิน"
+
+msgctxt "Preferences|"
+msgid "Trampoline routing"
+msgstr "การกำหนดเส้นทางแป้นกระโดด"
+
+msgctxt "Preferences|"
+msgid "Enable debug logs (for developers)"
+msgstr "เปิดใช้งานบันทึกการแก้ไขข้อผิดพลาด (สำหรับนักพัฒนา)"
 
 msgctxt "ProxyConfig|"
 msgid "Address"
@@ -2083,17 +2717,29 @@ msgctxt "RbfBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "ค่าธรรมเนียมเพิ่มเติม"
 
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "ในบางกรณี อาจใช้ที่อยู่สำหรับเงินทอนได้มากถึง 3 ที่อยู่ เพื่อแบ่งเงินทอนจำนวนมากออกเป็นส่วนๆ และปกปิดที่อยู่ของผู้รับ"
+msgctxt "ReceiveDetailsDialog|"
+msgid "Create Invoice"
+msgstr "สร้างใบแจ้งหนี้"
 
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "อาจส่งผลให้ค่าธรรมเนียมการทำธุรกรรมสูงขึ้น"
+msgctxt "ReceiveDetailsDialog|"
+msgid "Message"
+msgstr "ข้อความม"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Description of payment request"
+msgstr "คำอธิบายคำขอชำระเงิน"
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Amount"
 msgstr "จำนวนเงิน"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Expires after"
+msgstr "หมดอายุหลังจาก"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Onchain"
+msgstr "บนโซ่"
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Lightning"
@@ -2102,6 +2748,10 @@ msgstr "สายฟ้า"
 msgctxt "ReceiveDialog|"
 msgid "Status"
 msgstr "สถานะ"
+
+msgctxt "ReceiveDialog|"
+msgid "Message"
+msgstr "ข้อความม"
 
 msgctxt "ReceiveDialog|"
 msgid "Amount"
@@ -2115,9 +2765,29 @@ msgctxt "RequestExpiryComboBox|"
 msgid "10 minutes"
 msgstr "10 นาที"
 
+msgctxt "RequestExpiryComboBox|"
+msgid "1 hour"
+msgstr "1 ชม."
+
+msgctxt "RequestExpiryComboBox|"
+msgid "1 day"
+msgstr "1 วัน"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "1 week"
+msgstr "1 สัปดาห์"
+
+msgctxt "RequestExpiryComboBox|"
+msgid "Never"
+msgstr "ไม่เลย"
+
 msgctxt "ScanDialog|"
 msgid "Cancel"
 msgstr "ยกเลิก"
+
+msgctxt "ServerConfig|"
+msgid "Server"
+msgstr "แม่ข่าย"
 
 msgctxt "ServerConfig|"
 msgid "Connected"
@@ -2136,8 +2806,16 @@ msgid "Connect only to a single server"
 msgstr "เชื่อมต่อกับเซิร์ฟเวอร์เพียงเครื่องเดียวเท่านั้น"
 
 msgctxt "SignVerifyMessageDialog|"
+msgid "Sign/Verify Message"
+msgstr "ลงชื่อ/ยืนยันข้อความ"
+
+msgctxt "SignVerifyMessageDialog|"
 msgid "Address"
 msgstr "ที่อยู่"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Message"
+msgstr "ข้อความม"
 
 msgctxt "SignVerifyMessageDialog|"
 msgid "Error"
@@ -2176,16 +2854,20 @@ msgid "Label"
 msgstr "ป้าย"
 
 msgctxt "TxDetails|"
+msgid "Transaction ID"
+msgstr "รหัสธุรกรรม"
+
+msgctxt "TxDetails|"
 msgid "Error"
 msgstr "ข้อผิดพลาด"
 
 msgctxt "TxInput|"
 msgid "swap"
-msgstr "ปรับเปลี่ยน"
+msgstr "สลับ"
 
 msgctxt "TxOutput|"
 msgid "swap"
-msgstr "ปรับเปลี่ยน"
+msgstr "สลับ"
 
 msgctxt "WCHaveSeed|"
 msgid "BIP39 seeds can be imported in Electrum, so that users can access funds locked in other wallets."
@@ -2215,6 +2897,14 @@ msgctxt "WCScriptAndDerivation|"
 msgid "Derivation path"
 msgstr "เส้นทางที่มา"
 
+msgctxt "WCServerConfig|"
+msgid "Server"
+msgstr "แม่ข่าย"
+
+msgctxt "WalletDetails|"
+msgid "Wallet details"
+msgstr "รายละเอียดกระเป๋า"
+
 msgctxt "WalletDetails|"
 msgid "Encrypted"
 msgstr "เข้ารหัส"
@@ -2222,6 +2912,10 @@ msgstr "เข้ารหัส"
 msgctxt "WalletDetails|"
 msgid "Lightning"
 msgstr "สายฟ้า"
+
+msgctxt "WalletDetails|"
+msgid "Name"
+msgstr "ชื่อ"
 
 msgctxt "WalletDetails|"
 msgid "Change Password"
@@ -2240,8 +2934,36 @@ msgid "Sweep transaction"
 msgstr "การทำธุรกรรมสับเปลี่ยน"
 
 msgctxt "WalletMainView|"
+msgid "Wallet details"
+msgstr "รายละเอียดกระเป๋า"
+
+msgctxt "WalletMainView|"
+msgid "Addresses/Coins"
+msgstr "ที่อยู่/เหรียญ"
+
+msgctxt "WalletMainView|"
 msgid "Channels"
 msgstr "ช่อง"
+
+msgctxt "WalletMainView|"
+msgid "Sign/Verify Message"
+msgstr "ลงชื่อ/ยืนยันข้อความ"
+
+msgctxt "WalletMainView|"
+msgid "Sweep key(s)"
+msgstr "ปัดกุญแจ(s)"
+
+msgctxt "WalletMainView|"
+msgid "Other wallets"
+msgstr "กระเป๋าอื่น"
+
+msgctxt "WalletMainView|"
+msgid "Receive"
+msgstr "รับ"
+
+msgctxt "WalletMainView|"
+msgid "Send"
+msgstr "ส่ง"
 
 msgctxt "WalletMainView|"
 msgid "Error"
@@ -2261,7 +2983,15 @@ msgstr "กลับ"
 
 msgctxt "main|"
 msgid "Network"
-msgstr "เน็ตเวิร์ก"
+msgstr "เครือข่าย"
+
+msgctxt "main|"
+msgid "Preferences"
+msgstr "การตั้งค่า"
+
+msgctxt "main|"
+msgid "About"
+msgstr "เกี่ยวกับ"
 
 msgctxt "main|"
 msgid "Error"

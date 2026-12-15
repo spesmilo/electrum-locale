@@ -19,7 +19,7 @@ jobs:
     env:
       OPENAI_BASE_URL: "https://api.ppq.ai"
       OPENAI_MODEL: "google/gemini-3.8-flash"
-      CONCURRENCY: "50"
+      CONCURRENCY: "30"
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
     steps:
       - name: Checkout

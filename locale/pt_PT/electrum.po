@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:51\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese\n"
 "Language: pt_PT\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -279,9 +279,6 @@ msgstr "Utilizar múltiplos endereços de troco"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Em alguns casos, utiliza até três endereços de troco de forma a dividir grandes quantias de ofuscar o endereço do destinatário."
-
-msgid "This may result in higher transactions fees."
-msgstr "Isto poderá resultar em taxas de transação mais altas."
 
 msgid "Preparing transaction..."
 msgstr "A preparar a transação..."
@@ -1700,63 +1697,6 @@ msgstr "Data da compilação"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "Password must have at least 4 characters."
-msgstr "A palavra-passe deve ter no mínimo 4 caracteres."
-
-msgid "Enter password:"
-msgstr "Introduza a palavra-passe:"
-
-msgid "Password must have less than 64 characters."
-msgstr "A palavra-passe deve ter no máximo 64 caracteres."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Foi detetado um Digital Bitbox não inicializado."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "LEMBRE-SE DA PALAVRA-PASSE!"
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "É guardada automaticamente uma cópia de segurança ao gerar uma nova carteira."
-
-msgid "Incorrect password entered."
-msgstr "Foi inserida uma palavra-passe incorreta."
-
-msgid "Unexpected error occurred."
-msgstr "Ocorreu um erro inesperado."
-
-msgid "Erase the Digital Bitbox"
-msgstr "Apagar a Digital Bitbox"
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Escolha como inicializar o seu Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Gerar uma nova carteira aleatória"
-
-msgid "Do not pair"
-msgstr "Não parear"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Tem a certeza que deseja eliminar o Digital Bitbox?"
-
-msgid "Choose a backup file:"
-msgstr "Escolha ficheiro de cópia de segurança:"
-
-msgid "Loading backup..."
-msgstr "A carregar a cópia de segurança..."
-
-msgid "Could not sign message."
-msgstr "Não foi possível assinar a mensagem."
-
-msgid "Signing message ..."
-msgstr "A assinar a mensagem..."
-
-msgid "Could not sign message"
-msgstr "Não foi possível assinar a mensagem"
-
-msgid "(Touch {} of {})"
-msgstr "(Toque {} de {})"
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "A encriptação e desencriptação não estão implementadas em {}"
 
@@ -1959,18 +1899,6 @@ msgstr "Lado direito"
 msgid "Bottom"
 msgstr "Inferior"
 
-msgid "{:d} words"
-msgstr "{:d} palavras"
-
-msgid "Choose Homescreen"
-msgstr "Escolha o ecrã inicial"
-
-msgid "Homescreen"
-msgstr "Ecrã inicial"
-
-msgid "Change..."
-msgstr "Trocar..."
-
 msgid "Select backup type:"
 msgstr "Selecione o tipo de cópia de segurança:"
 
@@ -1980,6 +1908,9 @@ msgstr "Shamir"
 msgid "Select seed/share length:"
 msgstr "Selecione o tamanho da semente / partilha:"
 
+msgid "{:d} words"
+msgstr "{:d} palavras"
+
 msgid "Select seed length:"
 msgstr "Selecione tamanho da sua semente:"
 
@@ -1988,6 +1919,15 @@ msgstr "Selecione o tipo de recuperação:"
 
 msgid "Firmware version too old."
 msgstr "Versão do firmware é demasiado antiga."
+
+msgid "Choose Homescreen"
+msgstr "Escolha o ecrã inicial"
+
+msgid "Homescreen"
+msgstr "Ecrã inicial"
+
+msgid "Change..."
+msgstr "Trocar..."
 
 msgid "Choose how you want to initialize your {}."
 msgstr "Escolha como quer inicializar a sua {}."
@@ -2279,10 +2219,6 @@ msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Em alguns casos, utiliza até três endereços de troco de forma a dividir grandes quantias de ofuscar o endereço do destinatário."
 
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Isto poderá resultar em taxas de transação mais altas."
-
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "Aumentar comissão"
@@ -2514,14 +2450,6 @@ msgstr "Aumentar comissão"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Opções"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "Em alguns casos, utiliza até três endereços de troco de forma a dividir grandes quantias de ofuscar o endereço do destinatário."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Isto poderá resultar em taxas de transação mais altas."
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"

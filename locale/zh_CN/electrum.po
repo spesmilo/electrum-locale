@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-20 05:51\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh_CN\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -479,8 +479,14 @@ msgstr "你已离线。"
 msgid "Confirm Lightning swap?"
 msgstr "确认闪电网络互换么？"
 
+msgid "Invalid transaction"
+msgstr "无效的交易"
+
 msgid "removed"
 msgstr "已移除"
+
+msgid "Transaction not found"
+msgstr "未找到该交易"
 
 msgid "Are you sure you want to remove this transaction?"
 msgstr "确定要删除这项交易吗？"
@@ -1085,8 +1091,8 @@ msgstr "使用多个找零地址"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "在某些情况下，可以使用最多3个找零地址，这可以把大额币分割开、使找零地址与收款方地址混淆在一起。"
 
-msgid "This may result in higher transactions fees."
-msgstr "这会导致手续费变得更高。"
+msgid "This may result in higher transaction fees."
+msgstr "这可能会导致交易手续费用增加。"
 
 msgid "Tools"
 msgstr "工具"
@@ -2592,6 +2598,9 @@ msgstr "导出请求"
 msgid "Delete expired requests"
 msgstr "删除已过期的请求"
 
+msgid "{} seconds"
+msgstr "{} 秒"
+
 msgid "Expiration period of your request."
 msgstr "付款请求的过期期限。"
 
@@ -3562,14 +3571,23 @@ msgstr "此密钥库处于活动状态（已启用）"
 msgid "Master Public Key"
 msgstr "主公钥"
 
+msgid "Disable keystore"
+msgstr "禁用密钥库"
+
+msgid "Enable keystore"
+msgstr "启用密钥库"
+
 msgid "Cosigner"
 msgstr "联合签名人"
 
 msgid "Keystore"
 msgstr "密钥库"
 
-msgid "Cannot disable keystore: You have active lightning channels"
-msgstr "无法禁用密钥库：您有活跃的闪电网络通道"
+msgid "Cannot disable keystore: you have lightning channels that are not fully closed, or pending submarine swaps."
+msgstr "无法禁用密钥库：您有尚未完全关闭的闪电通道，或有待处理的潜水艇互换。"
+
+msgid "Lightning needs the keystore to sign transactions, e.g. to sweep funds after a channel was force-closed."
+msgstr "闪电网络需要密钥库来进行签名交易，例如在通道被强制关闭后清扫资金。"
 
 msgid "Disable keystore? This will make the keystore watching-only."
 msgstr "禁用密钥库？这将使密钥库变为仅限观察模式。"
@@ -3577,8 +3595,14 @@ msgstr "禁用密钥库？这将使密钥库变为仅限观察模式。"
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr "请注意，这将禁用钱包文件加密功能，因为它使用的是您的硬件钱包设备。"
 
-msgid "Keystore not found in this wallet"
-msgstr "未在此钱包中找到密钥库"
+msgid "Note that this will remove the wallet password, because it only protects this keystore."
+msgstr "请注意，此操作将删除钱包密码，因为该密码仅用于保护此密钥库。"
+
+msgid "If you enable the keystore again later, set a new password to protect it."
+msgstr "如果您稍后再次启用该密钥库，请设置一个新密码来保护它。"
+
+msgid "The provided seed or hardware device does not match this keystore."
+msgstr "提供的助记词或硬件设备与该密钥库不匹配。"
 
 msgid "Network and server configuration"
 msgstr "网络与服务器配置"
@@ -3858,6 +3882,12 @@ msgstr "重新扫描设备"
 
 msgid "Add plugin"
 msgstr "添加插件"
+
+msgid "Hide debug message"
+msgstr "隐藏调试信息"
+
+msgid "Show debug message"
+msgstr "显示调试信息"
 
 msgid "initialized"
 msgstr "已初始化"
@@ -4153,6 +4183,15 @@ msgstr "1天"
 msgid "1 week"
 msgstr "1 周"
 
+msgid "Cannot read wallet file"
+msgstr "无法读取钱包文件"
+
+msgid "Malformed wallet file"
+msgstr "钱包文件格式错误"
+
+msgid "This seed cannot be shown as words. Keep the seed phrase the wallet was restored from."
+msgstr "该助记词无法以文字形式显示。请妥善保管用于恢复该钱包的助记词。"
+
 msgid "Destination node"
 msgstr "目标节点"
 
@@ -4327,6 +4366,9 @@ msgstr "从麦克风中读取"
 msgid "Send to speaker"
 msgstr "发送到扬声器"
 
+msgid "The BitBox02 is not paired. Please reconnect it and try again."
+msgstr "BitBox02 尚未配对。请重新连接，然后再试。"
+
 msgid ""
 "Failed to register multisig\n"
 "account configuration on BitBox02"
@@ -4430,123 +4472,6 @@ msgstr "构建日期"
 
 msgid "Bootloader"
 msgstr "引导程序"
-
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "此设备不透露非硬化路径的xpub扩展密钥"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "设备通讯错误。请拔出并重新插入你的硬件钱包。"
-
-msgid "Enter the password used when the backup was created:"
-msgstr "输入备份时设置的密码："
-
-msgid "Password must have at least 4 characters."
-msgstr "密码必须至少有4个字符。"
-
-msgid "Enter password:"
-msgstr "输入密码:"
-
-msgid "Password must have less than 64 characters."
-msgstr "密码必须少于64个字符。"
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "检测到尚未初始化的硬件钱包。"
-
-msgid "Enter a new password below."
-msgstr "请在下面输入您的新密码。"
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "记住密码！"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "没有密码您就不能使用您的币或钱包备份。"
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "生成新钱包的时候会自动保存一个备份。"
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "输入您的Digital Bitbox密码："
-
-msgid "Incorrect password entered."
-msgstr "密码不正确。"
-
-msgid "Unexpected error occurred."
-msgstr "发生了意外的错误。"
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "Digital Bitbox 已生成助记词。请选择一个选项："
-
-msgid "Create a wallet using the current seed"
-msgstr "使用当前助记词创建钱包"
-
-msgid "Erase the Digital Bitbox"
-msgstr "擦除Digital Bitbox的数据"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "启用完整的双因子认证。目前尚不支持。"
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "选择如何初始化您的硬件钱包："
-
-msgid "Generate a new random wallet"
-msgstr "随机生成一个新的钱包"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "从TF卡加载钱包"
-
-msgid "Do not pair"
-msgstr "不要配对"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "从Digital Bitbox桌面应用导入配对"
-
-msgid "Mobile pairing options"
-msgstr "手机配对设置"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "您确定要清空Digital Bitbox上的所有数据？"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "要继续，请触摸Digital Bitbox的指示灯3秒钟。"
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "要取消，只需简单触摸灯或等待超时。"
-
-msgid "Choose a backup file:"
-msgstr "选择备份文件:"
-
-msgid "Loading backup..."
-msgstr "加载备份..."
-
-msgid "Could not sign message."
-msgstr "未能签名消息。"
-
-msgid "Signing message ..."
-msgstr "正在签名消息..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "要继续，请触摸Digital Bitbox的闪灯3秒钟。"
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "要取消，请短暂触摸闪烁的灯光或等待直到超时。"
-
-msgid "Could not sign message"
-msgstr "未能签名消息"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "签署大体积交易。请耐心等待..."
-
-msgid "(Touch {} of {})"
-msgstr "(点击 {} 的 {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "此功能仅在将您的{}与移动设备配对后才可使用。"
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "此功能仅适用于使用{}的p2pkh密钥库。"
-
-msgid "Device erased"
-msgstr "已擦除设备"
 
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "加密和解密未被{} 实现"
@@ -5114,39 +5039,6 @@ msgstr "右边"
 msgid "Bottom"
 msgstr "底部"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "请在您的 {} 设备上选择输入密码短语的地方"
-
-msgid "{:d} words"
-msgstr "{:d} 个单词"
-
-msgid "Choose Homescreen"
-msgstr "选择主屏幕"
-
-msgid "Homescreen"
-msgstr "主屏"
-
-msgid "Change..."
-msgstr "更改……"
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "必需的包'PIL'不可用 - 请安装它。"
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "您可以设置设备的主页，以实现个性化。您必须选择一张 {} x {} 的黑白图片。"
-
-msgid "Safe-T Setup"
-msgstr "Safe-T 设置"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"无论您的助记词实际长度如何，系统都会要求您输入 24 个单词。如果您输入的单词有误或拼写错误，将无法修改或返回——您需要从头开始。\n"
-"\n"
-"因此，请仔细输入这些单词！"
-
 msgid "I understand that the Timelock Recovery plan will be broken if I keep using this wallet"
 msgstr "我明白，若继续使用这个钱包，将导致时间锁恢复计划失败。"
 
@@ -5321,6 +5213,9 @@ msgstr "保存取消计划 PDF……"
 msgid "Complete the initialization process on your {} device"
 msgstr "请在您的 {} 设备上完成初始化流程"
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "请在您的 {} 设备上选择输入密码短语的地方"
+
 msgid "Please enter your passphrase on the {} device"
 msgstr "请在 {} 设备上输入您的密码短语"
 
@@ -5370,6 +5265,9 @@ msgstr "超级 Shamir 秘密共享方案"
 msgid "Select seed/share length:"
 msgstr "选择助记词/分片的长度："
 
+msgid "{:d} words"
+msgstr "{:d} 个单词"
+
 msgid "Select seed length:"
 msgstr "选择助记词的长度："
 
@@ -5394,8 +5292,20 @@ msgstr "启用无种子模式"
 msgid "Firmware version too old."
 msgstr "固件版本太旧了。"
 
+msgid "Choose Homescreen"
+msgstr "选择主屏幕"
+
+msgid "Homescreen"
+msgstr "主屏"
+
+msgid "Change..."
+msgstr "更改……"
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "依赖包'PIL'不可用 - 请安装它或使用Trezor网站。"
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "您可以设置设备的主页，以实现个性化。您必须选择一张 {} x {} 的黑白图片。"
 
 msgid "Trezor Setup"
 msgstr "Trezor 设置"
@@ -5412,6 +5322,15 @@ msgstr "选择要用哪种方式来初始化您的{}。"
 
 msgid "Trezor Pairing"
 msgstr "Trezor 配对"
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"无论您的助记词实际长度如何，系统都会要求您输入 24 个单词。如果您输入的单词有误或拼写错误，将无法修改或返回——您需要从头开始。\n"
+"\n"
+"因此，请仔细输入这些单词！"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "请输入你的谷歌验证码："
@@ -5843,6 +5762,9 @@ msgstr "已有 {} 个，共需 {} 个碎片，来自组 {}"
 msgid "Invalid mnemonic word"
 msgstr "无效的助记词"
 
+msgid "Cannot read wallet file. (not an Electrum wallet file?)"
+msgstr "无法读取钱包文件。（这不是 Electrum 钱包文件？）"
+
 msgid "The swap server errored or is unreachable."
 msgstr "交换服务器出错或不可达。"
 
@@ -5876,8 +5798,11 @@ msgstr "如果想将它发送到闪电网络，请选择一个兑换服务提供
 msgid "Total swap costs are insane."
 msgstr "总兑换成本简直离谱。"
 
-msgid "Mining fee prepayment requested by the swap provider is insane."
-msgstr "该兑换服务提供商要求预付的矿工费用简直离谱。"
+msgid "Mining fee prepayment requested by the swap provider is too high: {} (maximum: {})."
+msgstr "兑换服务提供商要求的矿工费预付金额过高：{}（上限：{}）。"
+
+msgid "Please select a different swap provider."
+msgstr "请选择另一家兑换服务提供商。"
 
 msgid "Swap amount outside of providers limits"
 msgstr "超出提供商限额的兑换数量"
@@ -5906,9 +5831,6 @@ msgstr "兑换传输失败。"
 msgid "Insufficient funds"
 msgstr "资金不足"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "交易费用高于从中获得的资金。"
-
 msgid "Dynamic fee estimates not available"
 msgstr "无法进行动态手续费估计"
 
@@ -5917,6 +5839,12 @@ msgstr "密码错误"
 
 msgid "Transaction is unrelated to this wallet."
 msgstr "与这个钱包无关交易。"
+
+msgid "Transaction has an invalid signature."
+msgstr "该交易的签名无效。"
+
+msgid "The signatures of this transaction cannot be verified."
+msgstr "无法验证这笔交易的签名。"
 
 msgid "Failed to import from file."
 msgstr "导入文件失败。"
@@ -5932,9 +5860,6 @@ msgstr "{} 前"
 
 msgid "in {}"
 msgstr "在 {} 内"
-
-msgid "{} seconds"
-msgstr "{} 秒"
 
 msgid "less than a minute"
 msgstr "一分钟内"
@@ -6007,6 +5932,9 @@ msgstr "保留付款"
 
 msgid "Decrease payment"
 msgstr "减少付款"
+
+msgid "Invalid label format"
+msgstr "无效的标签格式"
 
 msgid "Invalid bitcoin address: {}"
 msgstr "无效的比特币地址: {}"
@@ -6217,6 +6145,12 @@ msgstr "地址已经在钱包​​里了"
 msgid "Cannot delete last remaining address from wallet"
 msgstr "无法从钱包删除最后一个地址"
 
+msgid "Unknown wallet type: {}"
+msgstr "未知钱包类型：{}"
+
+msgid "Unable to tell wallet type. Is this even a wallet file?"
+msgstr "无法识别钱包类型。这真的是一个钱包文件吗？"
+
 msgid ""
 "This wallet file was created for a different network/chain.\n"
 "Current chain: {}"
@@ -6251,18 +6185,6 @@ msgid "Version"
 msgstr "版本"
 
 msgctxt "About|"
-msgid "Protocol version"
-msgstr "协议版本"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Qt版本"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "PyQt版本"
-
-msgctxt "About|"
 msgid "License"
 msgstr "许可证"
 
@@ -6281,6 +6203,14 @@ msgstr "开发者"
 msgctxt "About|"
 msgid "Distributed by Electrum Technologies GmbH"
 msgstr "由Electrum Technologies GmbH分发"
+
+msgctxt "About|"
+msgid "Hide technical details"
+msgstr "隐藏技术细节"
+
+msgctxt "About|"
+msgid "Technical details"
+msgstr "技术细节"
 
 msgctxt "AddressDelegate|"
 msgid "<no label>"
@@ -6309,6 +6239,10 @@ msgstr "余额"
 msgctxt "AddressDetails|"
 msgid "Transactions"
 msgstr "交易"
+
+msgctxt "AddressDetails|"
+msgid "show..."
+msgstr "显示……"
 
 msgctxt "AddressDetails|"
 msgid "Label"
@@ -6361,6 +6295,10 @@ msgstr "删除"
 msgctxt "AddressDetails|"
 msgid "Are you sure you want to delete this address from the wallet?"
 msgstr "你确定要从钱包中删除此地址吗?"
+
+msgctxt "AddressHistory|"
+msgid "Transaction history for address:"
+msgstr "该地址的交易记录："
 
 msgctxt "Addresses|"
 msgid "Show Used"
@@ -6819,8 +6757,8 @@ msgid "In some cases, use up to 3 change addresses in order to break up large co
 msgstr "在某些情况下，可以使用最多3个找零地址，这可以把大额币分割开、使找零地址与收款方地址混淆在一起。"
 
 msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "这会导致手续费变得更高。"
+msgid "This may result in higher transaction fees."
+msgstr "这可能会导致交易手续费用增加。"
 
 msgctxt "ConfirmTxDialog|"
 msgid "Inputs (%1)"
@@ -7817,18 +7755,6 @@ msgstr "新手续费"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "选项"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "启用输出金额取整"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "在某些情况下，可以使用最多3个找零地址，这可以把大额币分割开、使找零地址与收款方地址混淆在一起。"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "这会导致手续费变得更高。"
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"

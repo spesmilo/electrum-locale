@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:51\n"
 "Last-Translator: \n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=4; plural=((n%10==1 && n%100!=11) ? 0 : ((n%10 >= 2 && n%10 <=4 && (n%100 < 12 || n%100 > 14)) ? 1 : ((n%10 == 0 || (n%10 >= 5 && n%10 <=9)) || (n%100 >= 11 && n%100 <= 14)) ? 2 : 3));\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -372,9 +372,6 @@ msgstr "Використовувати адреси, що змінюються"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "У деяких випадках використовується до трьох змін адреси, щоб розбити велику кількість монет і запитати адресу одержувача."
-
-msgid "This may result in higher transactions fees."
-msgstr "Це може привести до збільшення комісії за транзакції."
 
 msgid "You send"
 msgstr "Ви надсилаєте"
@@ -2147,117 +2144,6 @@ msgstr "Дата збірки"
 msgid "Bootloader"
 msgstr "Завантажувач"
 
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Помилка зв'язку пристрою. Будь ласка, відключіть і знову підключіть ваш Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Введіть пароль, який використовується під час створення резервної копії:"
-
-msgid "Password must have at least 4 characters."
-msgstr "Пароль має містити не менше 4 символів."
-
-msgid "Enter password:"
-msgstr "Введіть пароль:"
-
-msgid "Password must have less than 64 characters."
-msgstr "Пароль має містити не більше 64 символів."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Виявлено неініціалізований Digital Bitbox."
-
-msgid "Enter a new password below."
-msgstr "Введіть новий пароль нижче."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "ЗАПАМ'ЯТАЙТЕ ПАРОЛЬ!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "Ви не можете отримати доступ до монет або резервної копії без пароля."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Резервна копія зберігається автоматично при створенні нового гаманця."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Введіть Digital Bitbox ваш пароль:"
-
-msgid "Incorrect password entered."
-msgstr "Введено невірний пароль."
-
-msgid "Unexpected error occurred."
-msgstr "Сталася неочікувана помилка."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "Digital Bitbox вже має фразу-пароль (seed). Виберіть варіант:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Створити гаманець використовуючи поточне насіння"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Очистити Digital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "Повна 2FA увімкнена. Це ще не підтримується."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Виберіть спосіб ініціалізації вашого Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Створити новий випадковий гаманець"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Завантажити гаманець з micro SD карточки"
-
-msgid "Do not pair"
-msgstr "Неможливо створити пару"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Імпортувати пару з настільного додатку Digital Bitbox"
-
-msgid "Mobile pairing options"
-msgstr "Налаштування парування телефону"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Ви впевнені, що хочете очистити Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Щоб продовжити, торкніться світлового індикатора Digital Bitbox протягом 3 секунд."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Щоб скасувати, торкніться світлового індикатора або зачекайте на тайм-аут."
-
-msgid "Choose a backup file:"
-msgstr "Виберіть файл резервної копії:"
-
-msgid "Loading backup..."
-msgstr "Завантаження резервної копії..."
-
-msgid "Could not sign message."
-msgstr "Не вдається підписати повідомлення."
-
-msgid "Signing message ..."
-msgstr "Підпис повідомлення ..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Щоб продовжити, торкніться миготливого світлового індикатора Digital Bitbox протягом 3 секунд."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Щоб скасувати, торкніться миготливого світлового індикатора або зачекайте на тайм-аут."
-
-msgid "Could not sign message"
-msgstr "Не вдається підписати повідомлення"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Підписання великої транзакції. Будь ласка, будьте терплячі ..."
-
-msgid "(Touch {} of {})"
-msgstr "(Торкніться {} з {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Ця функція доступна тільки після додавання вашого мобільного пристрою {}."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Ця функція доступна тільки для p2pkh сховищ ключів при використанні {}."
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Шифрування і дешифрування не реалізовані {}"
 
@@ -2629,33 +2515,6 @@ msgstr "Внизу"
 msgid "Choose on your {} device where to enter your passphrase"
 msgstr "Виберіть на вашому {} пристрою де вводити ключову фразу"
 
-msgid "{:d} words"
-msgstr "{:d} слова"
-
-msgid "Choose Homescreen"
-msgstr "Виберіть Початковий екран"
-
-msgid "Homescreen"
-msgstr "Початковий екран"
-
-msgid "Change..."
-msgstr "Змінити..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "Обов'язковий пакет 'PIL' недоступний - будь ласка, встановіть його."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "Ви можете встановити домашній екран на своєму пристрої, щоб персоналізувати його. Ви повинні вибрати монохромне чорно-біле зображення {} x {}."
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"Вам буде запропоновано ввести 24 слова, незалежно від фактичної довжини вашої фрази-паролю (seed). Якщо ви ввели слово неправильно або неправильно написано його, ви не зможете змінити його або повернутися назад - вам потрібно буде знову розпочати з самого початку.\n"
-"\n"
-"Тому уважно вводьте слова!"
-
 msgid ""
 "Enter the recovery words by pressing the buttons according to what the device shows on its display.  You can also use your NUMPAD.\n"
 "Press BACKSPACE to go back a choice or word.\n"
@@ -2678,6 +2537,9 @@ msgstr "Матриця відновлення Trezor"
 msgid "Select backup type:"
 msgstr "Виберіть тип резервної копії:"
 
+msgid "{:d} words"
+msgstr "{:d} слова"
+
 msgid "Select seed length:"
 msgstr "Вибрати довжину насіння:"
 
@@ -2696,8 +2558,29 @@ msgstr "Матриця"
 msgid "Firmware version too old."
 msgstr "Версія прошивки застаріла."
 
+msgid "Choose Homescreen"
+msgstr "Виберіть Початковий екран"
+
+msgid "Homescreen"
+msgstr "Початковий екран"
+
+msgid "Change..."
+msgstr "Змінити..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "Необхідний пакет 'PIL' недоступний - будь-ласка, встановіть його або скористайтеся веб-сайтом Trezor."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Ви можете встановити домашній екран на своєму пристрої, щоб персоналізувати його. Ви повинні вибрати монохромне чорно-біле зображення {} x {}."
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Вам буде запропоновано ввести 24 слова, незалежно від фактичної довжини вашої фрази-паролю (seed). Якщо ви ввели слово неправильно або неправильно написано його, ви не зможете змінити його або повернутися назад - вам потрібно буде знову розпочати з самого початку.\n"
+"\n"
+"Тому уважно вводьте слова!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Будь ласка, введіть свій код Генератора кодів Google:"
@@ -3125,10 +3008,6 @@ msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "У деяких випадках використовується до трьох змін адреси, щоб розбити велику кількість монет і запитати адресу одержувача."
 
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Це може привести до збільшення комісії за транзакції."
-
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "Збільшення комісії"
@@ -3412,18 +3291,6 @@ msgstr "Збільшення комісії"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Опції"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Активувати округлення вихідного значення"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "У деяких випадках використовується до трьох змін адреси, щоб розбити велику кількість монет і запитати адресу одержувача."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Це може привести до збільшення комісії за транзакції."
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"

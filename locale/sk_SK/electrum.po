@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:51\n"
 "Last-Translator: \n"
 "Language-Team: Slovak\n"
 "Language: sk_SK\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -387,9 +387,6 @@ msgstr "Použiť niekoľko adries pre výdavok"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "V niektorých prípadoch použite až 3 adresy pre výdavok, aby sa mohli veľké sumy mincí rozdeliť na menšie a aby sa ukryla adresa príjemcu."
-
-msgid "This may result in higher transactions fees."
-msgstr "Môže to mať za následok vyššie transakčné poplatky."
 
 msgid "You need to set a lower fee."
 msgstr "Musíte nastaviť nižší poplatok"
@@ -2224,117 +2221,6 @@ msgstr "Dátum zostavy"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Chyba komunikácie zariadenia. Odpojte a znovu zapojte váš Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Zadajte heslo použité pri tvorbe zálohy:"
-
-msgid "Password must have at least 4 characters."
-msgstr "Heslo musí mať najmenej 4 znaky."
-
-msgid "Enter password:"
-msgstr "Zadajte heslo:"
-
-msgid "Password must have less than 64 characters."
-msgstr "Heslo musí mať menej ako 64 znakov."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Zistil sa neinicializovaný Digital Bitbox."
-
-msgid "Enter a new password below."
-msgstr "Zadajte nižšie nové heslo."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "ZAPAMÄTAJTE SI HESLO!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "Bez hesla nemôžete pristupovať k svojim minciam, ani k zálohe."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Pri tvorbe novej peňaženky sa automaticky uloží záloha."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Zadajte heslo vášho Digital Bitboxu:"
-
-msgid "Incorrect password entered."
-msgstr "Zadali ste nesprávne heslo."
-
-msgid "Unexpected error occurred."
-msgstr "Vyskytla sa neočakávaná chyba."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "Zariadenie Digital Bitbox je už seedované. Vyberte možnosť:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Vytvoriť peňaženku s použitím súčasného seedu"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Vymažte Digital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "Zapnuté úplné 2FA. Toto nie je ešte podporované."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Vyberte si, ako chcete inicializovať svoj Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Vytvoriť novú náhodnú peňaženku"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Načítať peňaženku z karty micro SD"
-
-msgid "Do not pair"
-msgstr "Nepárovať"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Importujte párovanie z apky Digital Bitboxu pre počítače"
-
-msgid "Mobile pairing options"
-msgstr "Možnosti párovania mobilných zariadení"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Ste si istý/á, že chcete vymazať tento Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Pre pokračovanie sa dotknite svetla Digital Bitboxu na 3 sekundy."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Pre zrušenie sa krátko dotknite svetla alebo počkajte na časový limit."
-
-msgid "Choose a backup file:"
-msgstr "Zvoľte záložný súbor:"
-
-msgid "Loading backup..."
-msgstr "Načítava sa záloha..."
-
-msgid "Could not sign message."
-msgstr "Nie je možné podpísať správu."
-
-msgid "Signing message ..."
-msgstr "Podpisuje sa správa..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Pre pokračovanie sa dotknite blikajúceho svetla Digital Bitboxu na 3 sekundy."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Pre zrušenie sa krátko dotknite blikajúceho svetla alebo počkajte na časový limit."
-
-msgid "Could not sign message"
-msgstr "Nie je možné podpísať správu"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Podpisuje sa veľká transakcia. Prosím o strpenie..."
-
-msgid "(Touch {} of {})"
-msgstr "(Dotknite sa {} z {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Táto funkcia je dostupná iba po spárovaní vášho zariadenia {} s mobilným zariadením."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Táto funkcia je dostupná iba pre úložiská kľúčov p2pkh pri použití zariadenia {}."
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Šifrovanie a dešifrovanie nie sú v {} implementované"
 
@@ -2703,38 +2589,11 @@ msgstr "Pravá strana"
 msgid "Bottom"
 msgstr "Spodok"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Zvoľte na svojom zariadení {}, kde zadať prístupovú frázu"
-
-msgid "{:d} words"
-msgstr "{:d} slov"
-
-msgid "Choose Homescreen"
-msgstr "Vybrať domovskú obrazovku"
-
-msgid "Homescreen"
-msgstr "Domovská obrazovka"
-
-msgid "Change..."
-msgstr "Zmeniť..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "Požadovaný balík „PIL“ nie je k dispozícii - Nainštalujte ho."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "V rámci personalizácie si môžete na svojom zariadení nastaviť domovskú obrazovku. Musíte si vybrať čiernobiely obrázok s veľkosťou {} x {}."
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"Budete požiadaní o zadanie 24 slov bez ohľadu na skutočnú dĺžku vášho seedu. Ak zadáte slovo nesprávne alebo ho zle vyhláskujete, nemôžete ho zmeniť alebo ísť späť - budete musieť začať odznova.\n"
-"\n"
-"Zadávajte teda slová pozorne!"
-
 msgid "Complete the initialization process on your {} device"
 msgstr "Dokončite proces inicializácie na svojom zariadení {}"
+
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Zvoľte na svojom zariadení {}, kde zadať prístupovú frázu"
 
 msgid "Please enter your passphrase on the {} device"
 msgstr "Prosím, zadajte svoju prístupovú frázu do zariadenia {}"
@@ -2779,6 +2638,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Vyberte dĺžku seedu alebo podielu:"
 
+msgid "{:d} words"
+msgstr "{:d} slov"
+
 msgid "Select seed length:"
 msgstr "Vyberte dĺžku seedu:"
 
@@ -2800,11 +2662,32 @@ msgstr "Matica"
 msgid "Firmware version too old."
 msgstr "Verzia firmvéru je príliš stará."
 
+msgid "Choose Homescreen"
+msgstr "Vybrať domovskú obrazovku"
+
+msgid "Homescreen"
+msgstr "Domovská obrazovka"
+
+msgid "Change..."
+msgstr "Zmeniť..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "Požadovaný balík „PIL“ nie je k dispozícii - Nainštalujte ho alebo namiesto toho použite webovú stránku Trezoru."
 
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "V rámci personalizácie si môžete na svojom zariadení nastaviť domovskú obrazovku. Musíte si vybrať čiernobiely obrázok s veľkosťou {} x {}."
+
 msgid "Choose how you want to initialize your {}."
 msgstr "Vyberte, ako chcete inicializovať svoj {}."
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Budete požiadaní o zadanie 24 slov bez ohľadu na skutočnú dĺžku vášho seedu. Ak zadáte slovo nesprávne alebo ho zle vyhláskujete, nemôžete ho zmeniť alebo ísť späť - budete musieť začať odznova.\n"
+"\n"
+"Zadávajte teda slová pozorne!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Prosím, zadajte váš kód Google Authenticatora:"
@@ -3215,10 +3098,6 @@ msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "V niektorých prípadoch použite až 3 adresy pre výdavok, aby sa mohli veľké sumy mincí rozdeliť na menšie a aby sa ukryla adresa príjemcu."
 
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Môže to mať za následok vyššie transakčné poplatky."
-
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "Navýšiť poplatok"
@@ -3502,18 +3381,6 @@ msgstr "Navýšiť poplatok"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Možnosti"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Povoliť zaokrúhľovanie výstupnej hodnoty"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "V niektorých prípadoch použite až 3 adresy pre výdavok, aby sa mohli veľké sumy mincí rozdeliť na menšie a aby sa ukryla adresa príjemcu."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Môže to mať za následok vyššie transakčné poplatky."
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"

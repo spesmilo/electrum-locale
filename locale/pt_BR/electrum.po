@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 16:53\n"
 "Last-Translator: \n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt_BR\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -60,6 +60,9 @@ msgstr "  (Sem a taxa FX disponível)"
 
 msgid "No data"
 msgstr "Não há dados"
+
+msgid "FIXED"
+msgstr "CORRIGIDO"
 
 msgid "Feerate"
 msgstr "Taxa"
@@ -250,6 +253,9 @@ msgstr "Seleção manual do servidor"
 msgid "Connect only to a single server"
 msgstr "Conecte-se apenas a um único servidor"
 
+msgid "Electrum connects to a unique server in order to receive your transaction history. This server will learn your wallet addresses."
+msgstr "A Electrum se conecta a um servidor específico para receber o histórico de suas transações. Esse servidor terá conhecimento dos endereços da sua carteira."
+
 msgid "In addition to your history server, Electrum will try to maintain connections with ~10 extra servers, in order to download block headers and find out the longest blockchain. These servers are only used for block header notifications and fee estimates; they do not learn your wallet addresses. Getting block headers from multiple sources is useful to detect lagging servers and forks. Fork detection is security-critical for determining number of confirmations."
 msgstr "Além do seu servidor de histórico, o Electrum tentará manter conexões com cerca de 10 servidores extras para baixar cabeçalhos de bloco e descobrir a blockchain mais longa. Esses servidores são usados ​​apenas para notificações de cabeçalhos de bloco e estimativas de taxas; eles não aprendem os endereços da sua carteira. Obter cabeçalhos de bloco de várias fontes é útil para detectar servidores com atraso e bifurcações. A detecção de bifurcações é essencial para a segurança, pois determina o número de confirmações."
 
@@ -262,6 +268,21 @@ msgstr "A Electrum permanecerá no servidor selecionado e avisará se o servidor
 msgid "Electrum will stay with the server you selected, and it will not connect to additional nodes. This will disable fork detection. This mode is only intended for connecting to your own fully trusted server. Using this option on a public server is a security risk and is discouraged."
 msgstr "A Electrum permanecerá no servidor selecionado e não se conectará a nós adicionais. Isso desabilitará a detecção de fork. Este modo destina-se apenas à conexão com seu próprio servidor totalmente confiável. Usar esta opção em um servidor público representa um risco à segurança e não é recomendado."
 
+msgid "Submarine Payments use a reverse submarine swap to do on-chain transactions directly from your lightning balance."
+msgstr "Os Pagamentos Submarinos utilizam uma troca submarina reversa para realizar transações diretamente na “blockchain”, utilizando o saldo da sua carteira Lightning."
+
+msgid "Submarine Payments happen in two stages. In the first stage, your wallet sends a lightning payment to the submarine swap provider. The swap provider will lock funds to a funding output in an on-chain transaction (the funding transaction)."
+msgstr "Os Pagamentos Submarinos ocorrem em duas etapas. Na primeira etapa, sua carteira envia um pagamento pela Lightning Network ao provedor da troca submarina. O provedor da troca bloqueará os fundos em uma saída de financiamento (\"funding output\") em uma transação na blockchain (\"funding transaction\")."
+
+msgid "Once the funding transaction has one confirmation, your wallet will broadcast a claim transaction as the second stage of the payment. This claim transaction spends the funding output to the payee's address."
+msgstr "Assim que a transação de \"funding\" receber uma confirmação, sua carteira transmitirá uma transação de resgate (\"claim transaction\"), que corresponde à segunda etapa do pagamento. Essa transação de resgate utiliza os fundos da saída de abertura de canal (\"funding output\") para enviá-los ao endereço do destinatário."
+
+msgid "Warning:"
+msgstr "Aviso:"
+
+msgid "The funding transaction is not visible to the payee. They will only see a pending transaction in the mempool after your wallet broadcasts the claim transaction. Since confirmation of the funding transaction can take over 30 minutes, avoid using Submarine Payments when the payee expects to see the transaction within a limited time frame (e.g., an online shop checkout). Use a regular on-chain payment instead."
+msgstr "A transação de financiamento não é visível para o beneficiário. Ele verá apenas uma transação pendente na mempool depois que sua carteira transmitir a transação de resgate. Como a confirmação da transação de financiamento pode levar mais de 30 minutos, evite usar os Pagamentos Submarinos quando o beneficiário esperar ver a transação dentro de um prazo limitado (por exemplo, no checkout de uma loja online). Use um pagamento on-chain comum em vez disso."
+
 msgid "This transaction requires a higher fee, or it will not be propagated by your current server."
 msgstr "Esta transação requer uma taxa mais elevada para ser propagada pelo seu servidor atual."
 
@@ -273,6 +294,9 @@ msgstr "Houve um problema com o reporte automático:"
 
 msgid "Please report this issue manually"
 msgstr "Por favor, reporte esse problema manualmente"
+
+msgid "Confirm your identity"
+msgstr "Confirme a sua identidade"
 
 msgid "Not a master key"
 msgstr "Não é um chave mestra"
@@ -337,6 +361,9 @@ msgstr "Quer realmente excluir esta carteira?"
 msgid "Problem deleting wallet"
 msgstr "Problema ao excluir a carteira"
 
+msgid "Error renaming wallet:\n"
+msgstr "Erro ao renomear a carteira:\n"
+
 msgid "This invoice has expired"
 msgstr "Esta fatura expirou"
 
@@ -370,6 +397,12 @@ msgstr "Pago!"
 msgid "Cannot pay less than the amount specified in the invoice"
 msgstr "Não é possível pagar menos do que a quantidade  especificada na fatura"
 
+msgid "Connecting to Lightning peers..."
+msgstr "Conectando aos pares Lightning..."
+
+msgid "Connecting to Lightning peer..."
+msgstr "Conectando aos pares Lightning..."
+
 msgid "Insufficient balance"
 msgstr "Saldo insuficiente"
 
@@ -390,6 +423,9 @@ msgstr "Não foi possível resolver LNURL"
 
 msgid "Could not resolve"
 msgstr "Não foi possível resolver"
+
+msgid "Failed to create payment request for withdrawal: {}"
+msgstr "Falha ao criar o pedido de pagamento para saque: {}"
 
 msgid "Move the slider to set the amount and direction of the swap."
 msgstr "Mova o controle deslizante para definir a quantidade e a direção da troca."
@@ -430,6 +466,9 @@ msgstr "Swap falhou!"
 msgid "Swap cancelled"
 msgstr "Swap cancelado"
 
+msgid "Swap was already funded, refusing to cancel"
+msgstr "A troca já estava financiada, cancelamento recusado"
+
 msgid "Timeout"
 msgstr "Tempo de espera"
 
@@ -439,8 +478,14 @@ msgstr "Você está off-line."
 msgid "Confirm Lightning swap?"
 msgstr "Confirmar swap lightning?"
 
+msgid "Invalid transaction"
+msgstr "Transação inválida"
+
 msgid "removed"
 msgstr "removido"
+
+msgid "Transaction not found"
+msgstr "Transação não encontrada"
 
 msgid "Are you sure you want to remove this transaction?"
 msgstr "Tem certeza que deseja remover esta transação?"
@@ -450,6 +495,9 @@ msgstr "Você tem certeza que deseja remover esta transação e as {} transaçõ
 
 msgid "Warning"
 msgstr "Aviso"
+
+msgid "No dynamic fee estimates available"
+msgstr "Sem estimativa disponível de taxa dinâmica"
 
 msgid "Could not spend max: a security reserve of {} was kept for your Lightning channels."
 msgstr "Não foi possível gastar o máximo: uma reserva de segurança de {} foi mantida para seus canais Lightning."
@@ -466,6 +514,9 @@ msgstr "Não foi possível determinar taxas dinamicamente, não conectado"
 msgid "The new fee rate needs to be higher than the old fee rate."
 msgstr "A nova taxa precisa ser maior do que a taxa antiga."
 
+msgid "Transaction is missing info from network"
+msgstr "A transação está faltando informações da rede"
+
 msgid "Can't CPFP: unknown fee for parent transaction."
 msgstr "Não é possível subir a taxa: taxa desconhecida pela transação original."
 
@@ -474,6 +525,12 @@ msgstr "Sem taxa"
 
 msgid "Max fee exceeded"
 msgstr "Taxa máxima excedida"
+
+msgid "Combined feerate should be greater than the parent tx feerate"
+msgstr "A taxa combinada deve ser maior que a taxa da transação pai"
+
+msgid "Network error"
+msgstr "Erro de rede"
 
 msgid "Not enough funds"
 msgstr "Sem fundos suficientes"
@@ -514,6 +571,9 @@ msgstr "Para ver a lista, pressione e segure o botão Receber."
 msgid "Error creating payment request"
 msgstr "Error ao criar pedido de pagamento"
 
+msgid "Sign message?"
+msgstr "Assinar mensagem?"
+
 msgid "Weak"
 msgstr "Fraco"
 
@@ -549,6 +609,9 @@ msgstr "Sair do Electrum"
 
 msgid "Cannot load wallet"
 msgstr "Não é possível carregar a carteira"
+
+msgid "Updated 'Pay To' field to handle external URI"
+msgstr "O campo 'Pay To' foi atualizado para lidar com URI externo"
 
 msgid "Text copied to Clipboard"
 msgstr "Texto copiado para a área de transferência"
@@ -931,6 +994,12 @@ msgstr "Importar Backup de Canal"
 msgid "New Channel"
 msgstr "Novo Canal"
 
+msgid "Lightning is not available for this wallet."
+msgstr "Lightning não está disponível para esta carteira."
+
+msgid "Open a channel to send payments over the Lightning network."
+msgstr "Abra um canal para enviar pagamentos pela rede Lightning."
+
 msgid "Lightning Network Statistics"
 msgstr "Estatísticas da Lightning Network"
 
@@ -976,6 +1045,18 @@ msgstr "Além disso, ao processar transações RBF, o BIP 125 impõe um limite i
 msgid "Fee rounding"
 msgstr "Arredondamento de taxa"
 
+msgid "Onchain Transaction"
+msgstr "Transação on-chain"
+
+msgid "Submarine Payment"
+msgstr "Pagamento Submarino"
+
+msgid "Submarine Payments don't support multiple outputs (Pay-to-many)."
+msgstr "Pagamentos Submarinos são suportam múltiplas saídas (pagar para muitos)."
+
+msgid "Submarine Payments don't support 'Max' value spends."
+msgstr "Pagamentos Submarinos não suportam gastos com valor 'Max'."
+
 msgid "Additional {} satoshis are going to be added."
 msgstr "{} satoshis adicionais serão incluídos."
 
@@ -994,6 +1075,9 @@ msgstr "Lote com"
 msgid "Not available for this wallet."
 msgstr "Não disponível para esta carteira."
 
+msgid "Requires a wallet with Lightning network support."
+msgstr "Requer uma carteira com suporte à rede Lightning."
+
 msgid "Use change addresses"
 msgstr "Utilizar endereços de troco"
 
@@ -1006,8 +1090,11 @@ msgstr "Use vários endereços de troco"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Em alguns casos, use até 3 endereços de troco para dividir grandes quantidades de moeda e ofuscar o endereço do destinatário."
 
-msgid "This may result in higher transactions fees."
+msgid "This may result in higher transaction fees."
 msgstr "Isso pode resultar em maiores taxas de transações."
+
+msgid "Tools"
+msgstr "Ferramentas"
 
 msgid "Not enough funds."
 msgstr "Sem fundos suficientes."
@@ -1027,6 +1114,9 @@ msgstr "Preparando transação..."
 msgid "Fee estimates not available. Please set a fixed fee or feerate."
 msgstr "Estimativas de taxas não disponíveis. Defina um valor fixo ou uma taxa."
 
+msgid "Change stays on-chain (Lightning not enabled)."
+msgstr "A alteração permanece on-chain (Lightning não está habilitado)."
+
 msgid "This transaction will spend unconfirmed coins."
 msgstr "Esta transação gastará moedas não confirmadas."
 
@@ -1039,11 +1129,44 @@ msgstr "Esta transação tem {} saídas de troco."
 msgid "Make sure you pay enough mining fees; you will not be able to bump the fee later."
 msgstr "Certifique-se de pagar taxas de mineração suficientes; você não poderá aumentar a taxa mais tarde."
 
+msgid "Can't show preview when sending change to lightning"
+msgstr "Não é possível mostrar a prévia ao enviar a alteração para a Lightning"
+
 msgid "You send"
 msgstr "Você envia"
 
+msgid "They receive"
+msgstr "Eles recebem"
+
+msgid "Swap fee"
+msgstr "Taxa de swap"
+
 msgid "Mining fee"
 msgstr "Taxa de mineração"
+
+msgid "Connecting, please wait..."
+msgstr "Conectando, favor aguarde..."
+
+msgid "Initiating Submarine Payment..."
+msgstr "Iniciando o Pagamento Submarino..."
+
+msgid "Submarine Payment failed:"
+msgstr "O Pagamento Submarino falhou:"
+
+msgid "Enable Lightning in the 'Channels' tab to use Submarine Swaps."
+msgstr "Permita a Lightning na aba de Canais utilizar as trocas submarinas"
+
+msgid "Submarine swap provider unavailable."
+msgstr "Fornecedor de troca submarina indisponível."
+
+msgid "Couldn't connect to your swap provider. Please select a different provider."
+msgstr "Não foi possível conectar ao seu servidor de trocas. Favor, selecione um servidor diferente."
+
+msgid "Please select a submarine swap provider."
+msgstr "Favor, selecione um servidor de troca submarina."
+
+msgid "Payment amount below the minimum possible swap amount."
+msgstr "Montante de pagamento abaixo do mínimo permitido para troca."
 
 msgid "Requesting swap invoice..."
 msgstr "Solicitando fatura de swap..."
@@ -1672,6 +1795,9 @@ msgstr "A Electrum usa o Nostr para encontrar provedores de liquidez."
 msgid "Do you want to enable Nostr?"
 msgstr "Você quer habilitar o Nostr?"
 
+msgid "Payment received"
+msgstr "Pagamento recebido"
+
 msgid "Payment sent"
 msgstr "Pagamento enviado"
 
@@ -2198,6 +2324,9 @@ msgstr "Por favor, digite sua senha."
 msgid "Author"
 msgstr "Autor"
 
+msgid "Installed version"
+msgstr "Versão instalada"
+
 msgid "Requires"
 msgstr "Requer"
 
@@ -2227,6 +2356,9 @@ msgstr "Plugins do Electrum"
 
 msgid "Help"
 msgstr "Ajuda"
+
+msgid "Visit plugins website"
+msgstr "Visite a página de plugins"
 
 msgid "Try Auto-Reset"
 msgstr "Tentar Redefinição Automática"
@@ -2269,6 +2401,9 @@ msgstr "Configuração automática bem-sucedida. Agora você pode instalar plugi
 
 msgid "Select your plugin zipfile"
 msgstr "Selecione o arquivo zip do seu plugin"
+
+msgid "Plugin {} already installed."
+msgstr "Plugin {} já instalado."
 
 msgid "Remove plugin '{}'?"
 msgstr "Remover plugin '{}'?"
@@ -2404,6 +2539,9 @@ msgstr "Exportar pedidos"
 
 msgid "Delete expired requests"
 msgstr "Excluir pedidos expirados"
+
+msgid "{} seconds"
+msgstr "{} segundos"
 
 msgid "Expiration period of your request."
 msgstr "Data de expiração do seu pedido."
@@ -3319,14 +3457,8 @@ msgstr "fiador"
 msgid "Keystore"
 msgstr "Keystore"
 
-msgid "Cannot disable keystore: You have active lightning channels"
-msgstr "Não é possível desabilitar o keystore: você tem canais de lightning ativos"
-
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr "Observe que isso desabilitará a criptografia do arquivo da carteira, porque ela usa seu dispositivo de carteira de hardware."
-
-msgid "Keystore not found in this wallet"
-msgstr "Keystore não encontrado nesta carteira"
 
 msgid "Network and server configuration"
 msgstr "Configuração de rede e servidor"
@@ -4140,123 +4272,6 @@ msgstr "Data da Compilação"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "Este dispositivo não revela xpubs correspondentes a caminhos não endurecidos"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Erro de comunicação do dispositivo. Por favor retire e reinsira o seu Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Digite a senha usada quando o backup foi criado:"
-
-msgid "Password must have at least 4 characters."
-msgstr "Senha deve ter no mínimo 4 caracteres."
-
-msgid "Enter password:"
-msgstr "Digite a senha:"
-
-msgid "Password must have less than 64 characters."
-msgstr "Senha deve ter menos de 64 caracteres."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Um Digital Bitbox não inicializado foi detectado."
-
-msgid "Enter a new password below."
-msgstr "Digite sua nova senha abaixo."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "LEMBRE-SE DA SENHA!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "Você não pode acessar suas moedas ou um backup sem a senha."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Um backup é salvo automaticamente quando gerado uma nova carteira."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Insira sua senha Digital Bitbox:"
-
-msgid "Incorrect password entered."
-msgstr "A senha inserida está incorreta."
-
-msgid "Unexpected error occurred."
-msgstr "Ocorreu um erro inesperado."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "O Bitbox Digital já está semeado. Escolha uma opção:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Crie uma carteira usando a semente atual"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Apagar o Digital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "2FA completo ativado. Isso ainda não é suportado."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Escolha como inicializar seu Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Gerar uma nova carteira aleatória"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Carregar uma carteira do cartão micro SD"
-
-msgid "Do not pair"
-msgstr "Não foi possível parear"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Importar o pareamento de Digital Bitbox desktop app"
-
-msgid "Mobile pairing options"
-msgstr "Opções de pareamento com celular"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Você tem certeza que deseja apagar o Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Para continuar, toque na luz intermitente do Digital Bitbox por 3 segundos."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Para cancelar, toque brevemente a luz intermitente ou aguarde o tempo limite."
-
-msgid "Choose a backup file:"
-msgstr "Escolha o arquivo de backup:"
-
-msgid "Loading backup..."
-msgstr "Abrindo backup..."
-
-msgid "Could not sign message."
-msgstr "Não foi possível assinar a mensagem."
-
-msgid "Signing message ..."
-msgstr "Assinando mensagem..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Para continuar, toque na luz intermitente do Digital Bitbox por 3 segundos."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Para cancelar, toque brevemente a luz intermitente ou aguarde o tempo limite."
-
-msgid "Could not sign message"
-msgstr "Não foi possível assinar a mensagem"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Assinando transação grande. Por favor seja paciente ..."
-
-msgid "(Touch {} of {})"
-msgstr "(Toque {} de {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Esta função só está disponível após o pareamento do seu {} com um celular."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Esta função só está disponível para keystores p2pkh ao usar {}."
-
-msgid "Device erased"
-msgstr "Dispositivo apagado"
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Criptografia e descriptografia não estão implementadas no {}"
 
@@ -4820,39 +4835,6 @@ msgstr "Lado direito"
 msgid "Bottom"
 msgstr "Margem Inferior"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Escolha no seu dispositivo {} onde digitar a sua frase secreta"
-
-msgid "{:d} words"
-msgstr "{:d} palavras"
-
-msgid "Choose Homescreen"
-msgstr "Escolha a Tela Inicial"
-
-msgid "Homescreen"
-msgstr "Tela inicial"
-
-msgid "Change..."
-msgstr "Troco..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "Pacote necessário 'PIL' não está disponível - Por favor, instale-o."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "Você pode definir a tela inicial do seu dispositivo para personalizá-lo. Você deve escolher uma imagem monocromática {} x {} preto e branco."
-
-msgid "Safe-T Setup"
-msgstr "Configuração Safe-T"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"Você será solicitado a inserir 24 palavras, independentemente do tamanho atual da sua semente. Se você digitar uma palavra incorretamente, não será possível alterá-la ou voltar. Será necessário recomeçar desde o início.\n"
-"\n"
-"Assim, digite as palavras com cuidado!"
-
 msgid "What Is Timelock Recovery?"
 msgstr "O que é recuperação de bloqueio de tempo?"
 
@@ -4976,6 +4958,9 @@ msgstr "Salvar Plano de Cancelamento em PDF..."
 msgid "Complete the initialization process on your {} device"
 msgstr "Conclua o processo de inicialização do seu dispositivo {}"
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Escolha no seu dispositivo {} onde digitar a sua frase secreta"
+
 msgid "Please enter your passphrase on the {} device"
 msgstr "Por favor digite sua frase secreta no dispositivo {}"
 
@@ -5022,6 +5007,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Selecione o tamanho da semente / compartilhamento:"
 
+msgid "{:d} words"
+msgstr "{:d} palavras"
+
 msgid "Select seed length:"
 msgstr "Selecione tamanho da sua semente:"
 
@@ -5046,8 +5034,20 @@ msgstr "Habilitar modo sem sementes"
 msgid "Firmware version too old."
 msgstr "Versão do firmware muito antiga."
 
+msgid "Choose Homescreen"
+msgstr "Escolha a Tela Inicial"
+
+msgid "Homescreen"
+msgstr "Tela inicial"
+
+msgid "Change..."
+msgstr "Troco..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "Pacote obrigatório 'PIL' não está disponível - Por favor, instale-o ou use o site da Trezor."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Você pode definir a tela inicial do seu dispositivo para personalizá-lo. Você deve escolher uma imagem monocromática {} x {} preto e branco."
 
 msgid "Trezor Setup"
 msgstr "Configuração do Trezor"
@@ -5061,6 +5061,15 @@ msgstr ""
 
 msgid "Choose how you want to initialize your {}."
 msgstr "Escolha como você quer inicializar seu {}."
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Você será solicitado a inserir 24 palavras, independentemente do tamanho atual da sua semente. Se você digitar uma palavra incorretamente, não será possível alterá-la ou voltar. Será necessário recomeçar desde o início.\n"
+"\n"
+"Assim, digite as palavras com cuidado!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Por favor digite seu código do Google Authenticator:"
@@ -5479,9 +5488,6 @@ msgstr "Transação de reembolso"
 msgid "Insufficient funds"
 msgstr "Saldo insuficiente"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "A taxa pela transação é maior do que os fundos obtidos com ela."
-
 msgid "Dynamic fee estimates not available"
 msgstr "Estimativas dinâmicas de taxa não estão disponíveis"
 
@@ -5505,9 +5511,6 @@ msgstr "{} atrás"
 
 msgid "in {}"
 msgstr "no {}"
-
-msgid "{} seconds"
-msgstr "{} segundos"
 
 msgid "less than a minute"
 msgstr "menos de um minuto"
@@ -5758,18 +5761,6 @@ msgstr "Sobre Electrum"
 msgctxt "About|"
 msgid "Version"
 msgstr "Versão"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "Versão do Protocolo"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Versão do Qt"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "Versão PyQt"
 
 msgctxt "About|"
 msgid "License"
@@ -6324,7 +6315,7 @@ msgid "In some cases, use up to 3 change addresses in order to break up large co
 msgstr "Em alguns casos, use até 3 endereços de troco para dividir grandes quantidades de moeda e ofuscar o endereço do destinatário."
 
 msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
+msgid "This may result in higher transaction fees."
 msgstr "Isso pode resultar em maiores taxas de transações."
 
 msgctxt "ConfirmTxDialog|"
@@ -7226,18 +7217,6 @@ msgstr "Nova taxa"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Opções"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Habilitar arredondamento no valor de saída"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "Em alguns casos, use até 3 endereços de troco para dividir grandes quantidades de moeda e ofuscar o endereço do destinatário."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Isso pode resultar em maiores taxas de transações."
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"

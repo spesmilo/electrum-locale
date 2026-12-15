@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Hebrew\n"
 "Language: he_IL\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n==2 ? 1 : 2);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -408,9 +408,6 @@ msgstr "לא זמין לארנק זה."
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "במקרים מסויימים, השתמש בעד 3 כתובות עודף כדי לחלק סכומי מטבע גדולים ולטשטש את כתובת המקבל."
-
-msgid "This may result in higher transactions fees."
-msgstr "דבר זה עלול לגרום לעמלות עסקה גבוהות יותר."
 
 msgid "Preparing transaction..."
 msgstr "מכין עסקה..."
@@ -2173,105 +2170,6 @@ msgstr "תאריך הגרסה"
 msgid "Bootloader"
 msgstr "מנהל אתחול (bootloader)"
 
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "שגיאת תקשורת עם התקן. נא לנתק ולחבר מחדש את הDigital Bitbox שלך."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "הזן את הסיסמה שנשתמשה כשהגיבוי נוצר:"
-
-msgid "Password must have at least 4 characters."
-msgstr "הסיסמה צריכה להיות לפחות 4 תווים."
-
-msgid "Enter password:"
-msgstr "הזן סיסמה:"
-
-msgid "Password must have less than 64 characters."
-msgstr "הסיסמה צריכה להיות פחות מ64 תווים."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "זוהה Digital Bitbox לא מאותחל."
-
-msgid "Enter a new password below."
-msgstr "הזן סיסמה חדשה למטה."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "זכור את הסיסמה!"
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "גיבוי אוטומטי נשמר כשנוצר ארנק חדש."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "הזן את סיסמת הDigital Bitbox שלך:"
-
-msgid "Incorrect password entered."
-msgstr "הוזנה סיסמה שגויה."
-
-msgid "Create a wallet using the current seed"
-msgstr "יצירת ארנק בעזרת הגרעין הנוכחי"
-
-msgid "Erase the Digital Bitbox"
-msgstr "מחק את הDigital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "אימות דו-שלבי מלא פעיל. זה עוד לא נתמך."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "בחרו איך לאתחל את ה- Digital Bitbox שלכם:"
-
-msgid "Generate a new random wallet"
-msgstr "צור ארנק אקראי חדש"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "הטען ארנק מכרטיס המיקרו SD "
-
-msgid "Do not pair"
-msgstr "לא לזווג"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "ייבא זיווג מיישום הDigital Bitbox "
-
-msgid "Mobile pairing options"
-msgstr "אפשרויות זיווג נייד"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "האם אתה בטוח שברצונך למחוק את הDigital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "כדי להמשיך, יש לגעת באור המהבהב של הDigital Bitbox לשלוש שניות."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "כדי לבטל, יש לגעת בקצרה באור המהבהב או לחכות עד שתם הזמן."
-
-msgid "Choose a backup file:"
-msgstr "בחירת קובץ גיבוי:"
-
-msgid "Loading backup..."
-msgstr "טוען גיבוי..."
-
-msgid "Could not sign message."
-msgstr "לא ניתן לחתום על הודעה."
-
-msgid "Signing message ..."
-msgstr "חותם הודעה..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "כדי להמשיך, יש לגעת באור המהבהב של הDigital Bitbox לשלוש שניות."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "כדי לבטל, יש לגעת בקצרה באור המהבהב או לחכות עד שתם הזמן."
-
-msgid "Could not sign message"
-msgstr "לא ניתן לחתום על הודעה"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "חותם על עסקה גדולה. נא להיות סבלני..."
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "הפעולה הזאת אפשרית רק לאחר זיווג ה{} שלך עם מכשיר נייד."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "הפעולה הזאת אפשרית רק לאחסון-מפתחות מסוג p2pkh כשמשתמשים ב{}."
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "הצפנה ופיענוח לא ממומשים על ידי {}"
 
@@ -2580,23 +2478,11 @@ msgstr "צד ימין"
 msgid "Bottom"
 msgstr "למטה"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "בחרו על מכשירכם {} איפה להזין את ביטוי הסודי שלכם"
-
-msgid "Choose Homescreen"
-msgstr "בחירת מסך בית"
-
-msgid "Homescreen"
-msgstr "מסך הבית"
-
-msgid "Change..."
-msgstr "שינוי..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "החבילה הנדרשת 'PIL' לא זמינה - נא להתקין אותה."
-
 msgid "Complete the initialization process on your {} device"
 msgstr "סיימו את תהליך האתחול במכשירכם {}"
+
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "בחרו על מכשירכם {} איפה להזין את ביטוי הסודי שלכם"
 
 msgid "Please enter your passphrase on the {} device"
 msgstr "נא הזן את הביטוי הסודי שלך על התקן ה{}"
@@ -2652,6 +2538,15 @@ msgstr "מטריצה"
 
 msgid "Firmware version too old."
 msgstr "גרסת קוׁשְׁחָה מיושנת מדי."
+
+msgid "Choose Homescreen"
+msgstr "בחירת מסך בית"
+
+msgid "Homescreen"
+msgstr "מסך הבית"
+
+msgid "Change..."
+msgstr "שינוי..."
 
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "החבילה הנדרשת 'PIL' לא זמינה - נא להתקין אותה או להשתמש באתר של טרזור במקום."
@@ -3090,10 +2985,6 @@ msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "במקרים מסויימים, השתמש בעד 3 כתובות עודף כדי לחלק סכומי מטבע גדולים ולטשטש את כתובת המקבל."
 
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "דבר זה עלול לגרום לעמלות עסקה גבוהות יותר."
-
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "הקפצת עמלה"
@@ -3369,18 +3260,6 @@ msgstr "הקפצת עמלה"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "אפשרויות"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "אפשור עיגול ערך פלט"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "במקרים מסויימים, השתמש בעד 3 כתובות עודף כדי לחלק סכומי מטבע גדולים ולטשטש את כתובת המקבל."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "דבר זה עלול לגרום לעמלות עסקה גבוהות יותר."
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"
