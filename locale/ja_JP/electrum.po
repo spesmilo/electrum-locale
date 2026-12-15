@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Japanese\n"
 "Language: ja_JP\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -897,9 +897,6 @@ msgstr "複数のお釣りアドレスを使う"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "場合によっては最大3つの釣銭用アドレスを使用して大きな金額を分割します。これによって送金先アドレスを複雑化します。"
-
-msgid "This may result in higher transactions fees."
-msgstr "高額な送金手数料となるかもしれません"
 
 msgid "Not enough funds."
 msgstr "残高が不足しています。"
@@ -3731,123 +3728,6 @@ msgstr "ビルド日時"
 msgid "Bootloader"
 msgstr "ブートローダー"
 
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "このデバイスはnon-hardenedパスに対応したxpubを公開していません。"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "デバイス通信エラー: Digital Bitboxを取り外して、再度接続してください。"
-
-msgid "Enter the password used when the backup was created:"
-msgstr "バックアップが作成されたときに使用されたパスワードを入力してください: "
-
-msgid "Password must have at least 4 characters."
-msgstr "パスワードは少なくとも 4 文字が必要です。"
-
-msgid "Enter password:"
-msgstr "パスワードの入力:"
-
-msgid "Password must have less than 64 characters."
-msgstr "パスワードは64文字以下である必要があります"
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "初期化されていないDigital Bitbox が検出されました。"
-
-msgid "Enter a new password below."
-msgstr "以下に新しいパスワードを入力してください。"
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "パスワードを忘れないようにしてください!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "パスワードが無ければ、コインやバックアップにアクセスすることはできません。"
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "新しいウォレットの作成時にはバックアップが作成されます。"
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Digital Bitbox のパスワードを入力してください: "
-
-msgid "Incorrect password entered."
-msgstr "入力されたパスワードが違います。"
-
-msgid "Unexpected error occurred."
-msgstr "予期せぬエラーが発生しました。"
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "Digital Bitbox には既にシードが存在します。以下のオプションから選んでください: "
-
-msgid "Create a wallet using the current seed"
-msgstr "現在のシードを使ってウォレットを作る"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Digital Bitboxを消去"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "完全二要素認証が有効です。これはまだサポートされていません。"
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Digital Bitboxを初期化する方法を選んでください: "
-
-msgid "Generate a new random wallet"
-msgstr "新規ランダム ウォレットを生成"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "micro SDカードからウォレットをロードする"
-
-msgid "Do not pair"
-msgstr "ペアリングしない"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Digital Bitboxのデスクトップアプリからペアリングをインポート"
-
-msgid "Mobile pairing options"
-msgstr "モバイルペアリングのオプション"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "本当にDigital Bitbox を消去してよろしいですか？"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "続けるには、Digital Bitboxのライトに3秒間触れてください。"
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "キャンセルするには、ライトに短時間タッチするか、タイムアウトするまでお待ちください。"
-
-msgid "Choose a backup file:"
-msgstr "バックアップファイルの選択:"
-
-msgid "Loading backup..."
-msgstr "バックアップをロード中..."
-
-msgid "Could not sign message."
-msgstr "メッセージに署名できませんでした。"
-
-msgid "Signing message ..."
-msgstr "メッセージに署名中..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "続けるには、Digital Bitboxの点滅するライトに3秒間触れてください。"
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "キャンセルするには、点滅しているライトに短時間タッチするか、タイムアウトするまでお待ちください。"
-
-msgid "Could not sign message"
-msgstr "メッセージに署名できませんでした"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "大きなトランザクションに署名しています。お待ちください..."
-
-msgid "(Touch {} of {})"
-msgstr "({}を{}のうちからタッチ)"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "この機能はあなたの{}をモバイルデバイスとペアリングした後にのみ利用可能になります。"
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "この機能は{}を使っているときにp2pkhキーストア用としてのみ利用可能です。"
-
-msgid "Device erased"
-msgstr "デバイスが消去されました"
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "暗号化と復号は{}で実装されていません"
 
@@ -4306,44 +4186,14 @@ msgstr "右側"
 msgid "Bottom"
 msgstr "下部"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "{}デバイスで、どこにパスフレーズを入力するか選んでください"
-
-msgid "{:d} words"
-msgstr "{:d} 単語"
-
-msgid "Choose Homescreen"
-msgstr "ホームスクリーンの選択"
-
-msgid "Homescreen"
-msgstr "ホーム画面"
-
-msgid "Change..."
-msgstr "変更..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "要求されたパッケージ'PIL'が利用できません。インストールしてください。"
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "個人の好みに合わせて、あなたのデバイスのホームスクリーン画面を設定することができます。あなたは {} x {} ピクセルのモノクロの画像を選択する必要があります。"
-
-msgid "Safe-T Setup"
-msgstr "Safe-Tセットアップ"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"シードの実際の長さにかかわらず、かならず24単語を入力するように求められます。もしも単語を誤って入力した場合、あとから変更することはできません - 最初からやり直す必要があります。\n"
-"\n"
-"ですから、単語は注意して入力してください。"
-
 msgid "View"
 msgstr "表示"
 
 msgid "Complete the initialization process on your {} device"
 msgstr "{}デバイスでの初期化プロセスを完了させる"
+
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "{}デバイスで、どこにパスフレーズを入力するか選んでください"
 
 msgid "Please enter your passphrase on the {} device"
 msgstr "{}デバイスでパスフレーズを入力してください"
@@ -4391,6 +4241,9 @@ msgstr "スーパーシャミア"
 msgid "Select seed/share length:"
 msgstr "シード/シェアの長さを選択"
 
+msgid "{:d} words"
+msgstr "{:d} 単語"
+
 msgid "Select seed length:"
 msgstr "シードの長さを選択: "
 
@@ -4415,8 +4268,20 @@ msgstr "シードレスモードを有効化する"
 msgid "Firmware version too old."
 msgstr "ファームウェアのバージョンが古すぎます。"
 
+msgid "Choose Homescreen"
+msgstr "ホームスクリーンの選択"
+
+msgid "Homescreen"
+msgstr "ホーム画面"
+
+msgid "Change..."
+msgstr "変更..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "要求されたパッケージ'PIL'が利用できません。インストールするか、かわりにTrezorのウェブサイトを使ってください。"
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "個人の好みに合わせて、あなたのデバイスのホームスクリーン画面を設定することができます。あなたは {} x {} ピクセルのモノクロの画像を選択する必要があります。"
 
 msgid "Trezor Setup"
 msgstr "Trezor のセットアップ"
@@ -4430,6 +4295,15 @@ msgstr ""
 
 msgid "Choose how you want to initialize your {}."
 msgstr "{}を初期化する方法を選んでください。"
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"シードの実際の長さにかかわらず、かならず24単語を入力するように求められます。もしも単語を誤って入力した場合、あとから変更することはできません - 最初からやり直す必要があります。\n"
+"\n"
+"ですから、単語は注意して入力してください。"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "あなたのGoogle Authenticatorコードを入力してください:"
@@ -4790,9 +4664,6 @@ msgstr "返金トランザクション"
 msgid "Insufficient funds"
 msgstr "残高不足"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "トランザクションによって得られる資産額よりもトランザクション手数料の方が高いです。"
-
 msgid "Dynamic fee estimates not available"
 msgstr "手数料見積り機能は現在使えません"
 
@@ -5021,18 +4892,6 @@ msgstr "Electrumについて"
 msgctxt "About|"
 msgid "Version"
 msgstr "バージョン"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "プロトコルバージョン"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Qtバージョン"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "PyQtバージョン"
 
 msgctxt "About|"
 msgid "License"
@@ -5589,10 +5448,6 @@ msgstr "複数のお釣りアドレスを使う"
 msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "場合によっては最大3つの釣銭用アドレスを使用して大きな金額を分割します。これによって送金先アドレスを複雑化します。"
-
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "高額な送金手数料となるかもしれません"
 
 msgctxt "ConfirmTxDialog|"
 msgid "Inputs (%1)"
@@ -6425,18 +6280,6 @@ msgstr "新規手数料"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "オプション"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "金額の丸めを有効にする"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "場合によっては最大3つの釣銭用アドレスを使用して大きな金額を分割します。これによって送金先アドレスを複雑化します。"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "高額な送金手数料となるかもしれません"
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"

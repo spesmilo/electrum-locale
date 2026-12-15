@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Bulgarian\n"
 "Language: bg_BG\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -1664,66 +1664,6 @@ msgstr "Версия на фърмуера"
 msgid "Build Date"
 msgstr "Дата на компилация"
 
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Грешка в комуникацията с устройството. Моля, изключете и включете отново вашия Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Въведете паролата, използвана при създаване на резервното копие:"
-
-msgid "Enter password:"
-msgstr "Въведете парола:"
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Открит е неинициализиран Digital Bitbox."
-
-msgid "Enter a new password below."
-msgstr "Въведете нова парола по-долу."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "ЗАПОМНЕТЕ ПАРОЛАТА!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "Нямате достъп до вашите монети или резервно копие без паролата."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Когато генерирате нов портфейл, автомотично се запазва копие."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Въведете вашата парола за Digital Bitbox:"
-
-msgid "Incorrect password entered."
-msgstr "Въведена е грешна парола."
-
-msgid "Erase the Digital Bitbox"
-msgstr "Изтрийте Digital Bitbox"
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Изберете как да инициализирате своя Digital Bitbox:"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Сигурни ли сте, че искате да изтриете Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "За да продължите, докоснете светлината на Digital Bitbox за 3 секунди."
-
-msgid "Choose a backup file:"
-msgstr "Изберете резервен файл:"
-
-msgid "Could not sign message."
-msgstr "Съобщението не можа да бъде подписано."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "За да продължите, докоснете мигащата светлина на Digital Bitbox за 3 секунди."
-
-msgid "Could not sign message"
-msgstr "Съобщението не можа да бъде подписано"
-
-msgid "(Touch {} of {})"
-msgstr "(Кликнете {} в {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Тази функция е налична само след сдвояване на {} с мобилно устройство."
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Шифрирането и дешифрирането не се изпълняват от {}"
 
@@ -1908,6 +1848,15 @@ msgstr "Отдолу"
 msgid "Choose on your {} device where to enter your passphrase"
 msgstr "Изберете на {} устройството къде да въведете пропуска си"
 
+msgid "Please enter your passphrase on the {} device"
+msgstr "Въведете тайна фраза на устройството {}"
+
+msgid "The PIN cannot be longer than {} characters."
+msgstr "PIN не може да бъде по-дълъг от {} знака."
+
+msgid "Select backup type:"
+msgstr "Изберете тип резервно копие:"
+
 msgid "{:d} words"
 msgstr "{:d} думи"
 
@@ -1919,15 +1868,6 @@ msgstr "Начален екран"
 
 msgid "Change..."
 msgstr "Промяна..."
-
-msgid "Please enter your passphrase on the {} device"
-msgstr "Въведете тайна фраза на устройството {}"
-
-msgid "The PIN cannot be longer than {} characters."
-msgstr "PIN не може да бъде по-дълъг от {} знака."
-
-msgid "Select backup type:"
-msgstr "Изберете тип резервно копие:"
 
 msgid "Choose how you want to initialize your {}."
 msgstr "Изберете как искате да инициализирате вашия {}."
@@ -2019,9 +1959,6 @@ msgstr "Невалидна дължина."
 msgid "Insufficient funds"
 msgstr "Недостатъчно средства"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "Таксата за транзакцията е по-висока от средствата, получени от нея."
-
 msgid "Incorrect password"
 msgstr "Грешна парола"
 
@@ -2085,18 +2022,6 @@ msgstr "Относно Electrum"
 msgctxt "About|"
 msgid "Version"
 msgstr "Версия"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "Версия на протокола"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Версия на Qt"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "Версия на PyQt"
 
 msgctxt "About|"
 msgid "License"

@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Dutch\n"
 "Language: nl_NL\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -1040,9 +1040,6 @@ msgstr "Meerdere wisselgeldadressen gebruiken"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Gebruik in sommige gevallen tot drie wisselgeldadressen om grotere bedragen op te delen en het ontvangstadres te verdoezelen."
-
-msgid "This may result in higher transactions fees."
-msgstr "Dit kan zorgen voor hogere transactievergoedingen."
 
 msgid "Tools"
 msgstr "Tools"
@@ -2491,6 +2488,9 @@ msgstr "Exporteer betaalverzoeken"
 msgid "Delete expired requests"
 msgstr "Verwijder verlopen verzoeken"
 
+msgid "{} seconds"
+msgstr "{} seconden"
+
 msgid "Expiration period of your request."
 msgstr "Vervaldatum van je betaalverzoek."
 
@@ -3461,17 +3461,11 @@ msgstr "medeondertekenaar"
 msgid "Keystore"
 msgstr "Sleutelopslag"
 
-msgid "Cannot disable keystore: You have active lightning channels"
-msgstr "Kan sleutelopslag niet uitzetten. Je hebt actieve lightning kanalen"
-
 msgid "Disable keystore? This will make the keystore watching-only."
 msgstr "Uitschakelen sleutelopslag? Dit zal de sleutelopslag alleen-kijken maken."
 
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr "Merk op dat dit portemonneebestand versleuteling uit zet, omdat het je hardware apparaat gebruikt."
-
-msgid "Keystore not found in this wallet"
-msgstr "Sleutelopslag niet gevonden in deze portemonnee"
 
 msgid "Network and server configuration"
 msgstr "Netwerk en server instellingen"
@@ -4291,123 +4285,6 @@ msgstr "Versiedatum"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "Dit apparaat onthult geen xpubs met 'non-hardened' derivatiepad"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Apparaatcommunicatiefout. Ontkoppel uw Digital Bitbox en sluit hem opnieuw aan."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Voer het wachtwoord in dat werd gebruikt bij het maken van de back-up:"
-
-msgid "Password must have at least 4 characters."
-msgstr "Wachtwoord moet minstens 4 tekens bevatten."
-
-msgid "Enter password:"
-msgstr "Wachtwoord invoeren:"
-
-msgid "Password must have less than 64 characters."
-msgstr "Wachtwoord moet minder dan 64 tekens bevatten."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Een ongeïnitialiseerde Digital Bitbox werd gedetecteerd."
-
-msgid "Enter a new password below."
-msgstr "Voer hieronder een nieuw wachtwoord in."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "ONTHOUD HET WACHTWOORD!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "U heeft geen toegang tot uw munten of een back-up zonder het wachtwoord."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Een back-up wordt automatisch opgeslagen bij het genereren van een nieuwe portemonnee."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Voer uw Digital Bitbox-wachtwoord in:"
-
-msgid "Incorrect password entered."
-msgstr "Onjuist wachtwoord ingevoerd."
-
-msgid "Unexpected error occurred."
-msgstr "Onverwachte fout opgetreden."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "De Digital Bitbox is reeds voorzien van een seed. Kies een optie:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Een portemonnee maken van de huidige seed"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Digtal Bitbox verwijderen"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "Volledige 2FA ingeschakeld. Dit wordt nog niet ondersteund."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Kies hoe u uw Digital Bitbox wilt initialiseren:"
-
-msgid "Generate a new random wallet"
-msgstr "Een nieuwe willekeurige portemonnee genereren"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Een portemonnee laden van de micro-SD-kaart"
-
-msgid "Do not pair"
-msgstr "Niet koppelen"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Koppeling importeren van het desktopprogramma van Digital Bitbox"
-
-msgid "Mobile pairing options"
-msgstr "Mobielkoppelopties"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Weet u zeker dat u zeker dat u de Digital Bitbox wilt wissen?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Om door te gaan raakt u het licht van Digital Bitbox 3 seconden aan."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Om te annuleren raakt u kort het licht aan of wacht u op de time-out."
-
-msgid "Choose a backup file:"
-msgstr "Kies een back-upbestand:"
-
-msgid "Loading backup..."
-msgstr "Back-up laden..."
-
-msgid "Could not sign message."
-msgstr "Kon bericht niet ondertekenen."
-
-msgid "Signing message ..."
-msgstr "Bericht ondertekenen..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Om door te gaan raakt u het knipperlicht van Digital Bitbox 3 seconden aan."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Om te annuleren raakt u kort het knipperlicht aan of wacht u op de time-out."
-
-msgid "Could not sign message"
-msgstr "Kon bericht niet ondertekenen"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Grote transactie ondertekenen. Wees alstublieft geduldig..."
-
-msgid "(Touch {} of {})"
-msgstr "(Aanraking {} van {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Deze functie is alleen beschikbaar nadat uw {} gekoppeld is aan een mobiel apparaat."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Deze functie is alleen beschikbaar voor p2pkh-sleutelopslagen bij gebruik van {}."
-
-msgid "Device erased"
-msgstr "Apparaat gewist"
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Versleuteling en ontsleuteling zijn niet geïmplementeerd door {}"
 
@@ -4947,39 +4824,6 @@ msgstr "Rechterzijde"
 msgid "Bottom"
 msgstr "Onder"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Kies op uw {}-apparaat waar u uw wachtzin wilt invoeren"
-
-msgid "{:d} words"
-msgstr "{:d} woorden"
-
-msgid "Choose Homescreen"
-msgstr "Startscherm kiezen"
-
-msgid "Homescreen"
-msgstr "Startscherm"
-
-msgid "Change..."
-msgstr "Wijzigen..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "Benodigd 'PIL'-pakket is niet beschikbaar - Installeer deze."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "U kunt het startscherm van uw apparaat personaliseren. U dient een {} x {} monochrome zwartwitafbeelding te kiezen."
-
-msgid "Safe-T Setup"
-msgstr "Safe-T Setup"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"U zult worden gevraagd 24 woorden in te voeren, ongeacht de daadwerkelijke lengte van uw seed. Als u een woord verkeerd invoert of spelt, kunt u het niet wijzigen of teruggaan - u moet helemaal opnieuw beginnen.\n"
-"\n"
-"Dus voer de woorden zorgvuldig in!"
-
 msgid "What Is Timelock Recovery?"
 msgstr "Wat is Timelock Recovery?"
 
@@ -5136,6 +4980,9 @@ msgstr "Opslaan Annulering Plan PDF..."
 msgid "Complete the initialization process on your {} device"
 msgstr "Voltooi het initialisatieproces op uw {}-apparaat"
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Kies op uw {}-apparaat waar u uw wachtzin wilt invoeren"
+
 msgid "Please enter your passphrase on the {} device"
 msgstr "Vul uw wachtzin in op het {}-apparaat"
 
@@ -5185,6 +5032,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Seed/share-lengte selecteren:"
 
+msgid "{:d} words"
+msgstr "{:d} woorden"
+
 msgid "Select seed length:"
 msgstr "Selecteer seed-lengte:"
 
@@ -5209,8 +5059,20 @@ msgstr "Aanzetten 'seedless' mode"
 msgid "Firmware version too old."
 msgstr "Firmware-versie te oud."
 
+msgid "Choose Homescreen"
+msgstr "Startscherm kiezen"
+
+msgid "Homescreen"
+msgstr "Startscherm"
+
+msgid "Change..."
+msgstr "Wijzigen..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "Benodigd 'PIL'-pakket is niet beschikbaar - Installeer deze of gebruik de Trezor-website als aternatief."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "U kunt het startscherm van uw apparaat personaliseren. U dient een {} x {} monochrome zwartwitafbeelding te kiezen."
 
 msgid "Trezor Setup"
 msgstr "Trezor Setup"
@@ -5227,6 +5089,15 @@ msgstr "Kies hoe u uw {} wilt initialiseren."
 
 msgid "Trezor Pairing"
 msgstr "Trezor Koppelen"
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"U zult worden gevraagd 24 woorden in te voeren, ongeacht de daadwerkelijke lengte van uw seed. Als u een woord verkeerd invoert of spelt, kunt u het niet wijzigen of teruggaan - u moet helemaal opnieuw beginnen.\n"
+"\n"
+"Dus voer de woorden zorgvuldig in!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Vul uw Google Authenticator-code in:"
@@ -5658,9 +5529,6 @@ msgstr "Terugbetaling transactie"
 msgid "Insufficient funds"
 msgstr "Saldo niet toereikend"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "De vergoeding voor de transactie is hoger dan het herwonnen saldo."
-
 msgid "Dynamic fee estimates not available"
 msgstr "Dynamische vergoeding verwachtingen niet beschikbaar"
 
@@ -5684,9 +5552,6 @@ msgstr "{} geleden"
 
 msgid "in {}"
 msgstr "in {}"
-
-msgid "{} seconds"
-msgstr "{} seconden"
 
 msgid "less than a minute"
 msgstr "minder dan een minuut"
@@ -5990,18 +5855,6 @@ msgstr "Over Electrum"
 msgctxt "About|"
 msgid "Version"
 msgstr "Versie"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "Protocol versie"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Qt Versie"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "PyQt-versie"
 
 msgctxt "About|"
 msgid "License"
@@ -6558,10 +6411,6 @@ msgstr "Meerdere wisselgeldadressen gebruiken"
 msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Gebruik in sommige gevallen tot drie wisselgeldadressen om grotere bedragen op te delen en het ontvangstadres te verdoezelen."
-
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Dit kan zorgen voor hogere transactievergoedingen."
 
 msgctxt "ConfirmTxDialog|"
 msgid "Inputs (%1)"
@@ -7538,18 +7387,6 @@ msgstr "Nieuwe vergoeding"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Opties"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Afronding van outputwaarde inschakelen"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "Gebruik in sommige gevallen tot drie wisselgeldadressen om grotere bedragen op te delen en het ontvangstadres te verdoezelen."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Dit kan zorgen voor hogere transactievergoedingen."
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"

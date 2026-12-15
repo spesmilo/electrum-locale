@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Czech\n"
 "Language: cs_CZ\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 3;\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -467,6 +467,9 @@ msgstr "Swap selhal"
 msgid "Swap cancelled"
 msgstr "Swap zrušen"
 
+msgid "Swap was already funded, refusing to cancel"
+msgstr "Swap byl již financován, odmítám zrušení"
+
 msgid "Timeout"
 msgstr "Časový limit"
 
@@ -476,8 +479,14 @@ msgstr "Jste offline."
 msgid "Confirm Lightning swap?"
 msgstr "Potvrdit Lightning swap?"
 
+msgid "Invalid transaction"
+msgstr "Neplatná transakce"
+
 msgid "removed"
 msgstr "odebráno"
+
+msgid "Transaction not found"
+msgstr "Transakce nenalezena"
 
 msgid "Are you sure you want to remove this transaction?"
 msgstr "Opravdu chcete tuto transakci odebrat?"
@@ -678,7 +687,7 @@ msgid "Tx"
 msgstr "Tx"
 
 msgid "change"
-msgstr "drobné mince"
+msgstr "drobné"
 
 msgid "receiving"
 msgstr "přijímání"
@@ -1017,7 +1026,7 @@ msgid "LockTime"
 msgstr "LockTime"
 
 msgid "To somewhat protect your privacy, Electrum tries to create change with similar precision to other outputs."
-msgstr "Aby se trochu ochránilo vaše soukromí, Electrum se snaží vytvořit výdaj s podobnou přesností jako u jiných výstupů."
+msgstr "Aby se trochu ochránilo vaše soukromí, Electrum se snaží vytvořit výstup drobných s podobnou přesností jako u jiných výstupů."
 
 msgid "At most 100 satoshis might be lost due to this rounding."
 msgstr "V důsledku tohoto zaokrouhlení by mohlo být ztraceno maximálně 100 satoshi."
@@ -1029,7 +1038,7 @@ msgid "Preferences"
 msgstr "Nastavení"
 
 msgid "Also, dust is not kept as change, but added to the fee."
-msgstr "Také prachové částky nejsou udržovány jako drobné mince, ale připočítávjí se k poplatku."
+msgstr "Také prachové částky nejsou udržovány jako drobné mince, ale připočítávají se k poplatku."
 
 msgid "Also, when batching RBF transactions, BIP 125 imposes a lower bound on the fee."
 msgstr "Také při dávkování RBF transakcí, BIP 125 ukládá nižší hranici poplatku."
@@ -1071,19 +1080,19 @@ msgid "Requires a wallet with Lightning network support."
 msgstr "Vyžaduje peněženku s podporou sítě Lightning."
 
 msgid "Use change addresses"
-msgstr "Používat change adresy"
+msgstr "Používat adresy pro drobné"
 
 msgid "Using change addresses makes it more difficult for other people to track your transactions."
-msgstr "Používáním change adres je pro ostatní obtížnější dohledat vaše transakce."
+msgstr "Používáním adres pro drobné je pro ostatní obtížnější dohledat vaše transakce."
 
 msgid "Use multiple change addresses"
-msgstr "Použít několik change adres"
+msgstr "Použít více adres pro drobné"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "V některých případech použijte až 3 adresy, aby se rozdělila velká částka mincí a skryla adresu příjemce."
+msgstr "V některých případech použijte až 3 adresy pro drobné, aby se předešlo převodu příliš vysokých částek mincí a k zamaskování skutečné adresy příjemce."
 
-msgid "This may result in higher transactions fees."
-msgstr "Toto může způsobit navýšení poplatku za transakci."
+msgid "This may result in higher transaction fees."
+msgstr "Toto může způsobit zvýšení poplatků za transakce."
 
 msgid "Tools"
 msgstr "Nástroje"
@@ -1106,6 +1115,9 @@ msgstr "Příprava transakce..."
 msgid "Fee estimates not available. Please set a fixed fee or feerate."
 msgstr "Odhad poplatku není k dispozici. Nastavte prosím pevný poplatek nebo jeho sazbu."
 
+msgid "Change stays on-chain (Lightning not enabled)."
+msgstr "Drobné zůstávají on-chain (Lightning není zapnut)."
+
 msgid "This transaction will spend unconfirmed coins."
 msgstr "Tato transakce utratí neověřené mince."
 
@@ -1113,13 +1125,13 @@ msgid "This payment will be merged with another existing transaction."
 msgstr "Tato platba bude sloučena s jinou existující transakcí."
 
 msgid "This transaction has {} change outputs."
-msgstr "Tato transakce má {} change výstupů."
+msgstr "Tato transakce má {} výstupů pro drobné."
 
 msgid "Make sure you pay enough mining fees; you will not be able to bump the fee later."
 msgstr "Ujistěte se, že platíte dostatečně vysoký poplatek za těžbu; později nebudete moci poplatek navýšit."
 
 msgid "Can't show preview when sending change to lightning"
-msgstr "Nelze zobrazit náhled při odesílání změny do lightning."
+msgstr "Nelze zobrazit náhled při odesílání drobných do lightning"
 
 msgid "You send"
 msgstr "Odesíláte"
@@ -2124,6 +2136,9 @@ msgstr "Pro aktivaci změn prosím restartujte Electrum"
 msgid "Are you sure you want to close Electrum?"
 msgstr "Opravdu chcete zavřít Electrum?"
 
+msgid "An ongoing operation requires you to stay online:"
+msgstr "Probíhající operace vyžaduje, abyste zůstali připojeni k internetu:"
+
 msgid "Pending channel force-close"
 msgstr "Probíhá nucené uzavření kanálu"
 
@@ -2349,6 +2364,9 @@ msgstr "Vložte prosím heslo"
 msgid "Author"
 msgstr "Autor"
 
+msgid "Installed version"
+msgstr "Nainstalovaná verze"
+
 msgid "Requires"
 msgstr "Požadavek"
 
@@ -2427,8 +2445,17 @@ msgstr "Automatické nastavení bylo úspěšné. Nyní můžete nainstalovat pl
 msgid "Select your plugin zipfile"
 msgstr "Vyberte soubor zip vašeho pluginu"
 
+msgid "Plugin {} already installed."
+msgstr "Plugin {} je již nainstalován."
+
+msgid "Please restart Electrum to use the new version."
+msgstr "Pro použití nové verze prosím restartujte Electrum."
+
 msgid "Remove plugin '{}'?"
 msgstr "Odebrat plugin '{}'?"
+
+msgid "Please restart Electrum to finish removing the plugin."
+msgstr "Pro dokončení odebrání pluginu prosím restartujte Electrum."
 
 msgid "Select where to save file"
 msgstr "Vyberte, kam chcete soubor uložit"
@@ -2451,6 +2478,9 @@ msgstr "Kopírovat Text"
 msgid "Save"
 msgstr "Uložit"
 
+msgid "QR scanning requires Qt Multimedia, which failed to load:"
+msgstr "Skenování QR vyžaduje Qt Multimedia, které se nepodařilo načíst:"
+
 msgid "Missing camera permission."
 msgstr "Chybějící oprávnění k fotoaparátu."
 
@@ -2465,6 +2495,9 @@ msgstr "&Zavřít"
 
 msgid "Cannot start QR scanner, no usable camera found."
 msgstr "Nelze spustit skener QR, nebyl nalezen žádný použitelný fotoaparát."
+
+msgid "The QR code does not contain valid UTF-8 text."
+msgstr "QR kód neobsahuje platný text UTF-8."
 
 msgid "Too few QR codes detected."
 msgstr "Zjištěno příliš málo QR kódů."
@@ -2564,6 +2597,9 @@ msgstr "Exportovat žádosti"
 
 msgid "Delete expired requests"
 msgstr "Smazat prošlé žádosti"
+
+msgid "{} seconds"
+msgstr "{} sekund"
 
 msgid "Expiration period of your request."
 msgstr "Doba platnosti vaší žádosti."
@@ -3061,10 +3097,10 @@ msgid "Wallet receiving address"
 msgstr "Adresa peněženky pro příjem"
 
 msgid "Change Address"
-msgstr "Change adresa"
+msgstr "Adresa pro drobné"
 
 msgid "Wallet change address"
-msgstr "Change adresa peněženky"
+msgstr "Adresa peněženky pro drobné"
 
 msgid "Accounting Address"
 msgstr "Účetní adresa"
@@ -3535,14 +3571,23 @@ msgstr "Toto keystore je aktivní (povoleno)"
 msgid "Master Public Key"
 msgstr "Hlavní veřejný klíč"
 
+msgid "Disable keystore"
+msgstr "Vypnout úložiště klíčů"
+
+msgid "Enable keystore"
+msgstr "Zapnout úložiště klíčů"
+
 msgid "Cosigner"
 msgstr "Spolupodepisovatel"
 
 msgid "Keystore"
 msgstr "Úložiště klíčů"
 
-msgid "Cannot disable keystore: You have active lightning channels"
-msgstr "Nelze zakázat keystore: Máte aktivní kanály lightning"
+msgid "Cannot disable keystore: you have lightning channels that are not fully closed, or pending submarine swaps."
+msgstr "Nelze vypnout úložiště klíčů: máte kanály Lightning, které nejsou zcela uzavřené, nebo probíhající submarine swapy."
+
+msgid "Lightning needs the keystore to sign transactions, e.g. to sweep funds after a channel was force-closed."
+msgstr "Lightning potřebuje úložiště klíčů pro podepisování transakcí, např. pro sweep prostředků po vynuceném uzavření kanálu."
 
 msgid "Disable keystore? This will make the keystore watching-only."
 msgstr "Zakázat keystore? Keystore bude poté přístupné jen pro prohlížení."
@@ -3550,8 +3595,14 @@ msgstr "Zakázat keystore? Keystore bude poté přístupné jen pro prohlížen�
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr "Berte na vědomí, že toto způsobí vypnutí šifrování souboru peněženky, protože používá vaši hardwarovou peněženku."
 
-msgid "Keystore not found in this wallet"
-msgstr "Keystore nenalezeno v této peněžence"
+msgid "Note that this will remove the wallet password, because it only protects this keystore."
+msgstr "Berte na vědomí, že toto odebere heslo peněženky, protože chrání jen toto úložiště klíčů."
+
+msgid "If you enable the keystore again later, set a new password to protect it."
+msgstr "Pokud později znovu povolíte úložiště klíčů, nastavte nové heslo k jeho ochraně."
+
+msgid "The provided seed or hardware device does not match this keystore."
+msgstr "Poskytnutý seed nebo fyzické zařízení neodpovídá tomuto úložišti klíčů."
 
 msgid "Network and server configuration"
 msgstr "Nastavení sítě a serveru"
@@ -3831,6 +3882,12 @@ msgstr "Přeskenovat zařízení"
 
 msgid "Add plugin"
 msgstr "Přidat plugin"
+
+msgid "Hide debug message"
+msgstr "Skrýt zprávu ladění"
+
+msgid "Show debug message"
+msgstr "Zobrazit zprávu ladění"
 
 msgid "initialized"
 msgstr "inicializováno"
@@ -4126,6 +4183,15 @@ msgstr "1 den"
 msgid "1 week"
 msgstr "1 týden"
 
+msgid "Cannot read wallet file"
+msgstr "Nelze číst soubor peněženky"
+
+msgid "Malformed wallet file"
+msgstr "Neplatný formát souboru peněženky"
+
+msgid "This seed cannot be shown as words. Keep the seed phrase the wallet was restored from."
+msgstr "Tento seed nelze zobrazit jako slova. Uschovejte seed frázi, ze které byla peněženka obnovena."
+
 msgid "Destination node"
 msgstr "Cílový uzel"
 
@@ -4146,6 +4212,33 @@ msgstr ".onion adresa, ale bez nakonfigurované proxy"
 
 msgid "Hostname does not resolve (getaddrinfo failed)"
 msgstr "Název hostitele nelze vyřešit (funkace getaddrinfo selhala)"
+
+msgid "Outdated channel backups"
+msgstr "Zastaralé zálohy kanálu"
+
+msgid "This wallet contains old (v0) channel backups that can only be used to recover channel funds in some scenarios. They were exported with an older version of Electrum."
+msgstr "Tato peněženka obsahuje staré (v0) zálohy kanálů, které lze použít k obnovení prostředků v kanálech pouze v některých případech. Export proběhl pomocí starší verze programu Electrum."
+
+msgid "Please import new backups, exported by the wallet these channels belong to."
+msgstr "Prosím, importujte nové zálohy, které exportovala peněženka, k níž tyto kanály patří."
+
+msgid "The Lightning channels of this wallet cannot be recovered from seed."
+msgstr "Lightning kanály této peněženky nelze obnovit pomocí seed fráze."
+
+msgid "Channel backups that were exported with an older version of Electrum cannot be used to request a force close of these channels."
+msgstr "Zálohy kanálů, které byly exportovány ve starší verzi aplikace Electrum, nelze použít k podání žádosti o vynucené uzavření těchto kanálů."
+
+msgid "Please export new channel backups and store them in a safe place."
+msgstr "Prosím, exportujte zálohy nových kanálů a uložte je na bezpečném místě."
+
+msgid "Unusable channel backups"
+msgstr "Nepoužitelné zálohy kanálů"
+
+msgid "This wallet contains old (v2) channel backups that cannot be used to request a force close, because they were exported with an older version of Electrum."
+msgstr "Tato peněženka obsahuje staré (v2) zálohy kanálů, které nelze použít k podání žádosti o vynucené uzavření, protože byly exportovány pomocí starší verze aplikace Electrum."
+
+msgid "If you have lost access to that wallet, please open an issue on GitHub."
+msgstr "Pokud jste ztratili přístup k dané peněžence, otevřete prosím issue na GitHubu."
 
 msgid "Forwarding"
 msgstr "Forwarding"
@@ -4179,6 +4272,12 @@ msgstr "Chybějící částka"
 
 msgid "Invoice wants us to risk locking funds for unreasonably long."
 msgstr "Faktura obnáší, abychom riskovali uzamčení finančních prostředků na nepřiměřeně dlouhou dobu."
+
+msgid "You already have a newer version of this backup in your wallet."
+msgstr "Ve své peněžence již máte novější verzi této zálohy."
+
+msgid "The channel backup you imported cannot be used to request a force close. Please generate a new backup. If you lost your wallet data, please open an issue on GitHub."
+msgstr "Zálohu kanálu, kterou jste importovali, nelze použít k podání žádosti o vynucené uzavření. Vytvořte prosím novou zálohu. Pokud jste ztratili data peněženky, otevřete prosím issue na GitHubu."
 
 msgid "Please enable gossip"
 msgstr "Prosím povolte gossipy"
@@ -4267,6 +4366,9 @@ msgstr "Číst z mikrofonu"
 msgid "Send to speaker"
 msgstr "Odeslat do reproduktoru"
 
+msgid "The BitBox02 is not paired. Please reconnect it and try again."
+msgstr "BitBox02 není spárován. Zkuste jej znovu připojit a opakovat akci."
+
 msgid ""
 "Failed to register multisig\n"
 "account configuration on BitBox02"
@@ -4335,6 +4437,9 @@ msgstr "Exportovat multisig pro Coldcard jako soubor"
 msgid "Export multisig to Coldcard via USB"
 msgstr "Exportovat multisig do Coldcard přes USB"
 
+msgid "{} not connected."
+msgstr "{} nepřipojeno."
+
 msgid "Wallet setup file '{}' imported successfully."
 msgstr "Soubor nastavení peněženky '{}' úspěšně importován."
 
@@ -4367,123 +4472,6 @@ msgstr "Datum buildu"
 
 msgid "Bootloader"
 msgstr "Bootloader"
-
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "Toto zařízení neodhaluje xpubs odpovídající netvrzeným cestám"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Chyba komunikace zařízení. Odpojte a znovu připojte váš Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Zadejte heslo použité při tvorbě zálohy:"
-
-msgid "Password must have at least 4 characters."
-msgstr "Heslo musí obsahovat nejméně 4 znaky."
-
-msgid "Enter password:"
-msgstr "Zadejte heslo:"
-
-msgid "Password must have less than 64 characters."
-msgstr "Heslo musí mít méně než 64 znaků."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Je rozpoznána nezavedená Digital Bitbox."
-
-msgid "Enter a new password below."
-msgstr "Níže zadejte nové heslo."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "PAMATUJTE SI HESLO!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "Bez hesla nemáte přístup ke svým mincím ani zálohám."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Při generování nové peněženky se záloha automaticky uloží."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Zadajte heslo vašeho Digital Bitboxu:"
-
-msgid "Incorrect password entered."
-msgstr "Bylo zadáno nesprávné heslo."
-
-msgid "Unexpected error occurred."
-msgstr "Došlo k neočekávané chybě."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "Digital Bitbox je již seedován. Zvolte možnost:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Vytvořit peněženku pomocí aktuálního seedu"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Smazat Digital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "Povolena úplná 2FA. Zatím není podporována."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Vyberte, jak inicializovat Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Vytvořit novou náhodnou peněženku"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Načíst peněženku z micro SD karty"
-
-msgid "Do not pair"
-msgstr "Nepárovat"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Importujte párování z aplikace Digital Bitbox pro počítač"
-
-msgid "Mobile pairing options"
-msgstr "Možnosti párování mobilních zařízení"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Opravdu chcete vymazat Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Pro pokračováná se dotkněte světla Digital Bitboxu na 3 sekundy."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Pro zrušení se krátce dotkněte světla nebo počkejte na vypršení časového limitu."
-
-msgid "Choose a backup file:"
-msgstr "Vyberte záložní soubor:"
-
-msgid "Loading backup..."
-msgstr "Načítání zálohy..."
-
-msgid "Could not sign message."
-msgstr "Nelze podepsat zprávu."
-
-msgid "Signing message ..."
-msgstr "Podepisuje se zpráva..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Pro pokračování se dotkněte blikajícího světla Digital Bitboxu na 3 sekundy."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Pro zrušení stiskněte krátce blikající světlo nebo počkejte na vypršení časového limitu."
-
-msgid "Could not sign message"
-msgstr "Nelze podepsat zprávu"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Podepisuje se velká transakce. Prosím, buďte trpěliví..."
-
-msgid "(Touch {} of {})"
-msgstr "(Touch {} of {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Tato funkce je k dispozici pouze po spárování zařízení {} s mobilním zařízením."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Tato funkce je k dispozici pouze pro úložiště klíčů p2pkh, když používáte zařízení {}."
-
-msgid "Device erased"
-msgstr "Zařízení vymazáno"
 
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Šifrování a dešifrování není implementováno {}"
@@ -5051,39 +5039,6 @@ msgstr "Pravá strana"
 msgid "Bottom"
 msgstr "Spodek"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Na svém zařízení {} vyberte, kde zadáte bezpečnostní frázi"
-
-msgid "{:d} words"
-msgstr "{:d} slov"
-
-msgid "Choose Homescreen"
-msgstr "Zvolte úvodní obrazovku"
-
-msgid "Homescreen"
-msgstr "Domovská obrazovka"
-
-msgid "Change..."
-msgstr "Změnit..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "Požadovaný balíček „PIL“ není k dispozici - nainstalujte jej."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "Můžete si personalizovat domovskou obrazovku na svém zařízení. Musíte si vybrat černobílý obrázek velikosti {} x {}."
-
-msgid "Safe-T Setup"
-msgstr "Nastavení Safe-T"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"Budete požádáni o zadání 24 slov bez ohledu na skutečnou délku vašeho seedu. Pokud zadáte nesprávné slovo nebo ho nesprávně napíšete, nemůžete jej změnit ani se vrátit - budete muset začít znovu od začátku.\n"
-"\n"
-"Tak slova prosím zadávejte pečlivě!"
-
 msgid "I understand that the Timelock Recovery plan will be broken if I keep using this wallet"
 msgstr "Rozumím, že plán obnovy časového zámku bude nefunkční, pokud budu nadále používat tuto peněženku"
 
@@ -5258,6 +5213,9 @@ msgstr "Uložit PDF plánu zrušení..."
 msgid "Complete the initialization process on your {} device"
 msgstr "Dokončete proces inicializace na svém zařízení {}"
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Na svém zařízení {} vyberte, kde zadáte bezpečnostní frázi"
+
 msgid "Please enter your passphrase on the {} device"
 msgstr "Zadejte svou bezpečnostní frázi na zařízení {}"
 
@@ -5307,6 +5265,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Vyberte délku seedu/podílu:"
 
+msgid "{:d} words"
+msgstr "{:d} slov"
+
 msgid "Select seed length:"
 msgstr "Vyberte délku seedu:"
 
@@ -5331,8 +5292,20 @@ msgstr "Povolit režim bez seedu"
 msgid "Firmware version too old."
 msgstr "Verze firmwaru je příliš stará."
 
+msgid "Choose Homescreen"
+msgstr "Zvolte úvodní obrazovku"
+
+msgid "Homescreen"
+msgstr "Domovská obrazovka"
+
+msgid "Change..."
+msgstr "Změnit..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "Požadovaný balíček „PIL“ není k dispozici - Nainstalujte jej, nebo místo toho použijte webovou stránku Trezoru."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Můžete si personalizovat domovskou obrazovku na svém zařízení. Musíte si vybrat černobílý obrázek velikosti {} x {}."
 
 msgid "Trezor Setup"
 msgstr "Nastavení Trezoru"
@@ -5349,6 +5322,15 @@ msgstr "Vyberte, jak chcete inicializovat svůj {}."
 
 msgid "Trezor Pairing"
 msgstr "Párování trezoru"
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Budete požádáni o zadání 24 slov bez ohledu na skutečnou délku vašeho seedu. Pokud zadáte nesprávné slovo nebo ho nesprávně napíšete, nemůžete jej změnit ani se vrátit - budete muset začít znovu od začátku.\n"
+"\n"
+"Tak slova prosím zadávejte pečlivě!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Zadejte prosím svůj kód Google Authenticator:"
@@ -5497,6 +5479,9 @@ msgstr "Tato služba používá vícepodpisovou peněženku, ve které vlastnít
 msgid "Enter the seed for your 2-factor wallet:"
 msgstr "Zadejte seed pro vaši 2-faktorovou peněženku:"
 
+msgid "The QR detection library is not available."
+msgstr "Knihovna pro rozpoznání QR není k dispozici."
+
 msgid "Select server automatically"
 msgstr "Vybrat server automaticky"
 
@@ -5535,7 +5520,7 @@ msgid "Enable output value rounding"
 msgstr "Povolit zaokrouhlování výstupní hodnoty"
 
 msgid "Set the value of the change output so that it has similar precision to the other outputs."
-msgstr "Nastavte hodnotu vráceného výstupu tak, aby měla podobnou přesnost jako ostatní výstupy."
+msgstr "Nastavte hodnotu vráceného výstupu drobných tak, aby měla podobnou přesnost jako ostatní výstupy."
 
 msgid "This might improve your privacy somewhat."
 msgstr "To by mohlo trochu zlepšit vaše soukromí."
@@ -5544,7 +5529,10 @@ msgid "If enabled, at most 100 satoshis might be lost due to this, per transacti
 msgstr "Pokud je povoleno, v důsledku toho můžete ztrátit maximálně 100 satoshi za transakci."
 
 msgid "Send change to Lightning"
-msgstr "Odesílat change na Lightning"
+msgstr "Odesílat drobné na Lightning"
+
+msgid "When possible, send transaction change to your Lightning balance using a swap. Swap fees apply. Otherwise, change stays on-chain."
+msgstr "Pokud je to možné, převeďte drobné z transakce na svůj zůstatek Lightning pomocí swapu. Na swapové transakce se vztahují poplatky. V opačném případě zůstanou drobné on-chain."
 
 msgid "Submarine Payments"
 msgstr "Submarine platby"
@@ -5692,6 +5680,9 @@ msgstr "Video zařízení"
 msgid "For scanning QR codes."
 msgstr "Pro skenování QR kódů."
 
+msgid "QR scanning requires Qt Multimedia and zxing-cpp."
+msgstr "Skenování QR vyžaduje Qt Multimedia a zxing-cpp."
+
 msgid "OpenAlias record, used to receive coins and to sign payment requests."
 msgstr "OpenAlias záznam, používán k obdržení mincí a k podepsání vyžádané platby."
 
@@ -5773,14 +5764,47 @@ msgstr "{} z {} podílů je potřeba ze skupiny {}"
 msgid "Invalid mnemonic word"
 msgstr "Neplatné mnemotechnické slovo"
 
+msgid "Cannot read wallet file. (not an Electrum wallet file?)"
+msgstr "Nelze číst soubor peněženky. (nejde o soubor peněženky Electrum?)"
+
 msgid "The swap server errored or is unreachable."
 msgstr "Na serveru swapu došlo k chybě nebo je nedostupný."
+
+msgid "Fetching swap providers..."
+msgstr "Získávání poskytovatelů swapu..."
+
+msgid "Change stays on-chain"
+msgstr "Drobné zůstávají on-chain"
+
+msgid "Sending change to Lightning balance"
+msgstr "Odesílání drobných na zůstatek Lightning"
 
 msgid "Swap fees:"
 msgstr "Poplatky swapu:"
 
+msgid "change amount is larger than your Lightning receive capacity"
+msgstr "částka pro drobné je vyšší než vaše kapacita pro příjem Lightning"
+
+msgid "amount below the swap provider's minimum value of {}"
+msgstr "částka je pod minimální hodnotou poskytovatele swapu {}"
+
+msgid "amount exceeds the swap provider's maximum value of {}"
+msgstr "částka překračuje maximální hodnotou poskytovatele swapu {}"
+
+msgid "the configured swap provider is not available"
+msgstr "nastavený poskytovatel swapu není k dispozici"
+
+msgid "select a swap provider if you want to send it to Lightning"
+msgstr "vyberte poskytovatele swapu, pokud chcete odesílat do Lightning"
+
 msgid "Total swap costs are insane."
 msgstr "Celkové náklady na swap jsou šílené."
+
+msgid "Mining fee prepayment requested by the swap provider is too high: {} (maximum: {})."
+msgstr "Předplatba za těžbu, kterou požaduje poskytovatel swapu, je příliš vysoká {} (maximum: {})."
+
+msgid "Please select a different swap provider."
+msgstr "Vyberte prosím jiného poskytovatele swapu."
 
 msgid "Swap amount outside of providers limits"
 msgstr "Částka swapu je mimo limity poskytovatele"
@@ -5809,9 +5833,6 @@ msgstr "Swap přenos selhal."
 msgid "Insufficient funds"
 msgstr "Nedostatek finančních prostředků"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "Poplatek za transakci je vyšší než finanční prostředky z ní získané."
-
 msgid "Dynamic fee estimates not available"
 msgstr "Odhady dynamických poplatků nejsou k dispozici"
 
@@ -5820,6 +5841,12 @@ msgstr "Nesprávné heslo"
 
 msgid "Transaction is unrelated to this wallet."
 msgstr "Transakce s touto peněženkou nesouvisí."
+
+msgid "Transaction has an invalid signature."
+msgstr "Transakce má neplatný podpis."
+
+msgid "The signatures of this transaction cannot be verified."
+msgstr "Podpisy této transakce nemohou být ověřeny."
 
 msgid "Failed to import from file."
 msgstr "Import ze souboru se nezdařil."
@@ -5835,9 +5862,6 @@ msgstr "{} v minulosti"
 
 msgid "in {}"
 msgstr "za {}"
-
-msgid "{} seconds"
-msgstr "{} sekund"
 
 msgid "less than a minute"
 msgstr "méně než minutu"
@@ -5911,6 +5935,9 @@ msgstr "Zachovat platbu"
 msgid "Decrease payment"
 msgstr "Snížit platbu"
 
+msgid "Invalid label format"
+msgstr "Neplatný formát štítku"
+
 msgid "Invalid bitcoin address: {}"
 msgstr "Neplatná bitcoinová adresa: {}"
 
@@ -5945,7 +5972,7 @@ msgid "Transaction is final"
 msgstr "Transakce je dokončena"
 
 msgid "All outputs are non-change is_mine"
-msgstr "Všechny výstupy jsou beze změny is_mine"
+msgstr "Všechny výstupy nejsou výstupy drobných a is_mine"
 
 msgid "Could not figure out which outputs to keep"
 msgstr "Nelze zjistit, které výstupy zachovat"
@@ -5977,6 +6004,12 @@ msgstr "Podepisování adresou ve skutečnosti znamená podepisování odpovída
 msgid "The operation is undefined. Not just in Electrum, but in general."
 msgstr "Operace není definována. Nejen v Electrum, ale obecně."
 
+msgid "Decrypting messages is currently not implemented for multisig wallets."
+msgstr "Dešifrování zpráv není u peněženek s více podpisy v současné době implementováno."
+
+msgid "Pubkey unrelated to wallet."
+msgstr "Veřejný klíč nesouvisí s peněženkou."
+
 msgid "Invalid Public key"
 msgstr "Neplatný veřejný klíč"
 
@@ -6006,6 +6039,9 @@ msgid ""
 msgstr ""
 "Pokud jste tuto transakci obdrželi z nedůvěryhodného zařízení, neakceptujte ji více než jednou,\n"
 "jinak byste mohli zaplatit jiný poplatek."
+
+msgid "Input {} is using an unknown sighash."
+msgstr "Vstup {} používá neznámý sighash."
 
 msgid "Input {} is marked SIGHASH_NONE."
 msgstr "Vstup {} je označen SIGHASH_NONE."
@@ -6076,6 +6112,9 @@ msgstr "Dostatečnou kapacitu můžete mít, pokud provedete swap části vašic
 msgid "({} are frozen)"
 msgstr "({} jsou zmrazeny)"
 
+msgid "{} new transactions"
+msgstr "{} nových transakcí"
+
 msgid "{} new transactions:"
 msgstr "{} nových transakcí:"
 
@@ -6105,6 +6144,12 @@ msgstr "adresa je už v peněžence"
 
 msgid "Cannot delete last remaining address from wallet"
 msgstr "Z peněženky není možné odstranit poslední zbývající adresu"
+
+msgid "Unknown wallet type: {}"
+msgstr "Neznámý typ peněženky: {}"
+
+msgid "Unable to tell wallet type. Is this even a wallet file?"
+msgstr "Není možné říci o jaký typ peněženky jde. Je to opravdu soubor peněženky?"
 
 msgid ""
 "This wallet file was created for a different network/chain.\n"
@@ -6140,18 +6185,6 @@ msgid "Version"
 msgstr "Verze"
 
 msgctxt "About|"
-msgid "Protocol version"
-msgstr "Verze protokolu"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Verze Qt"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "Verze PyQt"
-
-msgctxt "About|"
 msgid "License"
 msgstr "Licence"
 
@@ -6170,6 +6203,14 @@ msgstr "Vývojáři"
 msgctxt "About|"
 msgid "Distributed by Electrum Technologies GmbH"
 msgstr "Distribuováno společností Electrum Technologies GmbH"
+
+msgctxt "About|"
+msgid "Hide technical details"
+msgstr "Skrýt technické detaily"
+
+msgctxt "About|"
+msgid "Technical details"
+msgstr "Technické detaily"
 
 msgctxt "AddressDelegate|"
 msgid "<no label>"
@@ -6198,6 +6239,10 @@ msgstr "Zůstatek"
 msgctxt "AddressDetails|"
 msgid "Transactions"
 msgstr "Transakce"
+
+msgctxt "AddressDetails|"
+msgid "show..."
+msgstr "zobrazit..."
 
 msgctxt "AddressDetails|"
 msgid "Label"
@@ -6251,6 +6296,10 @@ msgctxt "AddressDetails|"
 msgid "Are you sure you want to delete this address from the wallet?"
 msgstr "Jste si jisti, že chcete z peněženky smazat tuto adresu?"
 
+msgctxt "AddressHistory|"
+msgid "Transaction history for address:"
+msgstr "Historie transakcí adresy:"
+
 msgctxt "Addresses|"
 msgid "Show Used"
 msgstr "Zobrazit použité"
@@ -6289,7 +6338,7 @@ msgstr "adresy pro příjem"
 
 msgctxt "Addresses|"
 msgid "change addresses"
-msgstr "change adresy"
+msgstr "adresy drobných"
 
 msgctxt "Addresses|"
 msgid "imported addresses"
@@ -6701,15 +6750,15 @@ msgstr "Možnosti"
 
 msgctxt "ConfirmTxDialog|"
 msgid "Use multiple change addresses"
-msgstr "Použít několik change adres"
+msgstr "Použít více adres pro drobné"
 
 msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "V některých případech použijte až 3 adresy, aby se rozdělila velká částka mincí a skryla adresu příjemce."
+msgstr "V některých případech použijte až 3 adresy pro drobné, aby se předešlo převodu příliš vysokých částek mincí a k zamaskování skutečné adresy příjemce."
 
 msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Toto může způsobit navýšení poplatku za transakci."
+msgid "This may result in higher transaction fees."
+msgstr "Toto může způsobit zvýšení poplatků za transakce."
 
 msgctxt "ConfirmTxDialog|"
 msgid "Inputs (%1)"
@@ -6916,8 +6965,16 @@ msgid "Yesterday"
 msgstr "Včera"
 
 msgctxt "History|"
+msgid "Earlier this week"
+msgstr "Začátkem tohoto týdne"
+
+msgctxt "History|"
 msgid "Last week"
 msgstr "Minulý týden"
+
+msgctxt "History|"
+msgid "Earlier this month"
+msgstr "Začátkem tohoto měsíce"
 
 msgctxt "History|"
 msgid "Last month"
@@ -7700,18 +7757,6 @@ msgid "Options"
 msgstr "Možnosti"
 
 msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Povolit zaokrouhlování výstupní hodnoty"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "V některých případech použijte až 3 adresy, aby se rozdělila velká částka mincí a skryla adresu příjemce."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Toto může způsobit navýšení poplatku za transakci."
-
-msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"
 msgstr "Vstupy (%1)"
 
@@ -7880,8 +7925,16 @@ msgid "Never"
 msgstr "Nikdy"
 
 msgctxt "ScanDialog|"
+msgid "Scan a QR code."
+msgstr "Skenovat QR kód."
+
+msgctxt "ScanDialog|"
 msgid "Cancel"
 msgstr "Zrušit"
+
+msgctxt "SendDialog|"
+msgid "Cannot import Channel Backup, Lightning not enabled."
+msgstr "Není možné importovat zálohu kanálu, Lightning není povoleno."
 
 msgctxt "SendDialog|"
 msgid "Import Channel Backup?"
@@ -7896,8 +7949,24 @@ msgid "Scan an Invoice, an Address, an LNURL or a PSBT"
 msgstr "Skenujte fakturu, adresu, LNURL, nebo PSBT"
 
 msgctxt "SendDialog|"
+msgid "Enter manually"
+msgstr "Zadat ručně"
+
+msgctxt "SendDialog|"
 msgid "Paste"
 msgstr "Vložit"
+
+msgctxt "SendDialog|"
+msgid "Clipboard is empty"
+msgstr "Schránka je prázdná"
+
+msgctxt "SendDialog|"
+msgid "Enter recipient"
+msgstr "Zadejte příjemce"
+
+msgctxt "SendDialog|"
+msgid "Recipient"
+msgstr "Příjemce"
 
 msgctxt "SendDialog|"
 msgid "Ok"

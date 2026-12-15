@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Polish\n"
 "Language: pl_PL\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : (n%10>=2 && n%10<=4) && (n%100<12 || n%100>14) ? 1 : n!=1 && (n%10>=0 && n%10<=1) || (n%10>=5 && n%10<=9) || (n%100>=12 && n%100<=14) ? 2 : 3);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -227,9 +227,6 @@ msgstr "Używaj wielu adresów reszty"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "W niektórych przypadkach można użyć maksymalnie 3 adresów reszty w celu podzielenia dużych kwot i zaciemnienia adresu odbiorcy."
-
-msgid "This may result in higher transactions fees."
-msgstr "Może to powodować wyższe opłaty za transakcje."
 
 msgid "Mining fee"
 msgstr "Prowizja górnicza"
@@ -1351,48 +1348,6 @@ msgstr "Data Kompilacji"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Błąd komunikacji urządzenia. Odłącz i podłącz swój Digital Bitbox."
-
-msgid "Enter password:"
-msgstr "Wprowadź hasło:"
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Wykryto niezainicjalizowany Digital Bitbox."
-
-msgid "Enter a new password below."
-msgstr "Wprowadź nowe hasło poniżej."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Kopia zapasowa jest zapisywana automatycznie podczas generowania nowego portfela."
-
-msgid "Create a wallet using the current seed"
-msgstr "Stwórz portfel używając aktualnego ziarna"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "Pełne 2FA włączone. Ta funkcja nie jest jeszcze wspierana."
-
-msgid "Generate a new random wallet"
-msgstr "Wygeneruj nowy, losowy portfel"
-
-msgid "Do not pair"
-msgstr "Nie paruj"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Czy na pewno chcesz usunąć Digital Bitbox?"
-
-msgid "Choose a backup file:"
-msgstr "Wybierz plik kopii zapasowej:"
-
-msgid "Could not sign message."
-msgstr "Nie można podpisać wiadomości."
-
-msgid "Could not sign message"
-msgstr "Nie można podpisać wiadomości"
-
-msgid "(Touch {} of {})"
-msgstr "(Dotknij {} z {})"
-
 msgid "Confirm the transaction output on your {} device"
 msgstr "Potwierdź dane wyjściowe transakcji na twoim urządzeniu {}"
 
@@ -1550,6 +1505,9 @@ msgstr "Ustawianie wartości:"
 msgid "Bottom"
 msgstr "Koniec"
 
+msgid "Complete the initialization process on your {} device"
+msgstr "Dokończ proces inicjalizacji na swoim urządzeniu {}"
+
 msgid "Choose Homescreen"
 msgstr "Wybierz Ekran Startowy"
 
@@ -1558,9 +1516,6 @@ msgstr "Ekran główny"
 
 msgid "Change..."
 msgstr "Zmień..."
-
-msgid "Complete the initialization process on your {} device"
-msgstr "Dokończ proces inicjalizacji na swoim urządzeniu {}"
 
 msgid "Error connecting to server"
 msgstr "Błąd połączenia z serwerem"
@@ -1766,10 +1721,6 @@ msgstr "Używaj wielu adresów reszty"
 msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "W niektórych przypadkach można użyć maksymalnie 3 adresów reszty w celu podzielenia dużych kwot i zaciemnienia adresu odbiorcy."
-
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Może to powodować wyższe opłaty za transakcje."
 
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
@@ -1990,14 +1941,6 @@ msgstr "Podbij prowizję"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Ustawienia"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "W niektórych przypadkach można użyć maksymalnie 3 adresów reszty w celu podzielenia dużych kwot i zaciemnienia adresu odbiorcy."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Może to powodować wyższe opłaty za transakcje."
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"

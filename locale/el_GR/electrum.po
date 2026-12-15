@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Greek\n"
 "Language: el_GR\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -67,8 +67,20 @@ msgstr "Προειδοποίηση:"
 msgid "File not found"
 msgstr "Το αρχείο δεν βρέθηκε"
 
+msgid "Problem deleting wallet"
+msgstr "Πρόβλημα διαγραφής πορτοφολιού"
+
+msgid "Error renaming wallet:\n"
+msgstr "Σφάλμα μετονομασίας πορτοφολιού:\n"
+
+msgid "waiting for confirmation"
+msgstr "αναμονή για επιβεβαίωση"
+
 msgid "Error"
 msgstr "Σφάλμα"
+
+msgid "You are offline."
+msgstr "Είστε εκτός σύνδεσης."
 
 msgid "Warning"
 msgstr "Προειδοποίηση"
@@ -107,7 +119,16 @@ msgid "Exit Electrum"
 msgstr "Έξοδος από το Electrum"
 
 msgid "Text copied to Clipboard"
-msgstr "Το κείμενο αντιγράφηκε στο πρόχειρο"
+msgstr "Το κείμενο αντιγράφηκε στο Πρόχειρο"
+
+msgid "{} copied to Clipboard"
+msgstr "Το {} αντιγράφηκε στο Πρόχειρο"
+
+msgid "Error starting Electrum"
+msgstr "Σφάλμα έναρξης του Electrum"
+
+msgid "An error occurred"
+msgstr "Παρουσιάστηκε σφάλμα"
 
 msgid "Address"
 msgstr "Διεύθυνση"
@@ -145,11 +166,17 @@ msgstr "{} διευθύνσεις"
 msgid "Details"
 msgstr "Λεπτομέρειες"
 
+msgid "Edit {}"
+msgstr "Επεξεργασία {}"
+
 msgid "Private key"
 msgstr "Ιδιωτικό κλειδί"
 
 msgid "Sign/verify message"
 msgstr "Υπογραφή/Επαλήθευση μηνύματος"
+
+msgid "Remove from wallet"
+msgstr "Αφαίρεση από το πορτοφόλι"
 
 msgid "View on block explorer"
 msgstr "Προβολή στον εξερευνητή των μπλόκ"
@@ -220,6 +247,9 @@ msgstr "Κάντε κλικ εδώ για να αποκρύψετε αυτό τ�
 msgid "Name"
 msgstr "Όνομα"
 
+msgid "Copy {}"
+msgstr "Αντιγραφή {}"
+
 msgid "Pay to"
 msgstr "Πληρώστε στο"
 
@@ -231,6 +261,9 @@ msgstr "Εισαγωγή"
 
 msgid "Export"
 msgstr "Εξαγωγή"
+
+msgid "An Error Occurred"
+msgstr "Παρουσιάστηκε σφάλμα"
 
 msgid "Send Bug Report"
 msgstr "Αποστολή αναφοράς σφάλματος"
@@ -282,6 +315,9 @@ msgstr "Αναγνωριστικό συναλλαγής"
 
 msgid "Edit"
 msgstr "Επεξεργασία"
+
+msgid "{}"
+msgstr "{}"
 
 msgid "View Channel"
 msgstr "Προβολή καναλιού"
@@ -339,6 +375,9 @@ msgstr "&Σημειώσεις"
 
 msgid "Enable update check"
 msgstr "Ενεργοποίηση ελέγχου ενημέρωσης"
+
+msgid "Your wallet is locked."
+msgstr "Το πορτοφόλι σας είναι κλειδωμένο."
 
 msgid "Lock"
 msgstr "Κλείδωμα"
@@ -508,6 +547,9 @@ msgstr "Ημερομηνία λήξης"
 msgid "Text"
 msgstr "Κείμενο"
 
+msgid "Password required"
+msgstr "Απαιτείται κωδικός πρόσβασης"
+
 msgid "Password"
 msgstr "Κωδικός Πρόσβασης"
 
@@ -543,6 +585,9 @@ msgstr "Κωδικός QR"
 
 msgid "Signature verified"
 msgstr "Υπογραφή πιστοποιήθηκε"
+
+msgid "Wrong signature"
+msgstr "Λάθος υπογραφή"
 
 msgid "Sign/verify Message"
 msgstr "Υπογραφή/Πιστοποίηση Μυνήματος"
@@ -694,6 +739,12 @@ msgstr "Αλυσίδα των Μπλόκ"
 msgid "Add"
 msgstr "Προσθήκη"
 
+msgid "Min"
+msgstr "Ελάχ."
+
+msgid "Max"
+msgstr "Μέγ."
+
 msgid "Clear"
 msgstr "Εκκαθάριση"
 
@@ -720,6 +771,9 @@ msgstr "Δύναμη Κωδικού"
 
 msgid "Please enter your password"
 msgstr "Παρακαλώ εισάγετε τον κωδικό πρόσβασής σας"
+
+msgid "Installed version"
+msgstr "Εγκατεστημένη έκδοση"
 
 msgid "Requires"
 msgstr "Απαιτεί"
@@ -795,6 +849,9 @@ msgstr "Λήξη"
 
 msgid "Accept"
 msgstr "Αποδοχή"
+
+msgid "{} seconds"
+msgstr "{} δευτερόλεπτα"
 
 msgid "No more addresses in your wallet."
 msgstr "Δεν υπάρχουν άλλες διευθύνσεις στο πορτοφόλι σας."
@@ -1010,6 +1067,12 @@ msgstr "Αρχείο"
 msgid "Read QR code with camera"
 msgstr "Ανάγνωση κωδικού QR με κάμερα"
 
+msgid "Failed to take screenshot."
+msgstr "Απέτυχε η λήψη στιγμιότυπου οθόνης."
+
+msgid "Unable to scan image."
+msgstr "Δεν είναι δυνατή η σάρωση της εικόνας."
+
 msgid "Error opening file"
 msgstr "Σφάλμα ανοίγματος αρχείου"
 
@@ -1076,8 +1139,14 @@ msgstr "Επιλογή..."
 msgid "New"
 msgstr "Νέο"
 
+msgid "Cannot read file"
+msgstr "Δνε είναι δυνατή η ανάγνωση του αρχείου"
+
 msgid "This file does not exist."
 msgstr "Αυτό το αρχείο δεν υπάρχει."
+
+msgid "This file is encrypted with a password."
+msgstr "Αυτό το αρχείο είναι κρυπτογραφημένο με κωδικό πρόσβασης."
 
 msgid "This file is already open in memory."
 msgstr "Αυτό το αρχείο είναι ήδη ανοιχτό στη μνήμη."
@@ -1091,6 +1160,9 @@ msgstr "Οι λέξεις κλειδιά σας είναι σημαντικές!
 msgid "To make sure that you have properly saved your seed, please retype it here."
 msgstr "Για να βεβαιωθείτε ότι έχετε αποθηκεύσει σωστά τις λέξεις κλειδιά σας, παρακαλώ πληκτρολογήστε τις ξανά εδώ."
 
+msgid "Please type it here."
+msgstr "Παρακαλώ πληκτρολογήστε το εδώ."
+
 msgid "Wallet Password"
 msgstr "Κωδικός πρόσβασης πορτοφολιού"
 
@@ -1099,6 +1171,9 @@ msgstr "Προσθήκη προσθήκης"
 
 msgid "Scanning devices..."
 msgstr "Σάρωση συσκευών..."
+
+msgid "Error scanning devices"
+msgstr "Σφάλμα σάρωσης συσκευών"
 
 msgid "Finish"
 msgstr "Τέλος"
@@ -1139,6 +1214,9 @@ msgstr "Μη έγκυρη διεύθυνση Bitcoin"
 msgid "Ignore and continue?"
 msgstr "Αγνόηση και συνέχεια;"
 
+msgid "Please check your {} device"
+msgstr "Παρακαλώ ελέγξτε τη συσκευή σας {}"
+
 msgid "Default"
 msgstr "Προεπιλογή"
 
@@ -1166,6 +1244,9 @@ msgstr "1 ημέρα"
 msgid "1 week"
 msgstr "1 εβδομάδα"
 
+msgid "No path found"
+msgstr "Δεν βρέθηκε διαδρομή"
+
 msgid "Close channel"
 msgstr "Κλείσιμο καναλιού"
 
@@ -1183,18 +1264,6 @@ msgstr "Ακυρώθηκε"
 
 msgid "Error showing address"
 msgstr "Σφάλμα εμφάνισης διεύθυνσης"
-
-msgid "Enter password:"
-msgstr "Εισαγωγή κωδικού πρόσβασης:"
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "ΑΠΟΜΝΗΜΟΝΕΥΣΗ ΤΟΥ ΚΩΔΙΚΟΥ ΠΡΟΣΒΑΣΗΣ!"
-
-msgid "Loading backup..."
-msgstr "Φόρτωση αντιγράφου ασφαλείας..."
-
-msgid "Signing message ..."
-msgstr "Υπογραφή μηνύματος ..."
 
 msgid "Enter PIN"
 msgstr "Εισαγωγή PIN"
@@ -1250,15 +1319,6 @@ msgstr "Προειδοποίηση "
 msgid "Instructions:"
 msgstr "Οδηγίες:"
 
-msgid "{:d} words"
-msgstr "{:d} λέξεις"
-
-msgid "Homescreen"
-msgstr "Αρχική οθόνη"
-
-msgid "Change..."
-msgstr "Αλλαγή..."
-
 msgid "View"
 msgstr "Προβολή"
 
@@ -1283,8 +1343,17 @@ msgstr "Σφάλμα αποθήκευσης αρχείου"
 msgid "PDF files (*.pdf)"
 msgstr "Αρχεία PDF (*.pdf)"
 
+msgid "{:d} words"
+msgstr "{:d} λέξεις"
+
 msgid "Select recovery type:"
 msgstr "Επιλογή τύπου ανάκτησης:"
+
+msgid "Homescreen"
+msgstr "Αρχική οθόνη"
+
+msgid "Change..."
+msgstr "Αλλαγή..."
 
 msgid "Service Error"
 msgstr "Σφάλμα υπηρεσίας"
@@ -1349,8 +1418,47 @@ msgstr "Λανθασμένος κωδικός πρόσβασης"
 msgid "Failed to import from file."
 msgstr "Απέτυχε η εισαγωγή από αρχείο."
 
-msgid "{} seconds"
-msgstr "{} δευτερόλεπτα"
+msgid "Failed to export to file."
+msgstr "Απέτυχε η εξαγωγή σε αρχείο."
+
+msgid "{} ago"
+msgstr "πριν από {}"
+
+msgid "in {}"
+msgstr "σε {}"
+
+msgid "less than a minute"
+msgstr "λιγότερο από ένα λεπτό"
+
+msgid "about {} minutes"
+msgstr "περίπου {} λεπτά"
+
+msgid "about 1 hour"
+msgstr "περίπου 1 ώρα"
+
+msgid "about {} hours"
+msgstr "περίπου {} ώρες"
+
+msgid "about 1 day"
+msgstr "περίπου 1 ημέρα"
+
+msgid "about {} days"
+msgstr "περίπου {} ημέρες"
+
+msgid "about 1 month"
+msgstr "περίπου 1 μήνα"
+
+msgid "about {} months"
+msgstr "περίπου {} μήνες"
+
+msgid "about 1 year"
+msgstr "περίπου 1 έτος"
+
+msgid "over {} years"
+msgstr "πάνω από {} έτη"
+
+msgid "Invalid JSON code."
+msgstr "Μη έγκυρος κώδικας JSON."
 
 msgid "{} confirmations"
 msgstr "{} επιβεβαιώσεις"
@@ -1374,14 +1482,6 @@ msgstr "Πληροφορίες για το Electrum"
 msgctxt "About|"
 msgid "Version"
 msgstr "Έκδοση"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Έκδοση Qt"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "Έκδοση PyQt"
 
 msgctxt "About|"
 msgid "License"
@@ -1624,6 +1724,10 @@ msgid "Description"
 msgstr "Περιγραφή"
 
 msgctxt "InvoiceDialog|"
+msgid "Max"
+msgstr "Μέγ."
+
+msgctxt "InvoiceDialog|"
 msgid "Save"
 msgstr "Αποθήκευση"
 
@@ -1758,6 +1862,10 @@ msgstr "ΟΚ"
 msgctxt "NostrSwapServersDialog|"
 msgid "Fee"
 msgstr "Χρέωση"
+
+msgctxt "OpenChannelDialog|"
+msgid "Max"
+msgstr "Μέγ."
 
 msgctxt "OpenChannelDialog|"
 msgid "Open Channel..."

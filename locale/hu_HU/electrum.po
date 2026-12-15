@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Hungarian\n"
 "Language: hu_HU\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -883,9 +883,6 @@ msgstr "Több visszajáró cím használata"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Néhány esetben akár 3 visszajáró cím használata, ezáltal a nagyobb visszajáró összegek felbontása. Ez megnehezítheti másoknak, hogy rájöjjenek, hogy melyik cím a tényleges fogadóé."
-
-msgid "This may result in higher transactions fees."
-msgstr "Ez magasabb tranzakciós díjakhoz vezethet."
 
 msgid "Not enough funds."
 msgstr "Nem áll rendelkezésre elegendő összeg."
@@ -3711,123 +3708,6 @@ msgstr "Build dátuma"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "Ez az eszköz nem fedi fel a nem-'hardened' útvonalakhoz tartozó xpub-okat"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Eszközkommunikációs hiba. Kérjük, húzd ki és dugd be újra a Digital Bitbox-ot."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Add meg a biztonsági mentés létrehozásakor használt jelszót:"
-
-msgid "Password must have at least 4 characters."
-msgstr "A jelszónak legalább 4 karakterből kell állnia."
-
-msgid "Enter password:"
-msgstr "Írj be egy jelszót:"
-
-msgid "Password must have less than 64 characters."
-msgstr "A jelszó maximum 64 karakter hosszú lehet."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Egy nem inicializált Digital Bitbox észlelhető."
-
-msgid "Enter a new password below."
-msgstr "Adj meg egy új jelszót."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "NE FELEJTSD EL EZT A JELSZÓT!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "A jelszó nélkül nem férsz hozzá a pénzedhez vagy a biztonsági mentéshez."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Egy biztonsági mentés automatikusan létrejön, amikor új tárcát készítesz."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Írd be Digital Bitbox jelszavát:"
-
-msgid "Incorrect password entered."
-msgstr "Helytelen jelszó."
-
-msgid "Unexpected error occurred."
-msgstr "Váratlan hiba történt."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "A Digital Bitbox már tartalmaz egy magot. Válassz egy lehetőséget:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Új pénztárca készítése, a jelenlegi mag használatával"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Digital Bitbox törlése"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "A teljes kétfaktoros hitelesítés engedélyezve van. Ez még nem támogatott."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Válaszd ki a Digital Bitbox inicializálásának módját:"
-
-msgid "Generate a new random wallet"
-msgstr "Új véletlenszerű tárca létrehozása"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Pénztárca betöltése SD kártyáról"
-
-msgid "Do not pair"
-msgstr "Ne párosítsa"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Párosítás importálása a Digital Bitbox asztali alkalmazásból"
-
-msgid "Mobile pairing options"
-msgstr "Mobil párosítási opciók"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Biztosan törlöd a Digital Bitbox-ot?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "A folytatáshoz érintsd meg a Digital Bitbox fényét 3 másodpercig."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "A megszakításhoz érintsd meg rövid ideig a fényt, vagy várd meg, amíg lejár."
-
-msgid "Choose a backup file:"
-msgstr "Válassz biztonsági másolatot:"
-
-msgid "Loading backup..."
-msgstr "Biztonsági mentés betöltése..."
-
-msgid "Could not sign message."
-msgstr "Az üzenet aláírása sikertelen."
-
-msgid "Signing message ..."
-msgstr "Üzenet aláírása folyamatban..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "A folytatáshoz érintsd meg a Digital Bitbox villogó fényét 3 másodpercig."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "A megszakításhoz érintsd meg rövid ideig a villogó fényt, vagy várd meg, amíg lejár."
-
-msgid "Could not sign message"
-msgstr "Nem sikerült aláírni az üzenetet"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Nagy tranzakció aláírása folyamatban. Légy türelmes..."
-
-msgid "(Touch {} of {})"
-msgstr "(Érintes {}/{})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Ez a funkció akkor válik elérhetővé, miután a {0} eszközt párosítod egy mobileszközzel."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Ez a funkció csak akkor elérhető p2pkh kulcstárhoz, ha a {0} eszközt használsz."
-
-msgid "Device erased"
-msgstr "Eszköz törölve"
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "A titkosítást és a visszafejtést nem támogatja a {}"
 
@@ -4286,44 +4166,14 @@ msgstr "Jobb oldal"
 msgid "Bottom"
 msgstr "Alul"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Válaszd ki a {} eszközön, hogy hol szeretnéd megadni a kulcsszöveget"
-
-msgid "{:d} words"
-msgstr "{:d} szó"
-
-msgid "Choose Homescreen"
-msgstr "Kezdőképernyő kiválasztása"
-
-msgid "Homescreen"
-msgstr "Kezdőképernyő"
-
-msgid "Change..."
-msgstr "Módosítás..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "A szükséges \"PIL\" programcsomag nem elérhető. Kérjük telepítsd fel."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "Beállíthatsz egy kezdőképernyőt az eszközön, ha személyre szeretnéd szabni. Egy {} x {} méretű, fekete-fehér képet kell kiválasztanod."
-
-msgid "Safe-T Setup"
-msgstr "Safe-T beállítása"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"24 szót kell majd megadnod, akkor is, ha a mag nem 24 szóból áll. Ha egy szót hibásan adsz meg, nem javíthatod ki, hanem az egész folyamatot elölről kell kezdened.\n"
-"\n"
-"Emiatt figyelj oda a szavak megadásánál!"
-
 msgid "View"
 msgstr "Megtekintés"
 
 msgid "Complete the initialization process on your {} device"
 msgstr "Fejezd be az inicializálást a {} eszközön"
+
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Válaszd ki a {} eszközön, hogy hol szeretnéd megadni a kulcsszöveget"
 
 msgid "Please enter your passphrase on the {} device"
 msgstr "Add meg a kulcsszöveget a {} eszközön"
@@ -4371,6 +4221,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Válaszd ki a mag/rész hosszát:"
 
+msgid "{:d} words"
+msgstr "{:d} szó"
+
 msgid "Select seed length:"
 msgstr "Válaszd ki a mag hosszát:"
 
@@ -4395,8 +4248,20 @@ msgstr "Mag nélküli mód engedélyezése"
 msgid "Firmware version too old."
 msgstr "A firmware verzió túl régi."
 
+msgid "Choose Homescreen"
+msgstr "Kezdőképernyő kiválasztása"
+
+msgid "Homescreen"
+msgstr "Kezdőképernyő"
+
+msgid "Change..."
+msgstr "Módosítás..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "A szükséges \"PIL\" programcsomag nem elérhető. Kérjük telepítsd fel, vagy használd a Trezor weboldalát."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Beállíthatsz egy kezdőképernyőt az eszközön, ha személyre szeretnéd szabni. Egy {} x {} méretű, fekete-fehér képet kell kiválasztanod."
 
 msgid "Trezor Setup"
 msgstr "Trezor beállítása"
@@ -4410,6 +4275,15 @@ msgstr ""
 
 msgid "Choose how you want to initialize your {}."
 msgstr "Válaszd ki a {} inicializálásának módját."
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"24 szót kell majd megadnod, akkor is, ha a mag nem 24 szóból áll. Ha egy szót hibásan adsz meg, nem javíthatod ki, hanem az egész folyamatot elölről kell kezdened.\n"
+"\n"
+"Emiatt figyelj oda a szavak megadásánál!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Írd be a Google Authenticator kódot:"
@@ -4771,9 +4645,6 @@ msgstr "Visszatérítés tranzakció"
 msgid "Insufficient funds"
 msgstr "Nincs elegendő fedezet"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "A tranzakció díja magasabb mint a belőle származó bevétel."
-
 msgid "Dynamic fee estimates not available"
 msgstr "Dinamikus tranzakciós díj becslése nem elérhető"
 
@@ -5002,18 +4873,6 @@ msgstr "Az Electrumról"
 msgctxt "About|"
 msgid "Version"
 msgstr "Verzió"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "Protokoll verzió"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Qt verzió"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "PyQt verzió"
 
 msgctxt "About|"
 msgid "License"
@@ -5570,10 +5429,6 @@ msgstr "Több visszajáró cím használata"
 msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Néhány esetben akár 3 visszajáró cím használata, ezáltal a nagyobb visszajáró összegek felbontása. Ez megnehezítheti másoknak, hogy rájöjjenek, hogy melyik cím a tényleges fogadóé."
-
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Ez magasabb tranzakciós díjakhoz vezethet."
 
 msgctxt "ConfirmTxDialog|"
 msgid "Inputs (%1)"
@@ -6406,18 +6261,6 @@ msgstr "Új díj"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Opciók"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Kimeneti értékek kerekítése"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "Néhány esetben akár 3 visszajáró cím használata, ezáltal a nagyobb visszajáró összegek felbontása. Ez megnehezítheti másoknak, hogy rájöjjenek, hogy melyik cím a tényleges fogadóé."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Ez magasabb tranzakciós díjakhoz vezethet."
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"

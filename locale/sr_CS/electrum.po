@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:51\n"
 "Last-Translator: \n"
 "Language-Team: Serbian (Latin)\n"
 "Language: sr_CS\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -467,7 +467,13 @@ msgstr ""
 msgid "Confirm Lightning swap?"
 msgstr ""
 
+msgid "Invalid transaction"
+msgstr ""
+
 msgid "removed"
+msgstr ""
+
+msgid "Transaction not found"
 msgstr ""
 
 msgid "Are you sure you want to remove this transaction?"
@@ -1073,7 +1079,7 @@ msgstr ""
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr ""
 
-msgid "This may result in higher transactions fees."
+msgid "This may result in higher transaction fees."
 msgstr ""
 
 msgid "Tools"
@@ -2573,6 +2579,9 @@ msgstr ""
 msgid "Delete expired requests"
 msgstr ""
 
+msgid "{} seconds"
+msgstr ""
+
 msgid "Expiration period of your request."
 msgstr ""
 
@@ -3517,13 +3526,22 @@ msgstr ""
 msgid "Master Public Key"
 msgstr ""
 
+msgid "Disable keystore"
+msgstr ""
+
+msgid "Enable keystore"
+msgstr ""
+
 msgid "Cosigner"
 msgstr ""
 
 msgid "Keystore"
 msgstr ""
 
-msgid "Cannot disable keystore: You have active lightning channels"
+msgid "Cannot disable keystore: you have lightning channels that are not fully closed, or pending submarine swaps."
+msgstr ""
+
+msgid "Lightning needs the keystore to sign transactions, e.g. to sweep funds after a channel was force-closed."
 msgstr ""
 
 msgid "Disable keystore? This will make the keystore watching-only."
@@ -3532,7 +3550,13 @@ msgstr ""
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr ""
 
-msgid "Keystore not found in this wallet"
+msgid "Note that this will remove the wallet password, because it only protects this keystore."
+msgstr ""
+
+msgid "If you enable the keystore again later, set a new password to protect it."
+msgstr ""
+
+msgid "The provided seed or hardware device does not match this keystore."
 msgstr ""
 
 msgid "Network and server configuration"
@@ -3807,6 +3831,12 @@ msgid "Rescan devices"
 msgstr ""
 
 msgid "Add plugin"
+msgstr ""
+
+msgid "Hide debug message"
+msgstr ""
+
+msgid "Show debug message"
 msgstr ""
 
 msgid "initialized"
@@ -4099,6 +4129,15 @@ msgstr ""
 msgid "1 week"
 msgstr ""
 
+msgid "Cannot read wallet file"
+msgstr ""
+
+msgid "Malformed wallet file"
+msgstr ""
+
+msgid "This seed cannot be shown as words. Keep the seed phrase the wallet was restored from."
+msgstr ""
+
 msgid "Destination node"
 msgstr ""
 
@@ -4268,6 +4307,9 @@ msgstr ""
 msgid "Send to speaker"
 msgstr ""
 
+msgid "The BitBox02 is not paired. Please reconnect it and try again."
+msgstr ""
+
 msgid "Failed to register multisig\n"
 "account configuration on BitBox02"
 msgstr ""
@@ -4364,123 +4406,6 @@ msgid "Build Date"
 msgstr ""
 
 msgid "Bootloader"
-msgstr ""
-
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr ""
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr ""
-
-msgid "Enter the password used when the backup was created:"
-msgstr ""
-
-msgid "Password must have at least 4 characters."
-msgstr ""
-
-msgid "Enter password:"
-msgstr ""
-
-msgid "Password must have less than 64 characters."
-msgstr ""
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr ""
-
-msgid "Enter a new password below."
-msgstr ""
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr ""
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr ""
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr ""
-
-msgid "Enter your Digital Bitbox password:"
-msgstr ""
-
-msgid "Incorrect password entered."
-msgstr ""
-
-msgid "Unexpected error occurred."
-msgstr ""
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr ""
-
-msgid "Create a wallet using the current seed"
-msgstr ""
-
-msgid "Erase the Digital Bitbox"
-msgstr ""
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr ""
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr ""
-
-msgid "Generate a new random wallet"
-msgstr ""
-
-msgid "Load a wallet from the micro SD card"
-msgstr ""
-
-msgid "Do not pair"
-msgstr ""
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr ""
-
-msgid "Mobile pairing options"
-msgstr ""
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr ""
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr ""
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr ""
-
-msgid "Choose a backup file:"
-msgstr ""
-
-msgid "Loading backup..."
-msgstr ""
-
-msgid "Could not sign message."
-msgstr ""
-
-msgid "Signing message ..."
-msgstr ""
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr ""
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr ""
-
-msgid "Could not sign message"
-msgstr ""
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr ""
-
-msgid "(Touch {} of {})"
-msgstr ""
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr ""
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr ""
-
-msgid "Device erased"
 msgstr ""
 
 msgid "Encryption and decryption are not implemented by {}"
@@ -5033,34 +4958,6 @@ msgstr ""
 msgid "Bottom"
 msgstr ""
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr ""
-
-msgid "{:d} words"
-msgstr ""
-
-msgid "Choose Homescreen"
-msgstr ""
-
-msgid "Homescreen"
-msgstr ""
-
-msgid "Change..."
-msgstr ""
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr ""
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr ""
-
-msgid "Safe-T Setup"
-msgstr ""
-
-msgid "You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n\n"
-"So please enter the words carefully!"
-msgstr ""
-
 msgid "I understand that the Timelock Recovery plan will be broken if I keep using this wallet"
 msgstr ""
 
@@ -5235,6 +5132,9 @@ msgstr ""
 msgid "Complete the initialization process on your {} device"
 msgstr ""
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr ""
+
 msgid "Please enter your passphrase on the {} device"
 msgstr ""
 
@@ -5277,6 +5177,9 @@ msgstr ""
 msgid "Select seed/share length:"
 msgstr ""
 
+msgid "{:d} words"
+msgstr ""
+
 msgid "Select seed length:"
 msgstr ""
 
@@ -5301,7 +5204,19 @@ msgstr ""
 msgid "Firmware version too old."
 msgstr ""
 
+msgid "Choose Homescreen"
+msgstr ""
+
+msgid "Homescreen"
+msgstr ""
+
+msgid "Change..."
+msgstr ""
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
+msgstr ""
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
 msgstr ""
 
 msgid "Trezor Setup"
@@ -5315,6 +5230,10 @@ msgid "Choose how you want to initialize your {}."
 msgstr ""
 
 msgid "Trezor Pairing"
+msgstr ""
+
+msgid "You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n\n"
+"So please enter the words carefully!"
 msgstr ""
 
 msgid "Please enter your Google Authenticator code:"
@@ -5707,6 +5626,9 @@ msgstr ""
 msgid "Invalid mnemonic word"
 msgstr ""
 
+msgid "Cannot read wallet file. (not an Electrum wallet file?)"
+msgstr ""
+
 msgid "The swap server errored or is unreachable."
 msgstr ""
 
@@ -5740,7 +5662,10 @@ msgstr ""
 msgid "Total swap costs are insane."
 msgstr ""
 
-msgid "Mining fee prepayment requested by the swap provider is insane."
+msgid "Mining fee prepayment requested by the swap provider is too high: {} (maximum: {})."
+msgstr ""
+
+msgid "Please select a different swap provider."
 msgstr ""
 
 msgid "Swap amount outside of providers limits"
@@ -5770,9 +5695,6 @@ msgstr ""
 msgid "Insufficient funds"
 msgstr ""
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr ""
-
 msgid "Dynamic fee estimates not available"
 msgstr ""
 
@@ -5780,6 +5702,12 @@ msgid "Incorrect password"
 msgstr ""
 
 msgid "Transaction is unrelated to this wallet."
+msgstr ""
+
+msgid "Transaction has an invalid signature."
+msgstr ""
+
+msgid "The signatures of this transaction cannot be verified."
 msgstr ""
 
 msgid "Failed to import from file."
@@ -5795,9 +5723,6 @@ msgid "{} ago"
 msgstr ""
 
 msgid "in {}"
-msgstr ""
-
-msgid "{} seconds"
 msgstr ""
 
 msgid "less than a minute"
@@ -5870,6 +5795,9 @@ msgid "Preserve payment"
 msgstr ""
 
 msgid "Decrease payment"
+msgstr ""
+
+msgid "Invalid label format"
 msgstr ""
 
 msgid "Invalid bitcoin address: {}"
@@ -6071,6 +5999,12 @@ msgstr ""
 msgid "Cannot delete last remaining address from wallet"
 msgstr ""
 
+msgid "Unknown wallet type: {}"
+msgstr ""
+
+msgid "Unable to tell wallet type. Is this even a wallet file?"
+msgstr ""
+
 msgid "This wallet file was created for a different network/chain.\n"
 "Current chain: {}"
 msgstr ""
@@ -6102,18 +6036,6 @@ msgid "Version"
 msgstr ""
 
 msgctxt "About|"
-msgid "Protocol version"
-msgstr ""
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr ""
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr ""
-
-msgctxt "About|"
 msgid "License"
 msgstr ""
 
@@ -6131,6 +6053,14 @@ msgstr ""
 
 msgctxt "About|"
 msgid "Distributed by Electrum Technologies GmbH"
+msgstr ""
+
+msgctxt "About|"
+msgid "Hide technical details"
+msgstr ""
+
+msgctxt "About|"
+msgid "Technical details"
 msgstr ""
 
 msgctxt "AddressDelegate|"
@@ -6159,6 +6089,10 @@ msgstr ""
 
 msgctxt "AddressDetails|"
 msgid "Transactions"
+msgstr ""
+
+msgctxt "AddressDetails|"
+msgid "show..."
 msgstr ""
 
 msgctxt "AddressDetails|"
@@ -6211,6 +6145,10 @@ msgstr ""
 
 msgctxt "AddressDetails|"
 msgid "Are you sure you want to delete this address from the wallet?"
+msgstr ""
+
+msgctxt "AddressHistory|"
+msgid "Transaction history for address:"
 msgstr ""
 
 msgctxt "Addresses|"
@@ -6670,7 +6608,7 @@ msgid "In some cases, use up to 3 change addresses in order to break up large co
 msgstr ""
 
 msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
+msgid "This may result in higher transaction fees."
 msgstr ""
 
 msgctxt "ConfirmTxDialog|"
@@ -7667,18 +7605,6 @@ msgstr ""
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
-msgstr ""
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr ""
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr ""
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
 msgstr ""
 
 msgctxt "RbfBumpFeeDialog|"

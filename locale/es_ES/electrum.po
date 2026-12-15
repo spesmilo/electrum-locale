@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 16:53\n"
 "Last-Translator: \n"
 "Language-Team: Spanish\n"
 "Language: es_ES\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -479,8 +479,14 @@ msgstr "Estas desconectado."
 msgid "Confirm Lightning swap?"
 msgstr "¿Confirmar intercambio Lightning?"
 
+msgid "Invalid transaction"
+msgstr "Transacción inválida"
+
 msgid "removed"
 msgstr "eliminado"
+
+msgid "Transaction not found"
+msgstr "Transacción no encontrada"
 
 msgid "Are you sure you want to remove this transaction?"
 msgstr "¿Seguro que quieres borrar esta transacción?"
@@ -745,6 +751,9 @@ msgstr "Lightning congelado"
 
 msgid "Lightning (frozen)"
 msgstr "Lightning (congelado)"
+
+msgid "Swap"
+msgstr "Intercambio"
 
 msgid "BIP39 Recovery"
 msgstr "BIP39 Recuperación"
@@ -1082,8 +1091,8 @@ msgstr "Usar varias direcciones de cambio"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "En algunos casos, utilizar hasta 3 direcciones de cambio con el fin de romper grandes cantidades de monedas y ofuscar la dirección del destinatario."
 
-msgid "This may result in higher transactions fees."
-msgstr "Esto puede resultar en mayores comisiones de transacción."
+msgid "This may result in higher transaction fees."
+msgstr "Esto puede dar lugar a comisiones de transacción más elevadas."
 
 msgid "Tools"
 msgstr "Herramientas"
@@ -1561,6 +1570,9 @@ msgstr "Ingrese su contraseña para desbloquear su cartera:"
 
 msgid "Lock"
 msgstr "Bloquear"
+
+msgid "Unlock"
+msgstr "Desbloquear"
 
 msgid "Your wallet is unlocked."
 msgstr "Su cartera está desbloqueada."
@@ -2586,6 +2598,9 @@ msgstr "Exportar solicitudes"
 msgid "Delete expired requests"
 msgstr "Eliminar solicitudes expiradas"
 
+msgid "{} seconds"
+msgstr "{} segundos"
+
 msgid "Expiration period of your request."
 msgstr "Periodo de expiración de su solicitud."
 
@@ -2797,6 +2812,9 @@ msgstr "Toma en cuenta que si tienes congelada alguna de tus cuentas, tu fondo d
 msgid "Keyboard shortcut: type \"!\" to send all your coins."
 msgstr "Acceso directo de teclado: teclea \"!\" para enviar todos tus fondos."
 
+msgid "Paste"
+msgstr "Pegar"
+
 msgid "Paste invoice from clipboard"
 msgstr "Pegar factura desde el portapapeles"
 
@@ -2925,6 +2943,9 @@ msgstr "No se puede solicitar un retiro Lightning, la cartera no tiene canales L
 
 msgid "Lightning Withdrawal"
 msgstr "Retiro Lightning"
+
+msgid "Provider"
+msgstr "Proveedor"
 
 msgid "Too little incoming liquidity to satisfy this withdrawal request."
 msgstr "Muy poca liquidez entrante para satisfacer esta solicitud de retiro."
@@ -3546,14 +3567,23 @@ msgstr "Este llavero está activo (encendido)"
 msgid "Master Public Key"
 msgstr "Llave Pública Maestra"
 
+msgid "Disable keystore"
+msgstr "Desactivar el llavero"
+
+msgid "Enable keystore"
+msgstr "Activar el llavero"
+
 msgid "Cosigner"
 msgstr "cosignatario"
 
 msgid "Keystore"
 msgstr "Almacén de claves"
 
-msgid "Cannot disable keystore: You have active lightning channels"
-msgstr "Imposible apagar el llavero actual. Usted tiene actualmente canales en la red Lightning activos."
+msgid "Cannot disable keystore: you have lightning channels that are not fully closed, or pending submarine swaps."
+msgstr "Imposible proceder con la desactivación del llavero: actualmente posee canales Lightning que no están completamente cerrados o intercambios submarinos pendientes."
+
+msgid "Lightning needs the keystore to sign transactions, e.g. to sweep funds after a channel was force-closed."
+msgstr "El Protocolo Lightning requiere que su llavero firme las transacciones necesarias, por ejemplo, cundo haya que barrer fondos después de ejecutar una clausura forzada de canales."
 
 msgid "Disable keystore? This will make the keystore watching-only."
 msgstr "¿Desea apagar el llavero actual? Esto hará que el susodicho se vuelva en \"modo observador\"."
@@ -3561,8 +3591,14 @@ msgstr "¿Desea apagar el llavero actual? Esto hará que el susodicho se vuelva 
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr "Tenga en cuenta que esta acción desactivará la encriptación de archivos de su cartera, ya que la citada ya usa la encriptación ofrecida por su \"dispositivo de cartera tipo hardware\"."
 
-msgid "Keystore not found in this wallet"
-msgstr "Llavero no encontrado en esta cartera"
+msgid "Note that this will remove the wallet password, because it only protects this keystore."
+msgstr "Tenga en cuenta que esta acción quitará la contraseña de su billetera, ya que actualmente, solo protege a su llavero."
+
+msgid "If you enable the keystore again later, set a new password to protect it."
+msgstr "Si activa su llavero después de nuevo, establezca una nueva contraseña para protegerlo."
+
+msgid "The provided seed or hardware device does not match this keystore."
+msgstr "La semilla aportada o dispositivo hardware no es pareja a este llavero."
 
 msgid "Network and server configuration"
 msgstr "Configuración de red y servidor"
@@ -3768,6 +3804,9 @@ msgstr "Detectar cuentas existentes"
 msgid "Or"
 msgstr "O"
 
+msgid "Invalid derivation path"
+msgstr "Ruta de derivación no válida"
+
 msgid "Add a cosigner to your multi-sig wallet"
 msgstr "Agregue un Cosigner a su cartera multifirma"
 
@@ -3839,6 +3878,9 @@ msgstr "Reexplorar dispositivos"
 
 msgid "Add plugin"
 msgstr "Agregar complemento"
+
+msgid "Hide debug message"
+msgstr "Esconder mensajes de depuración"
 
 msgid "initialized"
 msgstr "inicializado"
@@ -3917,6 +3959,9 @@ msgstr "Hardware no inicializado"
 
 msgid "This {} is not initialized. Use manufacturer tooling to initialize the device."
 msgstr "Este {} no está inicializado. Use las herramientas del fabricante para inicializar el dispositivo."
+
+msgid "Finish"
+msgstr "Finalizar"
 
 msgid "Back"
 msgstr "Atrás"
@@ -4127,6 +4172,18 @@ msgstr "1 día"
 
 msgid "1 week"
 msgstr "1 semana"
+
+msgid "Cannot read wallet file"
+msgstr "No se puede leer el archivo que contiene la cartera"
+
+msgid "Malformed wallet file"
+msgstr "El archivo que contiene la cartera no se ha formado correctamente"
+
+msgid "This seed cannot be shown as words. Keep the seed phrase the wallet was restored from."
+msgstr ""
+"Esta semilla no puede mostrarse en formato de palabras sueltas.\n"
+"\n"
+"Guarde la frase de paso de esta cartera, la cual se usó en primer lugar para poder restaurarla."
 
 msgid "Destination node"
 msgstr "Nodo de destino"
@@ -4379,6 +4436,9 @@ msgstr "Exportar multifirma para Coldcard como archivo"
 msgid "Export multisig to Coldcard via USB"
 msgstr "Exportar multifirma a Coldcard mediante USB"
 
+msgid "{} not connected."
+msgstr "{} no se encuentra conectado."
+
 msgid "Wallet setup file '{}' imported successfully."
 msgstr "Archivo de configuración de la billetera '{}' importado correctamente."
 
@@ -4411,123 +4471,6 @@ msgstr "Fecha de compilación"
 
 msgid "Bootloader"
 msgstr "Gestor de arranque"
-
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "Este dispositivo no revela xpubs correspondientes a rutas no endurecidas"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Error de comunicación del dispositivo. Desenchufe y vuelva a conectar su Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Introduce la contraseña usada cuando la copia de seguridad fue creada:"
-
-msgid "Password must have at least 4 characters."
-msgstr "La contraseña debe tener al menos 4 caracteres."
-
-msgid "Enter password:"
-msgstr "Introduzca la contraseña:"
-
-msgid "Password must have less than 64 characters."
-msgstr "La contraseña debe tener menos de 64 caracteres."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Se ha detectado un Bitbox digital no inicializado."
-
-msgid "Enter a new password below."
-msgstr "Introduzca abajo la nueva contraseña."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "¡RECUERDA LA CONTRASEÑA!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "No puede acceder a sus monedas ni a una copia de seguridad sin la contraseña."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Una copia es guardada automáticamente cuando se genera una nueva cartera."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Introduce la contraseña de tu Digital Bitbox:"
-
-msgid "Incorrect password entered."
-msgstr "Contraseña incorrecta."
-
-msgid "Unexpected error occurred."
-msgstr "Ocurrió un error inesperado."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "El Digital Bitbox ya tiene semilla. Elija una opción:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Crea una cartera usando la semilla actual"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Elimina el Digital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "Doble autenticación completa activada. Esto no es disponible todavía."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Elige cómo inicializar tu Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Generar una nueva billetera aleatoria"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Carga una cartera desde la tarjeta micro SD"
-
-msgid "Do not pair"
-msgstr "No enlazar"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Importar emparejamiento desde la aplicación de Digital Bitbox"
-
-msgid "Mobile pairing options"
-msgstr "Opciones de emparejamiento de móvil"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "¿Estás seguro de que quieres borrar el Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Para continuar, toque la luz del Digital Bitbox durante 3 segundos."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Para cancelar, toque brevemente la luz o espere a que termine el tiempo de espera."
-
-msgid "Choose a backup file:"
-msgstr "Selecciona el archivo de respaldo:"
-
-msgid "Loading backup..."
-msgstr "Cargando el respaldo..."
-
-msgid "Could not sign message."
-msgstr "No se pudo firmar el mensaje."
-
-msgid "Signing message ..."
-msgstr "Firmando mensaje ..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Para continuar, toque la luz intermitente del Digital Bitbox durante 3 segundos."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Para cancelar, toque brevemente la luz intermitente o espere a que termine el tiempo de espera."
-
-msgid "Could not sign message"
-msgstr "No se pudo firmar el mensaje"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Firmando transacción cuantiosa; por favor, ten paciencia..."
-
-msgid "(Touch {} of {})"
-msgstr "(Toque {} de {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Esta función solo está disponible después de emparejar su {} con un dispositivo móvil."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Esta función solo está disponible para los almacenes de claves p2pkh cuando se utiliza {}."
-
-msgid "Device erased"
-msgstr "Dispositivo borrado"
 
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "Cifrar y descifrar no están implementados por {}"
@@ -5095,39 +5038,6 @@ msgstr "Lado derecho"
 msgid "Bottom"
 msgstr "Parte inferior"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Elige en tu dispositivo {} dónde introducir tu frase de seguridad"
-
-msgid "{:d} words"
-msgstr "{:d} palabras"
-
-msgid "Choose Homescreen"
-msgstr "Elige la pantalla de inicio"
-
-msgid "Homescreen"
-msgstr "Pantalla de inicio"
-
-msgid "Change..."
-msgstr "Cambiando..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "El paquete \"PIL\" es requerido y no se halla -  Por favor, instálelo. "
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "Puede configurar la pantalla de inicio en su dispositivo para personalizarla. Debe elegir una imagen en blanco y negro monocromo {} x {}."
-
-msgid "Safe-T Setup"
-msgstr "Configuración de Safe-T "
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"Se le pedirá que escriba 24 palabas independientemente de la longitud actual de tu semilla mnemónica. Si introduce una palabra mal, no podrá cambiarla o volver hacia atrás , por lo que tendrá que empezar desde el inicio.\n"
-"\n"
-"Teniendo esto en cuenta, por favor, ¡introduzca las palabras correcta y cuidadosamente!"
-
 msgid "I understand that the Timelock Recovery plan will be broken if I keep using this wallet"
 msgstr "Por la presente, entiendo y acepto que el Plan de Recuperación basado en Bloqueo Temporal será derogado si sigo usando esta cartera"
 
@@ -5178,6 +5088,9 @@ msgstr "Sin embargo, si la semilla de esta billetera se pierde, transmitir la tr
 
 msgid "Alert transaction"
 msgstr "Transacción de Alerta"
+
+msgid "View"
+msgstr "Ver"
 
 msgid "Recovery transaction"
 msgstr "Transacción de Recuperación"
@@ -5299,6 +5212,9 @@ msgstr "Guardar Plan de Cancelación como archivo PDF..."
 msgid "Complete the initialization process on your {} device"
 msgstr "Completa el proceso de inicializar en tu dispositivo {} "
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Elige en tu dispositivo {} dónde introducir tu frase de seguridad"
+
 msgid "Please enter your passphrase on the {} device"
 msgstr "Por favor, introduzca su passphrase en el dispositivo {}"
 
@@ -5348,6 +5264,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Seleccione longitud de semilla/compartición."
 
+msgid "{:d} words"
+msgstr "{:d} palabras"
+
 msgid "Select seed length:"
 msgstr "Seleccione la longitud de la semilla:"
 
@@ -5372,8 +5291,20 @@ msgstr "Activar modo \"sin semilla\""
 msgid "Firmware version too old."
 msgstr "Versión de firmware demasiado antigua."
 
+msgid "Choose Homescreen"
+msgstr "Elige la pantalla de inicio"
+
+msgid "Homescreen"
+msgstr "Pantalla de inicio"
+
+msgid "Change..."
+msgstr "Cambiando..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "El paquete \"PIL\" es requerido y no se halla -  Por favor, instálelo o use la página web de Trezor."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Puede configurar la pantalla de inicio en su dispositivo para personalizarla. Debe elegir una imagen en blanco y negro monocromo {} x {}."
 
 msgid "Trezor Setup"
 msgstr "Configuración de Trezor"
@@ -5391,6 +5322,15 @@ msgstr "Elija cómo desea inicializar su {}."
 
 msgid "Trezor Pairing"
 msgstr "Emparejamiento de Trezor"
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Se le pedirá que escriba 24 palabas independientemente de la longitud actual de tu semilla mnemónica. Si introduce una palabra mal, no podrá cambiarla o volver hacia atrás , por lo que tendrá que empezar desde el inicio.\n"
+"\n"
+"Teniendo esto en cuenta, por favor, ¡introduzca las palabras correcta y cuidadosamente!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Introduce tu código de Google Authenticator:"
@@ -5596,8 +5536,17 @@ msgstr "Si está habilitado, se podría perder un máximo de 100 satoshis debido
 msgid "Send change to Lightning"
 msgstr "Enviar el cambio a Lightning"
 
+msgid "When possible, send transaction change to your Lightning balance using a swap. Swap fees apply. Otherwise, change stays on-chain."
+msgstr "Cuando sea posible, enviar cambio en la transacción a tu saldo en Lightning usando un Intercambio. En ese caso, se aplican comisiones de dicho Intercambio. Si esto no es posible, el citado cambio permanecerá en La Cadena."
+
 msgid "Submarine Payments"
 msgstr "Pagos en modo Submarino"
+
+msgid "Send onchain payments directly from your Lightning balance with a submarine swap. This allows you to do onchain transactions even if your entire wallet balance is inside Lightning channels."
+msgstr ""
+"Mandar pagos a La Cadena directamente desde tu saldo Lightning usando un Intercambio en Modo Submarino.\n"
+"\n"
+"Esto significa que puede hacer transacciones en La Cadena incluso aunque tu saldo entero permanezca en canales Lightning."
 
 msgid "Avoid spending from used addresses"
 msgstr "Evitar gastar desde direcciones públicas ya usadas"
@@ -5611,6 +5560,14 @@ msgstr ""
 "\n"
 "Dicho actor malicioso intentaría rastrearlo mandándole a usted micro-pagos a dichas direcciones públicas ya usadas, las cuáles, luego se mezclarían con ciertas transacciones de entrada junto con otras de salida, a la hora de el día de mañana, usar dichas monedas."
 
+msgid ""
+"Allows partial updates to be written to disk for the wallet DB.\n"
+"If disabled, the full wallet file is written to disk for every change. Experimental."
+msgstr ""
+"Permitir actualizaciones parciales de ser escritas en el disco desde la cartera tipo DB.\n"
+"\n"
+"Si es deshabilitado, el archivo entero que contiene la cartera es escrito en el propio disco. Opción experimental."
+
 msgid "Download historical rates"
 msgstr "Descargue historial de tasas"
 
@@ -5620,14 +5577,60 @@ msgstr "Mostrar Ganancias de Capital"
 msgid "Show Fiat balances"
 msgstr "Mostrar balances Fiat"
 
+msgid ""
+"By default the client does not listen on any port for incoming BOLT-08 transports.\n"
+"Set this to an interface:port combination, such as 'localhost:9735', to open a port and start listening.\n"
+"\n"
+"Note: if you open multiple lightning wallets, they will all try to bind the same port, conflict, and only the first will succeed."
+msgstr ""
+"De manera predeterminada, el cliente no escucha ningún puerto para aquellos transportadores de BOLT-08 entrantes.\n"
+"\n"
+"Si desea experimentar, abra una interfaz y pruebe lo siguiente: combine puertos, como por ejemplo \"localhost:9735\", así se abrirá un puerto y comenzará la escucha.\n"
+"\n"
+"Nota: si usted abre múltiples carteras Lightning, todas ellas intentarán unirse al mismo puerto, lo que claramente generará conflicto, y solo la primera de las citadas lo conseguirá."
+
 msgid "Use trampoline routing"
-msgstr "Usar sistema de enrrutamiento tipo trampolín"
+msgstr "Usar sistema de enrutamiento tipo trampolín"
+
+msgid ""
+"Lightning payments require finding a path through the Lightning Network. You may use trampoline routing, or local routing (gossip).\n"
+"\n"
+"Downloading the network gossip uses quite some bandwidth and storage, and is not recommended on mobile devices. If you use trampoline, you can only open channels with trampoline nodes."
+msgstr ""
+"Los pagos por la red Lightning requieren de encontrar un camino por la propia Red Lightning. Puede usar el enrutamiento tipo trampolín, o el enrutamiento por local (del inglés, \"gossip\").\n"
+"\n"
+"La descarga de la red tipo \"gossip\"usa ancho de banda y espacio de almacenamiento de manera considerable, por consiguiente, no se recomienda su uso en dispositivos móviles.\n"
+"\n"
+"Si por el contrario decide utilizar el enrutamiento trampolín, solo podrá abrir canales con otros nodos que tengan activo este modo."
 
 msgid "Create recoverable channels"
 msgstr "Crear canales recuperables"
 
+msgid ""
+"Add extra data to your channel funding transactions, so that a static backup can be recovered from your seed.\n"
+"\n"
+"Note that static backups only allow you to request a force-close with the remote node. This assumes that the remote node is still online, did not lose its data, and accepts to force close the channel.\n"
+"\n"
+"If this is enabled, other nodes cannot open a channel to you. Channel recovery data is encrypted, so that only your wallet can decrypt it. However, blockchain analysis will be able to tell that the transaction was probably created by Electrum."
+msgstr ""
+"Añada datos extra a las transacciones de financiación de su canal, de esta manera, la copia de seguridad estática puede ser recuperada desde su semilla mnemónica.\n"
+"\n"
+"Nótese que las copias de seguridad estáticas solo permiten una clausura forzada con un nodo remoto. Para esto, asúmese que dicho nodo sigue todavía en línea, no ha perdido sus datos y acepta una clausura forzada de el canal soliciante (usted).\n"
+"Si esto está activado, otros nodos no podrán abrirle canales a usted.\n"
+"\n"
+"La recuperación de canales está encriptada, de tal manera que solamente su cartera pueda descifrarla. Sin embargo, Analistas de Cadenas de Bloques (blockchain anaylisis), podrán determinar que las transacciones ejecutadas probablemente fueron creadas por Electrum."
+
 msgid "Max lightning fees to pay"
 msgstr "Comisiones máximas a pagar en la red Lightning"
+
+msgid ""
+"When sending lightning payments, this value is an upper bound for the fees we allow paying, proportional to the payment amount. The fees are paid in addition to the payment amount, by the sender.\n"
+"\n"
+"Warning: setting this to too low will result in lots of payment failures."
+msgstr ""
+"Cuando envíe un pago por la Red Lightning, este valor de por sí, cubre las comisiones que se van a pagar a la red, de manera proporcional a cantidad en sí misma del pago.\n"
+"\n"
+"Atención: si usted configura el valor demasiado bajo, quepa la posibilidad de que muchos pagos que puedan fallar."
 
 msgid "Max lightning fees to pay for small payments"
 msgstr "Comisiones máximas a pagar en la red Lightning por pagos pequeños"
@@ -5663,11 +5666,20 @@ msgstr "Añadir tiempo de bloqueo"
 msgid "Prevent screenshots"
 msgstr "Bloquear capturas de pantalla"
 
+msgid "Signals Windows to disallow recordings and screenshots of the application window. There is no guarantee Windows will respect this signal."
+msgstr "Señalizar a Windows para que deje de grabar y tomar capturas de pantalla de la aplicación en pantalla. Tenga en cuenta que no hay fg"
+
 msgid "Zeros after decimal point"
 msgstr "Ceros después del punto decimal"
 
 msgid "Number of zeros displayed after the decimal point. For example, if this is set to 2, \"1.\" will be displayed as \"1.00\""
 msgstr "Número de ceros mostrados tras la coma decimal. Por ejemplo, si está configurada a 2, \"1,\" se mostrará como \"1,00\""
+
+msgid "Show Lightning amounts with msat precision"
+msgstr "Mostrar cantidad de fondos Lightning con precisión en msat"
+
+msgid "Add thousand separators to bitcoin amounts"
+msgstr "Añadir separador de unidades de mil en mil a los fondos en Bitcoin"
 
 msgid "Online Block Explorer"
 msgstr "Explorador de Bloques Online"
@@ -5680,6 +5692,9 @@ msgstr "Dispositivo de Vídeo"
 
 msgid "For scanning QR codes."
 msgstr "Para escanear códigos QR"
+
+msgid "QR scanning requires Qt Multimedia and zxing-cpp."
+msgstr "El escaneo de códigos QR requiere los proceso Qt Multimedia y zxing-cpp para proceder."
 
 msgid "OpenAlias record, used to receive coins and to sign payment requests."
 msgstr "Registro de OpenAlias, utilizado para recibir monedas y firmar las solicitudes de pago."
@@ -5696,8 +5711,32 @@ msgstr "Escribir registros en un archivo"
 msgid "Debug logs can be persisted to disk. These are useful for troubleshooting."
 msgstr "Los registros de depuración pueden conservarse en el disco. Estos son útiles para la resolución de problemas."
 
+msgid "Old log files get deleted on startup, with only the newest few being kept."
+msgstr "Los archivos de registro de la aplicación antiguos quedan eliminados cuando esta se reinicia, quedándose vigente solo los más nuevos."
+
+msgid "Old log files get deleted on startup. This value limits the max total size of the old log files kept, and also separately the max size of the current log file. Hence, the max disk usage will be twice this value."
+msgstr ""
+"Los archivos de registro de la aplicación antiguos quedan eliminados cuando esta se reinicia.\n"
+"\n"
+"Este valor limita el tamaño máximo de esos registros antiguos guardados y también separa el valor máximo de los nuevos pendientes de almacenar. Por consiguiente, el valor final máximo de disco usado será el doble de valor mostrado."
+
 msgid "Select which language is used in the GUI (after restart)."
 msgstr "Seleccione cual idioma es usado en la interfaz (después de reiniciar)."
+
+msgid "Nostr relays"
+msgstr "Relés de Nostr"
+
+msgid "Nostr relays are used to send and receive submarine swap offers."
+msgstr "Los relés de Nostr se usan para enviar y recibir ofertas de intercambios submarinos."
+
+msgid "These relays are also used for some plugins, e.g. Nostr Wallet Connect or Nostr Cosigner"
+msgstr "Estos relés también se usan para la conexión de algunos plugins o extensiones, tales como Nostr Wallet Connect o Nostr cofirmantes"
+
+msgid "Amount that must be kept on-chain in order to sweep anchor output channels"
+msgstr "Cantidad que debe quedarse en La Cadena de tal manera que se pueda usar para el barrido de transacciones de salida ancladas a canales Lightning"
+
+msgid "Do not set this below dust limit"
+msgstr "No debería de establecer este valor por debajo del límite de polvo o ceniza (véase \"dust amounts\" en inglés)"
 
 msgid "Too short."
 msgstr "Demasiado corto."
@@ -5717,17 +5756,89 @@ msgstr "Separación nemotécnica invalida."
 msgid "No valid shares."
 msgstr "No hay acciones válidas."
 
+msgid "Share #{} is not part of the current set."
+msgstr "El activo #{} no forma parte de conglomerado actual."
+
+msgid "Share #{} is a duplicate of share #{}."
+msgstr "El activo #{} es un duplicado del activo #{}."
+
 msgid "Completed {} of {} groups needed"
 msgstr "{} de {} grupos necesarios completos"
 
 msgid "Some shares are invalid."
 msgstr "Algunas comparticiones son invalidas."
 
+msgid "The set is complete!"
+msgstr "¡El conglomerado de activos se encuentra completo!"
+
+msgid "{} shares from group {}"
+msgstr "{} activos pertenecientes al grupo {}"
+
+msgid "{} of {} shares needed from group {}"
+msgstr "{} de {} activos se necesitan desde el grupo {}"
+
 msgid "Invalid mnemonic word"
 msgstr "Palabra nemotécnica invalida."
 
+msgid "Cannot read wallet file. (not an Electrum wallet file?)"
+msgstr "No se puede leer el archivo que contiene la cartera. (¿Puede ser que no sea un archivo de cartera propiamente de Electrum?)"
+
+msgid "The swap server errored or is unreachable."
+msgstr "El servidor para ejecutar el intercambio ha errado o es inalcanzable por la red."
+
+msgid "Fetching swap providers..."
+msgstr "Receptando proveedores de intercambios..."
+
+msgid "Change stays on-chain"
+msgstr "El cambio deseado permanece en La Cadena"
+
+msgid "Sending change to Lightning balance"
+msgstr "Enviando cambio al saldo en Lightning"
+
 msgid "Swap fees:"
 msgstr "Comisiones del swap:"
+
+msgid "change amount is larger than your Lightning receive capacity"
+msgstr "el balance de cambios es más grande que la capacidad de recepción de tu canal de Lightning"
+
+msgid "amount below the swap provider's minimum value of {}"
+msgstr "por debajo del valor mínimo del proveedor del intercambios de {}"
+
+msgid "amount exceeds the swap provider's maximum value of {}"
+msgstr "el monto del cambio excede el valor máximo del proveedor de intercambios de {}"
+
+msgid "the configured swap provider is not available"
+msgstr "el proveedor de intercambios configurado no se encuentra disponible"
+
+msgid "select a swap provider if you want to send it to Lightning"
+msgstr "seleccione un proveedor de intercambios si desea enviarlo a la red Lightning"
+
+msgid "Total swap costs are insane."
+msgstr "Los costos totales de este intercambios son gigantescos."
+
+msgid "Swap amount outside of providers limits"
+msgstr "Cantidad solicitada para intercambiar está fuera de los límites establecidos por el proveedor"
+
+msgid "min"
+msgstr "mínimo"
+
+msgid "max"
+msgstr "máximo"
+
+msgid "Mining fee requested by swap-server larger than what was announced in their offer."
+msgstr "La comisión de minado solicitada por el servidor que proporciona el intercambio es más grande que la que anunció previamente en su oferta."
+
+msgid "Claim transaction"
+msgstr "Reclamar transacción"
+
+msgid "waiting for funding tx confirmation"
+msgstr "esperando a la confirmación de la transacción de fondos"
+
+msgid "Refund transaction"
+msgstr "Reembolso de transacción"
+
+msgid "Swap transport failed."
+msgstr "Fallo en el transportador del intercambio."
 
 msgid "Insufficient funds"
 msgstr "Fondos insuficientes"
@@ -5741,6 +5852,9 @@ msgstr "Contraseña incorrecta"
 msgid "Transaction is unrelated to this wallet."
 msgstr "La transacción no está relacionada con esta cartera."
 
+msgid "Transaction has an invalid signature."
+msgstr "La transacción tiene una firma inválida."
+
 msgid "Failed to import from file."
 msgstr "Falló al importar el archivo."
 
@@ -5749,6 +5863,42 @@ msgstr "Falló al exportar el archivo."
 
 msgid "No Data"
 msgstr "No hay datos"
+
+msgid "{} ago"
+msgstr "hace {}"
+
+msgid "in {}"
+msgstr "en {}"
+
+msgid "less than a minute"
+msgstr "hace menos de un minuto"
+
+msgid "about {} minutes"
+msgstr "aproximadamente en {} minutos"
+
+msgid "about 1 hour"
+msgstr "alrededor de 1 hora"
+
+msgid "about {} hours"
+msgstr "en alrededor de {} horas"
+
+msgid "about 1 day"
+msgstr "en alrededor de 1 día"
+
+msgid "about {} days"
+msgstr "en alrededor de {} días"
+
+msgid "about 1 month"
+msgstr "alrededor de 1 mes"
+
+msgid "about {} months"
+msgstr "en alrededor de {} meses"
+
+msgid "about 1 year"
+msgstr "alrededor de 1 año"
+
+msgid "over {} years"
+msgstr "en más de {} años"
 
 msgid "Invalid JSON code."
 msgstr "Código JSON no válido."
@@ -5764,6 +5914,9 @@ msgstr "No confirmado"
 
 msgid "Local"
 msgstr "Local"
+
+msgid "Unsupported script-type ({}) for sweeping."
+msgstr "No se soporta este tipo de script ({}) para realizar el barrido."
 
 msgid "No inputs found."
 msgstr "No se encontraron entradas."
@@ -5789,11 +5942,23 @@ msgstr "Preservar pago"
 msgid "Decrease payment"
 msgstr "Disminuir pago"
 
+msgid "Invalid bitcoin address: {}"
+msgstr "Dirección Bitcoin no válida: {}"
+
+msgid "Address not in wallet: {}"
+msgstr "La siguiente dirección no está en la cartera: {}"
+
 msgid "{} confirmations"
 msgstr "{} confirmaciones"
 
 msgid "Not verified"
 msgstr "No confirmado"
+
+msgid "Local (future: {})"
+msgstr "En local (a futuro en: {})"
+
+msgid "in {} blocks"
+msgstr "dentro de {} bloques"
 
 msgid "Signed"
 msgstr "Firmado"
@@ -5843,8 +6008,20 @@ msgstr "Firmar con una dirección significa firmar con la clave privada correspo
 msgid "The operation is undefined. Not just in Electrum, but in general."
 msgstr "La operación no está definida. No solo en este software, sino en general."
 
+msgid "Decrypting messages is currently not implemented for multisig wallets."
+msgstr "Descifrado de mensajes no se encuentra actualmente implementado en las carteras de tipo multifirma."
+
+msgid "Pubkey unrelated to wallet."
+msgstr "Esta llave pública no guarda relación alguna con la cartera seleccionada."
+
 msgid "Invalid Public key"
 msgstr "Llàve publica valida"
+
+msgid "The fee could not be verified!"
+msgstr "¡La comisión en cuestión no pudo ser verificada!"
+
+msgid "Some inputs use non-default sighash flags, which might affect the fee."
+msgstr "Algunas entradas usan marcadores de firmas por hash no predeterminados, los cuales puede afectar a la comisión."
 
 msgid ""
 "The input amounts could not be verified as the previous transactions are missing.\n"
@@ -5866,8 +6043,23 @@ msgid ""
 "otherwise you could end up paying a different fee."
 msgstr "Si recibió esta transacción de un dispositivo no confiable, no acepte firmarla más de una vez, de lo contrario, podría terminar pagando una comisión diferente."
 
+msgid "Input {} is using an unknown sighash."
+msgstr "La entrada {} está usando una firma de hash desconocida."
+
+msgid "Input {} is marked SIGHASH_NONE."
+msgstr "La entrada {} está marcada como SIGHASH_NONE."
+
+msgid "Input {} is marked SIGHASH_SINGLE."
+msgstr "La entrada {} está marcada como SIGHASH_SINGLE."
+
+msgid "Input {} is marked SIGHASH_ANYONECANPAY."
+msgstr "La entrada {} está marcada como SIGHASH_ANYONECANPAY."
+
 msgid "Fatal"
 msgstr "Crítico"
+
+msgid "Danger! This transaction uses non-default sighash flags!"
+msgstr "¡Peligro! ¡Esta transacción está usando un marcador de firma de hash no predeterminado!"
 
 msgid "below relay fee"
 msgstr "por debajo de la tarifa de retransmisión"
@@ -5878,11 +6070,20 @@ msgstr "La comisión de esta transacción parece inusualmente alta."
 msgid "({}% of amount)"
 msgstr "({}% of amount)"
 
+msgid "high fee ratio"
+msgstr "tasa de comisión alta"
+
 msgid "(feerate: {})"
 msgstr "(feerate: {})"
 
+msgid "high fee rate"
+msgstr "tasa de comisión alta"
+
 msgid "This request has expired"
 msgstr "Esta solicitud ha caducado"
+
+msgid "This request cannot be paid on-chain"
+msgstr "Esta solicitud no puede ser pagada En Cadena"
 
 msgid "This request does not have a Lightning invoice."
 msgstr "Esta solicitud no tiene una factura Lightning."
@@ -5890,17 +6091,93 @@ msgstr "Esta solicitud no tiene una factura Lightning."
 msgid "This address has already been used. For better privacy, do not reuse it for new payments."
 msgstr "Esta dirección ya ha sido utilizada. Para una mejor privacidad, no la reutilice para nuevos pagos."
 
+msgid "You must have an open Lightning channel to receive payments."
+msgstr "Debe de tener abierto al menos un canal Lightning para poder recibir pagos."
+
 msgid "You must be online to receive Lightning payments."
 msgstr "Debe estar en línea para recibir pagos Lightning."
 
+msgid "Cannot receive this payment. Request at least {} to purchase a Lightning channel from your service provider."
+msgstr "Imposibilidad a la hora de recibir este pago. Debe de solicitar al menos {} en fondos a su proveedor de servicios de liquidez para poder comprar un canal Lightning."
+
+msgid "Receiving this payment will purchase a payment channel from your "
+msgstr "La recepción de este pago generará un canal de pago proveniente de su "
+
+msgid "You do not have enough capacity to receive with Lightning."
+msgstr "No tiene suficiente capacidad de recepción para recibir por Lightning."
+
+msgid "You may have enough capacity if you rebalance your channels."
+msgstr "Cabe la posibilidad de que tenga suficiente capacidad si desea rebalancear sus canales."
+
+msgid "You may have enough capacity if you swap some of your funds."
+msgstr "Cabe la posibilidad de que tenga suficiente capacidad si intercambia algunos de sus fondos actuales."
+
 msgid "({} are frozen)"
 msgstr "({} están congelados)"
+
+msgid "{} new transactions"
+msgstr "{} nuevas transacciones"
+
+msgid "{} new transactions:"
+msgstr "{} nuevas transacciones:"
+
+msgid "Total amount sent {}"
+msgstr "Cantidad total enviada {}"
+
+msgid "Total amount received {}"
+msgstr "Cantidad total recibida {}"
+
+msgid "Total balance change: {}"
+msgstr "Cambios totales en su saldo: {}"
+
+msgid "sent {}"
+msgstr "enviado {}"
+
+msgid "received {}"
+msgstr "recibido {}"
 
 msgid "New transaction: {}"
 msgstr "Nueva transacción: {}"
 
 msgid "invalid address"
 msgstr "dirección inválida"
+
+msgid "address already in wallet"
+msgstr "esa dirección ya se encuentra en su cartera"
+
+msgid "Cannot delete last remaining address from wallet"
+msgstr "No se puede eliminar la última dirección remanente de su cartera"
+
+msgid "Unknown wallet type: {}"
+msgstr "El siguiente tipo de cartera es desconocido: {}"
+
+msgid "Unable to tell wallet type. Is this even a wallet file?"
+msgstr "Imposibilidad de discernir el tipo de cartera. ¿Realmente esto es un archivo de cartera?"
+
+msgid ""
+"This wallet file was created for a different network/chain.\n"
+"Current chain: {}"
+msgstr ""
+"Este archivo de cartera se creó para una red/cadena distintos.\n"
+"La cadena actual es: {}"
+
+msgid "Duplicate master keys"
+msgstr "Llaves maestras se encuentran duplicadas"
+
+msgid "Heterogenous master keys"
+msgstr "Llaves maestras heterogéneas"
+
+msgid "File already exists at path: {}"
+msgstr "Este archivo ya existe en la siguiente ruta: {}"
+
+msgid "Importing individual private keys of type '{}' is not supported."
+msgstr "La importación de claves privadas individuales del tipo '{}' no se encuentra soportada."
+
+msgid "Wrong key type {}"
+msgstr "Tipo de clave incorrecta {}"
+
+msgid "Multisig wallet needs to have homogeneous xpub types."
+msgstr "Las carteras multifirmas necesitan que las llaves públicas tipo xpub sean homogéneas."
 
 msgctxt "About|"
 msgid "About Electrum"
@@ -5909,10 +6186,6 @@ msgstr "Acerca de Electrum"
 msgctxt "About|"
 msgid "Version"
 msgstr "Versión"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "Versión de Protocolo"
 
 msgctxt "About|"
 msgid "License"
@@ -5935,8 +6208,16 @@ msgid "Distributed by Electrum Technologies GmbH"
 msgstr "Distribuido por Electrum Technologies GmbH"
 
 msgctxt "AddressDelegate|"
+msgid "<no label>"
+msgstr "<no label>"
+
+msgctxt "AddressDelegate|"
 msgid "tx"
 msgstr "transacción"
+
+msgctxt "AddressDetails|"
+msgid "Address details"
+msgstr "Detalles de la dirección"
 
 msgctxt "AddressDetails|"
 msgid "Address"
@@ -5955,8 +6236,16 @@ msgid "Transactions"
 msgstr "Transacciones"
 
 msgctxt "AddressDetails|"
+msgid "show..."
+msgstr "mostrar..."
+
+msgctxt "AddressDetails|"
 msgid "Label"
 msgstr "Etiqueta"
+
+msgctxt "AddressDetails|"
+msgid "Technical Properties"
+msgstr "Propiedades técnicas"
 
 msgctxt "AddressDetails|"
 msgid "Script type"
@@ -5979,6 +6268,10 @@ msgid "Private key"
 msgstr "Llave privada"
 
 msgctxt "AddressDetails|"
+msgid "Tap to show private key"
+msgstr "Toque para mostrar la clave privada"
+
+msgctxt "AddressDetails|"
 msgid "Unfreeze address"
 msgstr "Descongelar dirección"
 
@@ -5987,8 +6280,28 @@ msgid "Freeze address"
 msgstr "Congelar dirección"
 
 msgctxt "AddressDetails|"
+msgid "Sign/Verify"
+msgstr "Firmar/Verificar"
+
+msgctxt "AddressDetails|"
 msgid "Delete"
 msgstr "Eliminar"
+
+msgctxt "AddressDetails|"
+msgid "Are you sure you want to delete this address from the wallet?"
+msgstr "¿Está seguro de que desea eliminar esta dirección de su cartera?"
+
+msgctxt "AddressHistory|"
+msgid "Transaction history for address:"
+msgstr "Historial de transacciones para la dirección:"
+
+msgctxt "Addresses|"
+msgid "Show Used"
+msgstr "Mostrar usadas"
+
+msgctxt "Addresses|"
+msgid "Show"
+msgstr "Mostrar"
 
 msgctxt "Addresses|"
 msgid "Addresses"
@@ -5999,6 +6312,14 @@ msgid "Coins"
 msgstr "Monedas"
 
 msgctxt "Addresses|"
+msgid "Both"
+msgstr "Ambos"
+
+msgctxt "Addresses|"
+msgid "search"
+msgstr "buscar"
+
+msgctxt "Addresses|"
 msgid "Freeze"
 msgstr "Congelar"
 
@@ -6007,8 +6328,28 @@ msgid "Unfreeze"
 msgstr "Descongelar"
 
 msgctxt "Addresses|"
+msgid "receive addresses"
+msgstr "direcciones de recepción"
+
+msgctxt "Addresses|"
+msgid "change addresses"
+msgstr "cambiar direcciones"
+
+msgctxt "Addresses|"
+msgid "imported addresses"
+msgstr "direcciones importadas"
+
+msgctxt "Addresses|"
 msgid "addresses"
 msgstr "Direcciones"
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "Detect BIP39 accounts"
+msgstr "Detectar cuentas BIP39"
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "Scanning for accounts..."
+msgstr "Escaneando cuentas..."
 
 msgctxt "BIP39RecoveryDialog|"
 msgid "Choose an account to restore."
@@ -6017,6 +6358,34 @@ msgstr "Elija una cuenta para restaurar."
 msgctxt "BIP39RecoveryDialog|"
 msgid "No existing accounts found."
 msgstr "No se encontraron cuentas existentes."
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "Recovery failed"
+msgstr "Error de recuperación"
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "Recovery cancelled"
+msgstr "Recuperación cancelada"
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "script type"
+msgstr "tipo de script"
+
+msgctxt "BIP39RecoveryDialog|"
+msgid "derivation path"
+msgstr "ruta de derivación"
+
+msgctxt "BalanceDetails|"
+msgid "Your wallet is not synchronized. The displayed balance may be inaccurate."
+msgstr "Su cartera no se encuentra sincronizada. El saldo mostrado puede ser impreciso."
+
+msgctxt "BalanceDetails|"
+msgid "Your wallet is not connected to an Electrum server. The displayed balance may be outdated."
+msgstr "Su cartera no se encuentra conectada a un servidor de Electrum. El saldo mostrado puede estar desactualizado."
+
+msgctxt "BalanceDetails|"
+msgid "Wallet balance"
+msgstr "Saldo de cartera"
 
 msgctxt "BalanceDetails|"
 msgid "Lightning"
@@ -6027,6 +6396,10 @@ msgid "On-chain"
 msgstr "En-cadena"
 
 msgctxt "BalanceDetails|"
+msgid "On-chain (frozen)"
+msgstr "En Cadena (congelado)"
+
+msgctxt "BalanceDetails|"
 msgid "Unconfirmed"
 msgstr "Sin confirmar"
 
@@ -6035,8 +6408,20 @@ msgid "Unmatured"
 msgstr "No madurado"
 
 msgctxt "BalanceDetails|"
+msgid "Frozen Lightning"
+msgstr "Lightning congelado"
+
+msgctxt "BalanceDetails|"
+msgid "Total"
+msgstr "Total"
+
+msgctxt "BalanceDetails|"
 msgid "Frozen"
 msgstr "Congelado"
+
+msgctxt "BalanceDetails|"
+msgid "Lightning Liquidity"
+msgstr "Liquidez de Lightning"
 
 msgctxt "BalanceDetails|"
 msgid "Can send"
@@ -6045,6 +6430,10 @@ msgstr "Puede enviar"
 msgctxt "BalanceDetails|"
 msgid "Can receive"
 msgstr "Puede recibir"
+
+msgctxt "BalanceDetails|"
+msgid "Lightning swap"
+msgstr "Intercambio Lightning"
 
 msgctxt "BalanceDetails|"
 msgid "Open Channel"
@@ -6083,6 +6472,10 @@ msgid "State"
 msgstr "Estado"
 
 msgctxt "ChannelDetails|"
+msgid "Capacity and ratio"
+msgstr "Capacidad y ratio"
+
+msgctxt "ChannelDetails|"
 msgid "Capacity"
 msgstr "Capacidad"
 
@@ -6115,8 +6508,20 @@ msgid "Can receive"
 msgstr "Puede recibir"
 
 msgctxt "ChannelDetails|"
+msgid "Technical properties"
+msgstr "Propiedades técnicas"
+
+msgctxt "ChannelDetails|"
 msgid "Short channel ID"
 msgstr "ID corto de canal"
+
+msgctxt "ChannelDetails|"
+msgid "Local SCID alias"
+msgstr "Alias de SCID en local"
+
+msgctxt "ChannelDetails|"
+msgid "Remote SCID alias"
+msgstr "Alias de SCID en remoto"
 
 msgctxt "ChannelDetails|"
 msgid "Initiator"
@@ -6131,6 +6536,18 @@ msgid "Current feerate"
 msgstr "Comisión actual"
 
 msgctxt "ChannelDetails|"
+msgid "Backup type"
+msgstr "Tipo de copia de seguridad"
+
+msgctxt "ChannelDetails|"
+msgid "imported"
+msgstr "importado"
+
+msgctxt "ChannelDetails|"
+msgid "on-chain"
+msgstr "en cadena"
+
+msgctxt "ChannelDetails|"
 msgid "Remote node ID"
 msgstr "ID de nodo remoto"
 
@@ -6141,6 +6558,14 @@ msgstr "ID del nodo del canal"
 msgctxt "ChannelDetails|"
 msgid "Funding Outpoint"
 msgstr "Punto de salida de la financiación"
+
+msgctxt "ChannelDetails|"
+msgid "Closing transaction"
+msgstr "Cerrando transacción"
+
+msgctxt "ChannelDetails|"
+msgid "Channel close transaction"
+msgstr "Transacción de clausura de canal"
 
 msgctxt "ChannelDetails|"
 msgid "Backup"
@@ -6157,6 +6582,26 @@ msgstr "Cerrar canal"
 msgctxt "ChannelDetails|"
 msgid "Delete channel"
 msgstr "Borrar canal"
+
+msgctxt "ChannelDetails|"
+msgid "Are you sure?"
+msgstr "¿Está usted seguro?"
+
+msgctxt "ChannelDetails|"
+msgid "This will purge associated transactions from your wallet history."
+msgstr "Esta acción purgará todo el historial de transacciones asociadas a su cartera."
+
+msgctxt "ChannelDetails|"
+msgid "Cannot unfreeze channel"
+msgstr "No se puede descongelar el canal"
+
+msgctxt "ChannelDetails|"
+msgid "Non-Trampoline channels cannot be used for sending while in trampoline mode."
+msgstr "Los canales en modo no-trampolín, no puede ser usados para enviar mientras el modo citado esté activo."
+
+msgctxt "ChannelDetails|"
+msgid "Disable trampoline mode to enable sending from this channel."
+msgstr "Desactive el modo trampolín para poder permitir enviar desde este canal."
 
 msgctxt "ChannelOpenProgressDialog|"
 msgid "Opening Channel..."
@@ -6185,6 +6630,34 @@ msgstr "Para prevenir pérdidas de fondos, guarde éste respaldo en otro disposi
 msgctxt "ChannelOpenProgressDialog|"
 msgid "It may be imported in another Electrum wallet with the same seed."
 msgstr "Es posible importarlo en otra billetera Electrum con la misma semilla"
+
+msgctxt "Channels|"
+msgid "Lightning Channels"
+msgstr "Canales Lightning"
+
+msgctxt "Channels|"
+msgid "You have %1 open channels"
+msgstr "Usted tiene %1 canales abiertos"
+
+msgctxt "Channels|"
+msgid "You can send"
+msgstr "Usted puede enviar"
+
+msgctxt "Channels|"
+msgid "You can receive"
+msgstr "Usted puede recibir"
+
+msgctxt "Channels|"
+msgid "Channel backups"
+msgstr "Respaldos de canales"
+
+msgctxt "Channels|"
+msgid "No Lightning channels yet in this wallet"
+msgstr "No existen por el momento canales Lightning en esta cartera"
+
+msgctxt "Channels|"
+msgid "Swap"
+msgstr "Intercambio"
 
 msgctxt "Channels|"
 msgid "Open Channel"
@@ -6235,6 +6708,14 @@ msgid "Close channel"
 msgstr "Cerrar canal"
 
 msgctxt "CloseChannelDialog|"
+msgid "Save channel backup and force close"
+msgstr "Guardar respaldo de canales y forzar clausura"
+
+msgctxt "CloseChannelDialog|"
+msgid "Channel closed. You may need to wait at least %1 blocks, because of CSV delays"
+msgstr "Canal cerrado. Es posible que deba esperar al menos %1 de bloques, debido a los retrasos CSV"
+
+msgctxt "CloseChannelDialog|"
 msgid "Request sent"
 msgstr "Solicitud enviada"
 
@@ -6243,8 +6724,20 @@ msgid "Channel closed"
 msgstr "Canal cerrado"
 
 msgctxt "ConfirmTxDialog|"
+msgid "Transaction Fee"
+msgstr "Comisión de transacción"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Amount to send"
+msgstr "Cantidad a enviar"
+
+msgctxt "ConfirmTxDialog|"
 msgid "Fee"
 msgstr "Comisión"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Extra fee"
+msgstr "Comisión adicional"
 
 msgctxt "ConfirmTxDialog|"
 msgid "Options"
@@ -6259,20 +6752,67 @@ msgid "In some cases, use up to 3 change addresses in order to break up large co
 msgstr "En algunos casos, utilizar hasta 3 direcciones de cambio con el fin de romper grandes cantidades de monedas y ofuscar la dirección del destinatario."
 
 msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Esto puede resultar en mayores comisiones de transacción."
+msgid "This may result in higher transaction fees."
+msgstr "Esto puede dar lugar a comisiones de transacción más elevadas."
+
+msgctxt "ConfirmTxDialog|"
+msgid "Inputs (%1)"
+msgstr "Entradas (%1)"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Outputs (%1)"
+msgstr "Salidas (%1)"
+
+msgctxt "ConfirmTxDialog|"
+msgid "Finalize..."
+msgstr "Finalizar..."
+
+msgctxt "ConfirmTxDialog|"
+msgid "Pay..."
+msgstr "Pagar..."
 
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "Incrementar comisión"
 
 msgctxt "CpfpBumpFeeDialog|"
+msgid "A CPFP is a transaction that sends an unconfirmed output back to yourself, with a high fee."
+msgstr "Una transacción de tipo CPFP es aquella en la que se envía una salida sin confirmar devuelta hacia usted, pero con una comisión mayor."
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "CPFP - Child Pays For Parent"
+msgstr "CPFP - Child Pays For Parent: significa transacción hija-paga-por-el-padre"
+
+msgctxt "CpfpBumpFeeDialog|"
 msgid "A CPFP is a transaction that sends an unconfirmed output back to yourself, with a high fee. The goal is to have miners confirm the parent transaction in order to get the fee attached to the child transaction."
 msgstr "Un CPFP es una transacción que envía una salida no confirmada de vuelta a usted mismo, con una comisión alta. El objetivo es que los mineros confirmen la transacción principal para obtener la comisión adjunta a la transacción secundaria."
 
 msgctxt "CpfpBumpFeeDialog|"
+msgid "The proposed fee is computed using your fee/vkB settings, applied to the total size of both child and parent transactions. After you broadcast a CPFP transaction, it is normal to see a new unconfirmed transaction in your history."
+msgstr ""
+"La comisión propuesta se calcula usando su configuración de comisión por kB, aplicada al tamaño total de ambas transacciones, tanto de la hija  como de la paterna.\n"
+"\n"
+"Después de transmitir una transacción CPFP, es normal ver una nueva transacción no confirmada en su historial."
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Child tx fee"
+msgstr "Comisión de la transacción hija"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Target total"
+msgstr "Objetivo total"
+
+msgctxt "CpfpBumpFeeDialog|"
 msgid "Fee for child"
 msgstr "Tarifa por niño"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Fee rate for child"
+msgstr "Tasa de comisión por la transacción hija"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Total"
+msgstr "Total"
 
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Total size"
@@ -6281,6 +6821,22 @@ msgstr "Tamaño total"
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Total fee"
 msgstr "Comisión total"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Total fee rate"
+msgstr "Tasa de comisión total"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Inputs (%1)"
+msgstr "Entradas (%1)"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Outputs (%1)"
+msgstr "Salidas (%1)"
+
+msgctxt "CpfpBumpFeeDialog|"
+msgid "Ok"
+msgstr "Aceptar"
 
 msgctxt "ExceptionDialog|"
 msgid "Sorry!"
@@ -6311,6 +6867,10 @@ msgid "Send Bug Report"
 msgstr "Enviar informe de errores"
 
 msgctxt "ExceptionDialog|"
+msgid "Confirm to send bugreport?"
+msgstr "¿Confirmar enviar este reporte de errores?"
+
+msgctxt "ExceptionDialog|"
 msgid "Not Now"
 msgstr "Ahora no"
 
@@ -6319,8 +6879,16 @@ msgid "Error"
 msgstr "Error"
 
 msgctxt "ExportTxDialog|"
+msgid "Share Transaction"
+msgstr "Compartir transacción"
+
+msgctxt "ExportTxDialog|"
 msgid "Copy"
 msgstr "Copiar"
+
+msgctxt "ExportTxDialog|"
+msgid "Copied!"
+msgstr "¡Copiado!"
 
 msgctxt "ExportTxDialog|"
 msgid "Share"
@@ -6338,6 +6906,10 @@ msgctxt "FeeMethodComboBox|"
 msgid "Feerate"
 msgstr "Tasa de comisión"
 
+msgctxt "FeeMethodComboBox|"
+msgid "Manual"
+msgstr "Manual"
+
 msgctxt "FeePicker|"
 msgid "Target"
 msgstr "Objetivo"
@@ -6346,6 +6918,18 @@ msgctxt "FeePicker|"
 msgid "Mining fee"
 msgstr "Comisión de minado"
 
+msgctxt "FeePicker|"
+msgid "Fee rate"
+msgstr "Tasa de comisión"
+
+msgctxt "FeePicker|"
+msgid "Rate"
+msgstr "Tasa"
+
+msgctxt "FeePicker|"
+msgid "Total"
+msgstr "Total"
+
 msgctxt "FiatField|"
 msgid "Amount"
 msgstr "Cantidad"
@@ -6353,6 +6937,10 @@ msgstr "Cantidad"
 msgctxt "GenericShareDialog|"
 msgid "Copy"
 msgstr "Copiar"
+
+msgctxt "GenericShareDialog|"
+msgid "Copied!"
+msgstr "¡Copiado!"
 
 msgctxt "GenericShareDialog|"
 msgid "Share"
@@ -6367,6 +6955,10 @@ msgid "Mempool"
 msgstr "Mempool"
 
 msgctxt "History|"
+msgid "Today"
+msgstr "Hoy"
+
+msgctxt "History|"
 msgid "Yesterday"
 msgstr "Ayer"
 
@@ -6374,9 +6966,61 @@ msgctxt "History|"
 msgid "Last week"
 msgstr "La semana pasada"
 
+msgctxt "History|"
+msgid "Earlier this month"
+msgstr "Mes actual"
+
+msgctxt "History|"
+msgid "Last month"
+msgstr "Mes anterior"
+
+msgctxt "History|"
+msgid "Older"
+msgstr "Más atrás"
+
+msgctxt "History|"
+msgid "No transactions in this wallet yet"
+msgstr "Sin transacciones en esta billetera"
+
+msgctxt "HistoryItemDelegate|"
+msgid "<no label>"
+msgstr "<no label>"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Import additional addresses"
+msgstr "Importar direcciones adicionales"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Import additional keys"
+msgstr "Importar llaves adicionales"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Enter, paste or scan additional addresses"
+msgstr "Ingresar, pegar o escanear direcciones adicionales"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Enter, paste or scan additional private keys"
+msgstr "Ingresar, pegar o escanear claves privadas adicionales"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "You can add multiple, each on a separate line."
+msgstr "Puedes agregar múltiples claves, cada una en una línea separada."
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Scan another address"
+msgstr "Escanear otra dirección"
+
+msgctxt "ImportAddressesKeysDialog|"
+msgid "Scan another private key"
+msgstr "Escanear otra clave privada"
+
 msgctxt "ImportAddressesKeysDialog|"
 msgid "Import"
 msgstr "Importar"
+
+msgctxt "InvoiceDialog|"
+msgid "On-chain Invoice"
+msgstr "Factura on-chain"
 
 msgctxt "InvoiceDialog|"
 msgid "Lightning Invoice"
@@ -6391,12 +7035,40 @@ msgid "Description"
 msgstr "Descripción"
 
 msgctxt "InvoiceDialog|"
+msgid "Amount to send"
+msgstr "Cantidad a enviar"
+
+msgctxt "InvoiceDialog|"
+msgid "All on-chain funds"
+msgstr "Todos los fondos on-chain"
+
+msgctxt "InvoiceDialog|"
+msgid "not specified"
+msgstr "Sin especificar"
+
+msgctxt "InvoiceDialog|"
 msgid "Max"
 msgstr "Máximo"
 
 msgctxt "InvoiceDialog|"
+msgid "Technical properties"
+msgstr "Propiedades técnicas"
+
+msgctxt "InvoiceDialog|"
+msgid "Recipient Pubkey"
+msgstr "Destinatario PubKey"
+
+msgctxt "InvoiceDialog|"
+msgid "Node public key"
+msgstr "Nodo de clave pública"
+
+msgctxt "InvoiceDialog|"
 msgid "Payment hash"
 msgstr "Hash de pago"
+
+msgctxt "InvoiceDialog|"
+msgid "Routing hints"
+msgstr "Consejos de enrutamiento"
 
 msgctxt "InvoiceDialog|"
 msgid "Fallback address"
@@ -6407,12 +7079,32 @@ msgid "Save"
 msgstr "Guardar"
 
 msgctxt "InvoiceDialog|"
+msgid "Pay..."
+msgstr "Pagar..."
+
+msgctxt "InvoiceDialog|"
 msgid "Payment sent."
 msgstr "Pago enviado."
 
 msgctxt "Invoices|"
+msgid "To access this list from the main screen, press and hold the Send button"
+msgstr "Para acceder a este listado desde la pantalla principal, presione y mantenga el botón Enviar"
+
+msgctxt "Invoices|"
+msgid "Saved Invoices"
+msgstr "Facturas guardadas"
+
+msgctxt "Invoices|"
 msgid "Delete"
 msgstr "Eliminar"
+
+msgctxt "Invoices|"
+msgid "View"
+msgstr "Ver"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Lightning payment details"
+msgstr "Detalles de pagos en lightning"
 
 msgctxt "LightningPaymentDetails|"
 msgid "Paid"
@@ -6423,8 +7115,24 @@ msgid "Date"
 msgstr "Fecha"
 
 msgctxt "LightningPaymentDetails|"
+msgid "Amount received"
+msgstr "Cantidad recibida"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Amount sent"
+msgstr "Cantidad enviada"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Transaction fee"
+msgstr "Comisión de la transacción"
+
+msgctxt "LightningPaymentDetails|"
 msgid "Label"
 msgstr "Etiqueta"
+
+msgctxt "LightningPaymentDetails|"
+msgid "Technical properties"
+msgstr "Propiedades técnicas"
 
 msgctxt "LightningPaymentDetails|"
 msgid "Payment hash"
@@ -6435,6 +7143,18 @@ msgid "Preimage"
 msgstr "Preimagen"
 
 msgctxt "LnurlPayRequestDialog|"
+msgid "LNURL Payment request"
+msgstr "Solicitud de pago LNURL"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Amount must be between %1 and %2 %3"
+msgstr "Cantidad debe estar entre %1 y %2 %3"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Provider"
+msgstr "Proveedor"
+
+msgctxt "LnurlPayRequestDialog|"
 msgid "Description"
 msgstr "Descripción"
 
@@ -6446,13 +7166,45 @@ msgctxt "LnurlPayRequestDialog|"
 msgid "Message"
 msgstr "Mensaje"
 
+msgctxt "LnurlPayRequestDialog|"
+msgid "Enter an (optional) message for the receiver"
+msgstr "Escribe un mensaje (opcional) para el receptor"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "%1 characters remaining"
+msgstr "%1 caracteres restantes"
+
+msgctxt "LnurlPayRequestDialog|"
+msgid "Pay..."
+msgstr "Pagar..."
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "LNURL Withdraw request"
+msgstr "LNURL solicitud de retiro"
+
 msgctxt "LnurlWithdrawRequestDialog|"
 msgid "Too little incoming liquidity to satisfy this withdrawal request."
 msgstr "Muy poca liquidez entrante para satisfacer esta solicitud de retiro."
 
 msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Can receive: %1"
+msgstr "Puede recibir: %1"
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Minimum withdrawal amount: %1"
+msgstr "Monto mínimo de retiro: %1"
+
+msgctxt "LnurlWithdrawRequestDialog|"
 msgid "Do a submarine swap in the 'Channels' tab to get more incoming liquidity."
 msgstr "Realice un intercambio submarino en la pestaña Canales para obtener más liquidez entrante."
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Amount must be between %1 and %2 %3"
+msgstr "Cantidad debe estar entre %1 y %2 %3"
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Provider"
+msgstr "Proveedor"
 
 msgctxt "LnurlWithdrawRequestDialog|"
 msgid "Description"
@@ -6461,6 +7213,14 @@ msgstr "Descripción"
 msgctxt "LnurlWithdrawRequestDialog|"
 msgid "Amount"
 msgstr "Cantidad"
+
+msgctxt "LnurlWithdrawRequestDialog|"
+msgid "Withdraw..."
+msgstr "Retirar..."
+
+msgctxt "LoadingWalletDialog|"
+msgid "Loading Wallet"
+msgstr "Cargar la Billetera"
 
 msgctxt "MessageDialog|"
 msgid "Question"
@@ -6469,6 +7229,10 @@ msgstr "Pregunta"
 msgctxt "MessageDialog|"
 msgid "Message"
 msgstr "Mensaje"
+
+msgctxt "MessageDialog|"
+msgid "Ok"
+msgstr "Aceptar"
 
 msgctxt "MessageDialog|"
 msgid "No"
@@ -6495,12 +7259,56 @@ msgid "Server"
 msgstr "Servidor"
 
 msgctxt "NetworkOverview|"
+msgid "Local Height:"
+msgstr "Altura local:"
+
+msgctxt "NetworkOverview|"
+msgid "Server Height:"
+msgstr "Altura de Servidores:"
+
+msgctxt "NetworkOverview|"
+msgid "Chain tips:"
+msgstr "Tips de la cadena:"
+
+msgctxt "NetworkOverview|"
+msgid "Mempool fees"
+msgstr "Comisiones del mempool"
+
+msgctxt "NetworkOverview|"
+msgid "%1 around depth %2"
+msgstr "%1 profundidad sobre %2"
+
+msgctxt "NetworkOverview|"
 msgid "Lightning"
 msgstr "Lightning"
 
 msgctxt "NetworkOverview|"
 msgid "Gossip"
 msgstr "Chismes"
+
+msgctxt "NetworkOverview|"
+msgid "Trampoline"
+msgstr "Trampolín"
+
+msgctxt "NetworkOverview|"
+msgid "%1 peers"
+msgstr "%1 pares"
+
+msgctxt "NetworkOverview|"
+msgid "%1 channels to fetch"
+msgstr "%1 canales para obtener"
+
+msgctxt "NetworkOverview|"
+msgid "%1 nodes, %2 channels"
+msgstr "%1 nodos, %2 canales"
+
+msgctxt "NetworkOverview|"
+msgid "enabled"
+msgstr "habilitado"
+
+msgctxt "NetworkOverview|"
+msgid "Channel peers:"
+msgstr "Pares de canales:"
 
 msgctxt "NetworkOverview|"
 msgid "Proxy"
@@ -6526,6 +7334,10 @@ msgctxt "NetworkOverview|"
 msgid "Proxy Settings"
 msgstr "Ajustes de Proxy"
 
+msgctxt "NetworkOverview|"
+msgid "Nostr Settings"
+msgstr "Configuración de Nostr"
+
 msgctxt "NewWalletWizard|"
 msgid "New Wallet"
 msgstr "Nueva Billetera"
@@ -6533,6 +7345,26 @@ msgstr "Nueva Billetera"
 msgctxt "NewWalletWizard|"
 msgid "Error"
 msgstr "Error"
+
+msgctxt "NostrConfigDialog|"
+msgid "Nostr relays"
+msgstr "Relés de Nostr"
+
+msgctxt "NostrConfigDialog|"
+msgid "Nostr relays are used to send and receive submarine swap offers."
+msgstr "Los relés de Nostr se usan para enviar y recibir ofertas de intercambios submarinos."
+
+msgctxt "NostrConfigDialog|"
+msgid "Enter the list of Nostr relays"
+msgstr "Introdusca la lista de repetidores Nostr"
+
+msgctxt "NostrConfigDialog|"
+msgid "Ok"
+msgstr "Aceptar"
+
+msgctxt "NostrSwapServersDialog|"
+msgid "Select Swap Provider"
+msgstr "Seleccionar proveedor de intercambio"
 
 msgctxt "NostrSwapServersDialog|"
 msgid "Pubkey"
@@ -6554,17 +7386,37 @@ msgctxt "NostrSwapServersDialog|"
 msgid "Max Reverse"
 msgstr "Máx. Inverso"
 
+msgctxt "NostrSwapServersDialog|"
+msgid "No swap providers found"
+msgstr "No se encontro proveedor de intercambio"
+
 msgctxt "OpenChannelDialog|"
 msgid "Open Lightning Channel"
 msgstr "Abra Canal Lightning"
+
+msgctxt "OpenChannelDialog|"
+msgid "Your channels cannot be recovered from seed."
+msgstr "Tus canales no pueden ser recuperadas desde la semilla."
 
 msgctxt "OpenChannelDialog|"
 msgid "Paste or scan node uri/pubkey"
 msgstr "Pegue o escanee uri/clave pública de nodo"
 
 msgctxt "OpenChannelDialog|"
+msgid "Invalid node-id or connect string"
+msgstr "Cadena de conexión invalida de node-id"
+
+msgctxt "OpenChannelDialog|"
+msgid "Scan a node-id or a connect string"
+msgstr "Escanear cadenas de conexión como node-id"
+
+msgctxt "OpenChannelDialog|"
 msgid "Max"
 msgstr "Máximo"
+
+msgctxt "OpenChannelDialog|"
+msgid "Open Channel..."
+msgstr "Abrir Canal..."
 
 msgctxt "OpenChannelDialog|"
 msgid "Channel capacity"
@@ -6610,6 +7462,18 @@ msgctxt "OpenWalletDialog|"
 msgid "Invalid Password"
 msgstr "Password Inválido"
 
+msgctxt "OpenWalletDialog|"
+msgid "Unlock"
+msgstr "Desbloquear"
+
+msgctxt "OtpDialog|"
+msgid "Trustedcoin"
+msgstr "Trustedcoin"
+
+msgctxt "OtpDialog|"
+msgid "Enter Authenticator code"
+msgstr "Introduzca código de autenticación"
+
 msgctxt "PasswordDialog|"
 msgid "Enter Password"
 msgstr "Introduce la Contraseña"
@@ -6617,6 +7481,18 @@ msgstr "Introduce la Contraseña"
 msgctxt "PasswordDialog|"
 msgid "Password"
 msgstr "Contraseña"
+
+msgctxt "PasswordDialog|"
+msgid "Password (again)"
+msgstr "Contraseña (otra vez)"
+
+msgctxt "PasswordDialog|"
+msgid "Strength"
+msgstr "Fuerza"
+
+msgctxt "PasswordDialog|"
+msgid "Ok"
+msgstr "Aceptar"
 
 msgctxt "PasswordStrengthIndicator|"
 msgid "Weak"
@@ -6639,6 +7515,10 @@ msgid "Preferences"
 msgstr "Ajustes"
 
 msgctxt "Preferences|"
+msgid "User Interface"
+msgstr "Interfaz de usuario"
+
+msgctxt "Preferences|"
 msgid "Language"
 msgstr "Idioma"
 
@@ -6651,8 +7531,76 @@ msgid "Base unit"
 msgstr "Unidad base"
 
 msgctxt "Preferences|"
+msgid "Add thousands separators to bitcoin amounts"
+msgstr "Añadir separador de miles a los fondos de Bitcoin"
+
+msgctxt "Preferences|"
+msgid "Fiat Currency"
+msgstr "Moneda fíat"
+
+msgctxt "Preferences|"
+msgid "Historic rates"
+msgstr "Tasas históricas"
+
+msgctxt "Preferences|"
+msgid "Exchange rate provider"
+msgstr "Proveedor de tipos de cambio"
+
+msgctxt "Preferences|"
+msgid "Synchronize labels"
+msgstr "Sincronizar etiquetas"
+
+msgctxt "Preferences|"
+msgid "Nostr Cosigner"
+msgstr "Cosignatario Nostr"
+
+msgctxt "Preferences|"
+msgid "Increase brightness when displaying QR codes"
+msgstr "Incrementar el brillo cuando se muestre el código QR"
+
+msgctxt "Preferences|"
+msgid "Security"
+msgstr "Seguridad"
+
+msgctxt "Preferences|"
+msgid "Request authentication for payments"
+msgstr "Solicitar pagos por autenticación"
+
+msgctxt "Preferences|"
+msgid "Unavailable"
+msgstr "No disponible"
+
+msgctxt "Preferences|"
+msgid "Biometric authentication"
+msgstr "Autentificación biométrica"
+
+msgctxt "Preferences|"
+msgid "Protect secrets from screenshots"
+msgstr "Proteger secretos de capturas de pantallas"
+
+msgctxt "Preferences|"
+msgid "Wallet behavior"
+msgstr "Comportamiento de billetera"
+
+msgctxt "Preferences|"
+msgid "Spend unconfirmed"
+msgstr "Gasto no confirmado"
+
+msgctxt "Preferences|"
 msgid "Lightning"
 msgstr "Lightning"
+
+msgctxt "Preferences|"
+msgid "<b>%1%</b> of payment"
+msgstr "<b>%1%</b> del pago"
+
+msgctxt "Preferences|"
+msgid "Are you sure?"
+msgstr "¿Está usted seguro?"
+
+msgctxt "Preferences|"
+msgid "Trampoline routing"
+msgstr "Enrutamiento de trampolin"
 
 msgctxt "Preferences|"
 msgid "Create recoverable channels"
@@ -6663,12 +7611,28 @@ msgid "Advanced"
 msgstr "Avanzado"
 
 msgctxt "ProxyConfig|"
+msgid "SOCKS5/TOR"
+msgstr "SOCKS5/TOR"
+
+msgctxt "ProxyConfig|"
+msgid "SOCKS4"
+msgstr "SOCKS4"
+
+msgctxt "ProxyConfig|"
+msgid "Enable Proxy"
+msgstr "Activar Proxy"
+
+msgctxt "ProxyConfig|"
 msgid "Address"
 msgstr "Dirección"
 
 msgctxt "ProxyConfig|"
 msgid "Port"
 msgstr "Puerto"
+
+msgctxt "ProxyConfig|"
+msgid "Authentication"
+msgstr "Autenticación"
 
 msgctxt "ProxyConfig|"
 msgid "Username"
@@ -6682,6 +7646,18 @@ msgctxt "ProxyConfig|"
 msgid "Detect Tor proxy"
 msgstr "Detectar proxy Tor"
 
+msgctxt "ProxyConfigDialog|"
+msgid "Proxy settings"
+msgstr "Configuración de proxy"
+
+msgctxt "ProxyConfigDialog|"
+msgid "Ok"
+msgstr "Aceptar"
+
+msgctxt "QRImage|"
+msgid "Data too big for QR"
+msgstr "Datos demasaido grandes para QR"
+
 msgctxt "RbfBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "Incrementar comisión"
@@ -6689,6 +7665,14 @@ msgstr "Incrementar comisión"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Method"
 msgstr "Método"
+
+msgctxt "RbfBumpFeeDialog|"
+msgid "Old fee"
+msgstr "Comisión anterior"
+
+msgctxt "RbfBumpFeeDialog|"
+msgid "Old fee rate"
+msgstr "Comisión anterior"
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "New fee"
@@ -6699,24 +7683,56 @@ msgid "Options"
 msgstr "Opciones"
 
 msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Habilitar redondeo en el valor de salida"
+msgid "Inputs (%1)"
+msgstr "Entradas (%1)"
 
 msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "En algunos casos, utilizar hasta 3 direcciones de cambio con el fin de romper grandes cantidades de monedas y ofuscar la dirección del destinatario."
+msgid "Outputs (%1)"
+msgstr "Salidas (%1)"
 
 msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Esto puede resultar en mayores comisiones de transacción."
+msgid "Ok"
+msgstr "Aceptar"
+
+msgctxt "RbfCancelDialog|"
+msgid "Cancel Transaction"
+msgstr "Cancelar transacción"
+
+msgctxt "RbfCancelDialog|"
+msgid "Old fee"
+msgstr "Comisión anterior"
+
+msgctxt "RbfCancelDialog|"
+msgid "Old fee rate"
+msgstr "Comisión anterior"
 
 msgctxt "RbfCancelDialog|"
 msgid "New fee"
 msgstr "Nueva comisión"
 
+msgctxt "RbfCancelDialog|"
+msgid "Inputs (%1)"
+msgstr "Entradas (%1)"
+
+msgctxt "RbfCancelDialog|"
+msgid "Outputs (%1)"
+msgstr "Salidas (%1)"
+
+msgctxt "RbfCancelDialog|"
+msgid "Ok"
+msgstr "Aceptar"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Create Invoice"
+msgstr "Crear factura"
+
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"
 msgstr "Mensaje"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Description of payment request"
+msgstr "Descripción de solicitud de pagos"
 
 msgctxt "ReceiveDetailsDialog|"
 msgid "Amount"
@@ -6735,8 +7751,24 @@ msgid "Lightning"
 msgstr "Lightning"
 
 msgctxt "ReceiveDetailsDialog|"
+msgid "Confirm just-in-time channel"
+msgstr "Confirmar canal en tiempo real"
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Fees will be deducted from the payment."
+msgstr "Comisiones serán deducidas del pago."
+
+msgctxt "ReceiveDetailsDialog|"
+msgid "Do you want to continue?"
+msgstr "¿Desea continuar?"
+
+msgctxt "ReceiveDetailsDialog|"
 msgid "Amount too low"
 msgstr "La cantidad es muy baja"
+
+msgctxt "ReceiveDialog|"
+msgid "Receive Payment"
+msgstr "Recibir pago"
 
 msgctxt "ReceiveDialog|"
 msgid "Status"
@@ -6747,16 +7779,36 @@ msgid "Message"
 msgstr "Mensaje"
 
 msgctxt "ReceiveDialog|"
+msgid "unspecified"
+msgstr "no especificado"
+
+msgctxt "ReceiveDialog|"
 msgid "Amount"
 msgstr "Cantidad"
+
+msgctxt "ReceiveDialog|"
+msgid "Copied!"
+msgstr "¡Copiado!"
 
 msgctxt "ReceiveDialog|"
 msgid "Payment Request"
 msgstr "Solicitud de pago"
 
+msgctxt "ReceiveDialog|"
+msgid "Onchain address"
+msgstr "Dirección en cadena"
+
+msgctxt "ReceiveRequests|"
+msgid "Pending payment requests"
+msgstr "Esperando una solicitud de pago"
+
 msgctxt "ReceiveRequests|"
 msgid "Delete"
 msgstr "Eliminar"
+
+msgctxt "ReceiveRequests|"
+msgid "View"
+msgstr "Ver"
 
 msgctxt "RequestExpiryComboBox|"
 msgid "10 minutes"
@@ -6779,8 +7831,40 @@ msgid "Never"
 msgstr "Nunca"
 
 msgctxt "ScanDialog|"
+msgid "Scan a QR code."
+msgstr "Escanar un código QR."
+
+msgctxt "ScanDialog|"
 msgid "Cancel"
 msgstr "Cancelar"
+
+msgctxt "SendDialog|"
+msgid "Import Channel Backup?"
+msgstr "¿Importar respaldo del canal?"
+
+msgctxt "SendDialog|"
+msgid "Enter manually"
+msgstr "Introducir manualmente"
+
+msgctxt "SendDialog|"
+msgid "Paste"
+msgstr "Pegar"
+
+msgctxt "SendDialog|"
+msgid "Clipboard is empty"
+msgstr "El portapapeles está vacío"
+
+msgctxt "SendDialog|"
+msgid "Enter recipient"
+msgstr "Ingresar destinatario"
+
+msgctxt "SendDialog|"
+msgid "Recipient"
+msgstr "Destinatario"
+
+msgctxt "SendDialog|"
+msgid "Ok"
+msgstr "Aceptar"
 
 msgctxt "ServerConfig|"
 msgid "Connection mode"
@@ -6791,12 +7875,28 @@ msgid "Server"
 msgstr "Servidor"
 
 msgctxt "ServerConfig|"
+msgid "Servers"
+msgstr "Servidores"
+
+msgctxt "ServerConfig|"
+msgid "Connected @%1"
+msgstr "@%1 Conectado"
+
+msgctxt "ServerConfig|"
 msgid "Connected"
 msgstr "Conectado"
 
 msgctxt "ServerConfig|"
 msgid "Other known servers"
 msgstr "Otros servidores conocidos"
+
+msgctxt "ServerConfigDialog|"
+msgid "Server settings"
+msgstr "Configuración de los servidores"
+
+msgctxt "ServerConfigDialog|"
+msgid "Ok"
+msgstr "Aceptar"
 
 msgctxt "ServerConnectModeComboBox|"
 msgid "Auto-connect"
@@ -6811,8 +7911,16 @@ msgid "Connect only to a single server"
 msgstr "Conectar solo a un único servidor"
 
 msgctxt "ServerConnectWizard|"
+msgid "Network configuration"
+msgstr "Configuración de red"
+
+msgctxt "ServerConnectWizard|"
 msgid "Next"
 msgstr "Siguiente"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Sign/Verify Message"
+msgstr "Firmar/Verificar mensaje"
 
 msgctxt "SignVerifyMessageDialog|"
 msgid "Address"
@@ -6827,6 +7935,18 @@ msgid "Signature"
 msgstr "Firma"
 
 msgctxt "SignVerifyMessageDialog|"
+msgid "Valid!"
+msgstr "¡Válida!"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Invalid!"
+msgstr "¡Inválida!"
+
+msgctxt "SignVerifyMessageDialog|"
+msgid "Message signature"
+msgstr "Firma del mensaje"
+
+msgctxt "SignVerifyMessageDialog|"
 msgid "Sign"
 msgstr "Firmar"
 
@@ -6837,6 +7957,10 @@ msgstr "Verificar"
 msgctxt "SignVerifyMessageDialog|"
 msgid "Error"
 msgstr "Error"
+
+msgctxt "SwapDialog|"
+msgid "Lightning Swap"
+msgstr "Intercambio Lightning"
 
 msgctxt "SwapDialog|"
 msgid "You send"
@@ -6853,6 +7977,22 @@ msgstr "Tarifa del servidor"
 msgctxt "SwapDialog|"
 msgid "Mining fee"
 msgstr "Comisión de minado"
+
+msgctxt "SwapDialog|"
+msgid "Add receiving capacity"
+msgstr "Agregar capacidad de recepción"
+
+msgctxt "SwapDialog|"
+msgid "Add sending capacity"
+msgstr "Agregar capacidad de envio"
+
+msgctxt "SwapDialog|"
+msgid "Choose swap provider"
+msgstr "Selecciona un proveedor de intercambio"
+
+msgctxt "SwapDialog|"
+msgid "Ok"
+msgstr "Aceptar"
 
 msgctxt "SwapDialog|"
 msgid "Cancel"
@@ -6874,13 +8014,41 @@ msgctxt "SweepDialog|"
 msgid "A few examples"
 msgstr "Ejemplos"
 
+msgctxt "SweepDialog|"
+msgid "Scan a private key"
+msgstr "Escanear una clave privada"
+
+msgctxt "SweepDialog|"
+msgid "Sweep..."
+msgstr "Barrido..."
+
 msgctxt "TermsOfUseWizard|"
 msgid "Next"
 msgstr "Siguiente"
 
 msgctxt "TxDetails|"
+msgid "On-chain Transaction"
+msgstr "Transacciones On-chain"
+
+msgctxt "TxDetails|"
 msgid "Transaction is unrelated to this wallet."
 msgstr "La transacción no está relacionada con esta cartera."
+
+msgctxt "TxDetails|"
+msgid "This transaction is still unconfirmed."
+msgstr "Esta transacción no está confirmada aún."
+
+msgctxt "TxDetails|"
+msgid "This transaction is not fully signed."
+msgstr "Esta transacción no está firmadas completamente."
+
+msgctxt "TxDetails|"
+msgid "Amount received onchain"
+msgstr "Cantidad recibida onchain"
+
+msgctxt "TxDetails|"
+msgid "Amount sent onchain"
+msgstr "Cantidad enviada onchain"
 
 msgctxt "TxDetails|"
 msgid "Amount received in channels"
@@ -6889,6 +8057,14 @@ msgstr "Cantidad recibida en canales"
 msgctxt "TxDetails|"
 msgid "Amount withdrawn from channels"
 msgstr "Cantidad retirada de canales"
+
+msgctxt "TxDetails|"
+msgid "Transaction fee"
+msgstr "Comisión de la transacción"
+
+msgctxt "TxDetails|"
+msgid "Transaction fee rate"
+msgstr "Tasa de comisión por transacción"
 
 msgctxt "TxDetails|"
 msgid "Status"
@@ -6907,20 +8083,60 @@ msgid "Label"
 msgstr "Etiqueta"
 
 msgctxt "TxDetails|"
+msgid "Technical properties"
+msgstr "Propiedades técnicas"
+
+msgctxt "TxDetails|"
+msgid "Mined at"
+msgstr "Minado en"
+
+msgctxt "TxDetails|"
 msgid "Transaction ID"
 msgstr "ID de la Transacción"
+
+msgctxt "TxDetails|"
+msgid "Inputs (%1)"
+msgstr "Entradas (%1)"
+
+msgctxt "TxDetails|"
+msgid "Outputs (%1)"
+msgstr "Salidas (%1)"
+
+msgctxt "TxDetails|"
+msgid "Bump fee..."
+msgstr "Aumentar tarifa..."
+
+msgctxt "TxDetails|"
+msgid "Cancel Tx..."
+msgstr "Cancelar transacción..."
+
+msgctxt "TxDetails|"
+msgid "Sign..."
+msgstr "Firmar..."
 
 msgctxt "TxDetails|"
 msgid "Sign"
 msgstr "Firmar"
 
 msgctxt "TxDetails|"
+msgid "Confirm signing transaction despite warnings?"
+msgstr "¿Confirmar firma de transacción a pesar de avisos?"
+
+msgctxt "TxDetails|"
 msgid "Broadcast"
 msgstr "Transmitir"
 
 msgctxt "TxDetails|"
+msgid "Share..."
+msgstr "Compartir..."
+
+msgctxt "TxDetails|"
 msgid "Save"
 msgstr "Guardar"
+
+msgctxt "TxDetails|"
+msgid "Remove..."
+msgstr "Eliminar..."
 
 msgctxt "TxDetails|"
 msgid "Transaction added to wallet history."
@@ -6938,6 +8154,22 @@ msgctxt "TxInput|"
 msgid "swap"
 msgstr "swap"
 
+msgctxt "TxInput|"
+msgid "accounting"
+msgstr "contabilidad"
+
+msgctxt "TxInput|"
+msgid "unknown amount"
+msgstr "cantidad desconocida"
+
+msgctxt "TxInput|"
+msgid "address unknown"
+msgstr "dirección desconocida"
+
+msgctxt "TxOutput|"
+msgid "accounting"
+msgstr "contabilidad"
+
 msgctxt "TxOutput|"
 msgid "swap"
 msgstr "swap"
@@ -6953,6 +8185,18 @@ msgstr "Si pierde su semilla, su dinero se perderá para siempre."
 msgctxt "WCConfirmSeed|"
 msgid "To make sure that you have properly saved your seed, please retype it here."
 msgstr "Para estar seguros de que has guardado correctamente tu semilla, por favor escríbela aquí."
+
+msgctxt "WCConfirmSeed|"
+msgid "Enter your seed"
+msgstr "Introduzca su semilla"
+
+msgctxt "WCCosignerKeystore|"
+msgid "Cosigner key"
+msgstr "Cosignatario de llave"
+
+msgctxt "WCCosignerKeystore|"
+msgid "Cosigner seed"
+msgstr "Cosignatario de semilla"
 
 msgctxt "WCCreateSeed|"
 msgid "Please save these %1 words on paper (order is important)."
@@ -7010,6 +8254,10 @@ msgctxt "WCHaveMasterKey|"
 msgid "You can also enter a public key (xpub) here, but be aware you will then create a watch-only wallet if all cosigners are added using public keys"
 msgstr "También puede ingresar una clave pública (xpub) aquí, pero tenga en cuenta que creará una cartera de solo observación si todos los cofirmantes se agregan usando claves públicas."
 
+msgctxt "WCHaveMasterKey|"
+msgid "Scan a master key"
+msgstr "Escanea una clave maestra"
+
 msgctxt "WCHaveSeed|"
 msgid "Electrum seeds are the default seed type."
 msgstr "Las semillas de Electrum son el tipo de semilla predeterminado."
@@ -7038,9 +8286,25 @@ msgctxt "WCHaveSeed|"
 msgid "Enter cosigner seed"
 msgstr "Ingrese semilla de Cosigner"
 
+msgctxt "WCHaveSeed|"
+msgid "Enter your seed"
+msgstr "Introduzca su semilla"
+
 msgctxt "WCImport|"
 msgid "Enter a list of Bitcoin addresses (this will create a watching-only wallet), or a list of private keys."
 msgstr "Introduce una lista de direcciones Bitcoin (esto creará una cartera de sólo lectura), o una lista de llaves privadas."
+
+msgctxt "WCImport|"
+msgid "Scan another address"
+msgstr "Escanear otra dirección"
+
+msgctxt "WCImport|"
+msgid "Scan another private key"
+msgstr "Escanear otra clave privada"
+
+msgctxt "WCImport|"
+msgid "Scan a private key or an address"
+msgstr "Escanea una clave privada o una dirección"
 
 msgctxt "WCKeystoreType|"
 msgid "Create a new seed"
@@ -7058,13 +8322,29 @@ msgctxt "WCKeystoreType|"
 msgid "Use a hardware device"
 msgstr "Utilizar un dispositivo de hardware"
 
+msgctxt "WCMultisig|"
+msgid "Number of cosigners: %1"
+msgstr "Número de cosignatarios: %1"
+
+msgctxt "WCMultisig|"
+msgid "Number of signatures: %1"
+msgstr "Número de firmas: %1"
+
 msgctxt "WCProxyConfig|"
 msgid "Proxy"
 msgstr "Proxy"
 
 msgctxt "WCScriptAndDerivation|"
+msgid "Invalid derivation path"
+msgstr "Ruta de derivación no válida"
+
+msgctxt "WCScriptAndDerivation|"
 msgid "Choose the type of addresses in your wallet."
 msgstr "Elija el tipo de direcciones en su cartera."
+
+msgctxt "WCScriptAndDerivation|"
+msgid "legacy (p2pkh)"
+msgstr "heredado (p2pkh)"
 
 msgctxt "WCScriptAndDerivation|"
 msgid "You can override the suggested derivation path."
@@ -7094,6 +8374,26 @@ msgctxt "WCWalletName|"
 msgid "Wallet name"
 msgstr "Nombre de la cartera"
 
+msgctxt "WCWalletPassword|"
+msgid "Enter password"
+msgstr "Introduzca la contraseña"
+
+msgctxt "WCWalletPassword|"
+msgid "Enter password (again)"
+msgstr "Introduce la contraseña (otra vez)"
+
+msgctxt "WCWalletPassword|"
+msgid "Strength"
+msgstr "Fuerza"
+
+msgctxt "WCWalletPassword|"
+msgid "Passwords don't match"
+msgstr "Las contraseñas no coinciden"
+
+msgctxt "WCWalletPassword|"
+msgid "Password too short"
+msgstr "Contraseña demasiado corta"
+
 msgctxt "WCWalletType|"
 msgid "What kind of wallet do you want to create?"
 msgstr "¿Qué tipo de cartera quieres crear?"
@@ -7119,8 +8419,20 @@ msgid "Configure Proxy"
 msgstr "Configurar Proxy"
 
 msgctxt "WalletDetails|"
+msgid "HD"
+msgstr "HD"
+
+msgctxt "WalletDetails|"
+msgid "Watch only"
+msgstr "Solo lectura"
+
+msgctxt "WalletDetails|"
 msgid "Encrypted"
 msgstr "Cifrado"
+
+msgctxt "WalletDetails|"
+msgid "HW"
+msgstr "HW"
 
 msgctxt "WalletDetails|"
 msgid "Lightning"
@@ -7135,12 +8447,36 @@ msgid "Name"
 msgstr "Nombre"
 
 msgctxt "WalletDetails|"
+msgid "Tap to show seed"
+msgstr "Tap para mostrar semilla"
+
+msgctxt "WalletDetails|"
 msgid "Seed Extension"
 msgstr "Extensión de semilla"
 
 msgctxt "WalletDetails|"
+msgid "Lightning Node ID"
+msgstr "ID nodo Lightning"
+
+msgctxt "WalletDetails|"
+msgid "2FA"
+msgstr "2FA"
+
+msgctxt "WalletDetails|"
+msgid "enabled"
+msgstr "habilitado"
+
+msgctxt "WalletDetails|"
+msgid "Remaining TX"
+msgstr "TX remanentes"
+
+msgctxt "WalletDetails|"
 msgid "unknown"
 msgstr "desconocido"
+
+msgctxt "WalletDetails|"
+msgid "Billing"
+msgstr "Facturación"
 
 msgctxt "WalletDetails|"
 msgid "Keystore"
@@ -7149,6 +8485,14 @@ msgstr "Almacén de claves"
 msgctxt "WalletDetails|"
 msgid "Keystore type"
 msgstr "Tipo de almacén de claves"
+
+msgctxt "WalletDetails|"
+msgid "Imported addresses"
+msgstr "Direcciones importadas"
+
+msgctxt "WalletDetails|"
+msgid "Imported keys"
+msgstr "Claves importadas"
 
 msgctxt "WalletDetails|"
 msgid "Master Public Key"
@@ -7179,12 +8523,28 @@ msgid "Sweep transaction"
 msgstr "Transacción de barrido"
 
 msgctxt "WalletMainView|"
+msgid "Sweep..."
+msgstr "Barrido..."
+
+msgctxt "WalletMainView|"
 msgid "Sweep"
 msgstr "Barrer"
 
 msgctxt "WalletMainView|"
 msgid "Channels"
 msgstr "Canales"
+
+msgctxt "WalletMainView|"
+msgid "Sign/Verify Message"
+msgstr "Firmar/Verificar mensaje"
+
+msgctxt "WalletMainView|"
+msgid "Sweep key(s)"
+msgstr "Barrer clave(s)"
+
+msgctxt "WalletMainView|"
+msgid "Other wallets"
+msgstr "Otras billeteras"
 
 msgctxt "WalletMainView|"
 msgid "Receive"
@@ -7199,6 +8559,10 @@ msgid "Error"
 msgstr "Error"
 
 msgctxt "WalletMainView|"
+msgid "Cannot save invoice"
+msgstr "No puede guardar factura"
+
+msgctxt "WalletMainView|"
 msgid "Payment failed"
 msgstr "Pago fallido"
 
@@ -7206,9 +8570,37 @@ msgctxt "WalletMainView|"
 msgid "You do not have enough on-chain funds to protect your Lightning channels."
 msgstr "No tiene suficientes fondos on-chain para proteger sus canales Lightning."
 
+msgctxt "WalletMainView|"
+msgid "Confirm Payment"
+msgstr "Confirmar pago"
+
+msgctxt "WalletMainView|"
+msgid "Could not sign tx"
+msgstr "No se pudo firmar la transacción"
+
 msgctxt "Wallets|"
 msgid "Wallets"
 msgstr "Carteras"
+
+msgctxt "Wallets|"
+msgid "search"
+msgstr "buscar"
+
+msgctxt "Wallets|"
+msgid "Current"
+msgstr "Actual"
+
+msgctxt "Wallets|"
+msgid "Active"
+msgstr "Activar"
+
+msgctxt "Wallets|"
+msgid "Not loaded"
+msgstr "Sin cargar"
+
+msgctxt "Wallets|"
+msgid "Create Wallet"
+msgstr "Crear billetera"
 
 msgctxt "Wizard|"
 msgid "Cancel"
@@ -7221,6 +8613,10 @@ msgstr "Atrás"
 msgctxt "Wizard|"
 msgid "Next"
 msgstr "Siguiente"
+
+msgctxt "Wizard|"
+msgid "Finish"
+msgstr "Finalizar"
 
 msgctxt "main|"
 msgid "Network"
@@ -7237,6 +8633,14 @@ msgstr "Acerca de"
 msgctxt "main|"
 msgid "Error"
 msgstr "Error"
+
+msgctxt "main|"
+msgid "Close Electrum?"
+msgstr "¿Cerrar Electrum?"
+
+msgctxt "main|"
+msgid "Payment succeeded"
+msgstr "Pago exitoso"
 
 msgctxt "main|"
 msgid "Payment failed"

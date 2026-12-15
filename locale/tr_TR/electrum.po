@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-19 08:27\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:51\n"
 "Last-Translator: \n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -22,8 +22,17 @@ msgstr ""
 "X-Crowdin-File: /electrum-client/messages.pot\n"
 "X-Crowdin-File-ID: 68\n"
 
+msgid "Something went wrong while executing Electrum."
+msgstr "Electrum'u çalıştırırken bir sorun oluştu."
+
 msgid "Sorry!"
 msgstr "Üzgünüm!"
+
+msgid "To help us diagnose and fix the problem, you can send us a bug report that contains useful debug information:"
+msgstr "Problemi öğrenip çözebilmemiz için bize problem hakkında bilgi veren bir sorun raporu gönderebilirsiniz:"
+
+msgid "Please briefly describe what led to the error (optional):"
+msgstr "Lütfen bu hataya nasıl ulaştığınızı kısaca açıklayın (isteğe bağlı):"
 
 msgid "Do you want to send this report?"
 msgstr "Bu raporu göndermek istiyor musunuz?"
@@ -31,11 +40,26 @@ msgstr "Bu raporu göndermek istiyor musunuz?"
 msgid "Do not enter sensitive/private information here. The report will be visible on the public issue tracker."
 msgstr "Buraya hassas/özel bilgi girmeyin. Rapor, genel sorun takipçisinde görülebilecektir."
 
+msgid "Missing report URL."
+msgstr "Hata URL'si bulunamadı."
+
+msgid "Thanks for reporting this issue!"
+msgstr "Bu sorunu rapor ettiğiniz için teşekkür ederiz!"
+
+msgid "You are most likely using an outdated version of Electrum. Please update."
+msgstr "Büyük ihtimalle Electrum'un güncel olmayan bir versiyonunu kullanıyorsunuz. Lütfen güncelleyin."
+
 msgid "  (No FX rate available)"
 msgstr "  (Döviz kuru yok)"
 
 msgid "No data"
 msgstr "Veri yok"
+
+msgid "FIXED"
+msgstr "DÜZELTİLDİ"
+
+msgid "Feerate"
+msgstr "İşlem ücreti oranı"
 
 msgid "ETA"
 msgstr "ETA, Hesaplanan Varış Zamanı :"
@@ -48,6 +72,15 @@ msgstr "Düşük komisyon"
 
 msgid "In the next block"
 msgstr "Sonraki blokta"
+
+msgid "Within one day"
+msgstr "Bir gün içinde"
+
+msgid "Within one week"
+msgstr "Bir hafta içinde"
+
+msgid "Within {} blocks"
+msgstr "{} blokları içinde"
 
 msgid "Target"
 msgstr "Hedef"
@@ -79,8 +112,65 @@ msgstr "Yapıştır"
 msgid "Select All"
 msgstr "Hepsini seç"
 
+msgid "Copy &Link Location"
+msgstr "Link & konumu kopyala"
+
+msgid "Cannot draw QR code"
+msgstr "QR kod oluşturulamadı"
+
+msgid "Not enough space available."
+msgstr "Yeterli depolama alanı bulunamadı."
+
+msgid "Warning: Third-party plugins have access to your wallet!"
+msgstr "Uyarı: Üçüncü taraf eklentilerin cüzdanına erişimi var!"
+
+msgid "Installing this plugin will grant third-party software access to your wallet. You must trust the plugin not to be malicious."
+msgstr "Bu eklentiyi indirmek üçüncü taraf yazılımlarına cüzdanının erişimini verecek. Eklentinin kötü niyetli olmadığından emin ol."
+
+msgid "You should at minimum check who the author of the plugin is, and be careful of imposters."
+msgstr "En azından eklentinin yaratıcısını kontrol etmeli ve dolandırıcılara karşı dikkatli olmalısın."
+
+msgid "Electrum will not be responsible in case of theft, loss of funds or privacy that might result from third-party plugins."
+msgstr "Electrum üçüncü taraf eklentilerinden kaynaklanabilecek hırsızlık, fon kaybı ve güvenlik açığı sorunlarından sorumlu olmayacaktır."
+
+msgid "To install this plugin, please enter your plugin authorization password"
+msgstr "Bu eklentiyi indirmek için lütfen eklenti yetkilendirme şifresini girin"
+
+msgid "In the Electrum mobile app, use the 'Send' button to scan this QR code."
+msgstr "Bu QR kodu okutmak için Electrum mobil uygulamasındaki 'gönder' butonunu kullanın."
+
+msgid "When you freeze an address, the funds in that address will not be used for sending bitcoins."
+msgstr "Bir adresi dondurursanız o adresteki fonlar bitcoin göndermek için kullanılmayacak."
+
+msgid "When you freeze a coin, it will not be used for sending bitcoins."
+msgstr "Bir coin'i dondurursanız o bitcoin göndermek için kullanılmayacak."
+
+msgid "Auto-connect"
+msgstr "Otomatik bağlantı"
+
+msgid "Connect only to a single server"
+msgstr "Sadece bir sunucuya bağlanın"
+
+msgid "Electrum will stay with the server you selected. It will warn you if your server is lagging."
+msgstr "Electrum seçtiğiniz sunucuda kalacak. Eğer sunucun hata verirse sizi uyarırız."
+
+msgid "Warning:"
+msgstr "Uyarı:"
+
 msgid "Wrong key type"
 msgstr "Yanlış anahtar türü"
+
+msgid "Unsupported wallet type"
+msgstr "Desteklenmeyen cüzdan tipi"
+
+msgid "If you force-close this channel, the funds you have in it will not be available for {} blocks."
+msgstr "Eğer bu kanalı zorla kapatırsanız içindeki fonlarınız {} blok için erişilebilir olmayacak."
+
+msgid "During that time, funds will not be recoverable from your seed, and may be lost if you lose your device."
+msgstr "Bu süre zarfında fonlar çekirdeğinizden kurtarılabilir olmayacak, ve eğer cihazınızı kaybederseniz onları da kaybedebilirsiniz."
+
+msgid "To prevent that, please save this channel backup."
+msgstr "Bunun önüne geçmek için lütfen bu kanal yedeklemesini kaydedin."
 
 msgid "Close Lightning channel?"
 msgstr "Lightining kanalını kapat?"
@@ -88,17 +178,38 @@ msgstr "Lightining kanalını kapat?"
 msgid "Could not close channel: "
 msgstr "Kanal kapatılamadı:"
 
+msgid "Minimum required amount: {}"
+msgstr "En az {} kadar gerekmektedir"
+
+msgid "Amount is above maximum channel size: {}"
+msgstr "Azami kanal boyutundan {} yüksek bir miktar"
+
+msgid "File not found"
+msgstr "Dosya bulunamadı"
+
 msgid "Could not read/write file"
 msgstr "Dosya okunamadı/yazılamadı"
 
 msgid "Could not open wallet: {}"
 msgstr "Cüzdan açılamadı: {}"
 
+msgid "There are still channels that are not fully closed"
+msgstr "Hala kapalı olmayan kanallar var"
+
+msgid "There are still coins present in this wallet. Really delete?"
+msgstr "Cüzdanda hala coinler bulunmakta. Yine de sil?"
+
 msgid "Really delete this wallet?"
 msgstr "Gerçekten bu cüzdanı silmek istiyor musunuz?"
 
 msgid "Problem deleting wallet"
 msgstr "Cüzdan silme sorunu"
+
+msgid "Error renaming wallet:\n"
+msgstr "Cüzdan yeniden isimlendirilemedi:\n"
+
+msgid "Payment in progress..."
+msgstr "Ödeme yapılıyor..."
 
 msgid "Error"
 msgstr "Hata"
@@ -348,9 +459,6 @@ msgstr "Birden fazla değişen adres kullan"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Bazı durumlarda, büyük ödemeler almak ve gönderilen adresini gizlemek için 3'e varan değişim adresi kullanın."
-
-msgid "This may result in higher transactions fees."
-msgstr "Bundan dolayı yüksek transfer ücreti ödemek durumunda kalabilirsiniz."
 
 msgid "You send"
 msgstr "Gönderdiniz"
@@ -1875,54 +1983,6 @@ msgstr "Yapım Tarihi"
 msgid "Bootloader"
 msgstr "ÖnYükleyici (Bootloader)"
 
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Cihaz iletişim hatası. Lütfen çıkarıp yeniden takın."
-
-msgid "Enter password:"
-msgstr "Parola girin:"
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "Başlatılmamış bir Digital Bitbox keşfedildi."
-
-msgid "Enter a new password below."
-msgstr "Aşağıya yeni bir şifre girin."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "ŞİFRENİZİ HATIRLAYIN!"
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Yeni bir cüzdan oluştururken yedekleme otomatik olarak kaydedilir."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Digital Bitbox parolanızı giriniz:"
-
-msgid "Incorrect password entered."
-msgstr "Yanlış parola girildi."
-
-msgid "Unexpected error occurred."
-msgstr "Beklenmeyen bir hata oluştu."
-
-msgid "Create a wallet using the current seed"
-msgstr "Tohum dan cüzdan oluşturma"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Digital Bitbox'ı Sil"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Digital Bitbox'u silmek istediğinizden emin misiniz?"
-
-msgid "Choose a backup file:"
-msgstr "Lütfen bir yedekleme dosyası seçiniz:"
-
-msgid "Could not sign message."
-msgstr "mesaj imzalanamadı."
-
-msgid "Could not sign message"
-msgstr "Mesaj imzalanamadı"
-
-msgid "(Touch {} of {})"
-msgstr "(Touch {} of {})"
-
 msgid "Confirm wallet address on your {} device"
 msgstr "{} Cihazınızda cüzdan adresini onayla"
 
@@ -2080,23 +2140,14 @@ msgstr "Sağ taraf"
 msgid "Bottom"
 msgstr "En Alt"
 
-msgid "{:d} words"
-msgstr "{:d} kelimeler"
-
-msgid "Choose Homescreen"
-msgstr "Ana ekran seçiniz"
-
-msgid "Homescreen"
-msgstr "Ana Ekran"
-
-msgid "Change..."
-msgstr "Değiştir..."
-
 msgid "Select backup type:"
 msgstr "Yedekleme türünü seçin"
 
 msgid "Super Shamir"
 msgstr "Süper Shamir"
+
+msgid "{:d} words"
+msgstr "{:d} kelimeler"
 
 msgid "Select recovery type:"
 msgstr "Kurtarma türünü seçin:"
@@ -2106,6 +2157,15 @@ msgstr "Matris"
 
 msgid "Firmware version too old."
 msgstr "Donanım yazılımı sürümü çok eski."
+
+msgid "Choose Homescreen"
+msgstr "Ana ekran seçiniz"
+
+msgid "Homescreen"
+msgstr "Ana Ekran"
+
+msgid "Change..."
+msgstr "Değiştir..."
 
 msgid "Error connecting to server"
 msgstr "Sunucuya bağlanmada hata"
@@ -2519,10 +2579,6 @@ msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "Bazı durumlarda, büyük ödemeler almak ve gönderilen adresini gizlemek için 3'e varan değişim adresi kullanın."
 
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Bundan dolayı yüksek transfer ücreti ödemek durumunda kalabilirsiniz."
-
 msgctxt "CpfpBumpFeeDialog|"
 msgid "Bump Fee"
 msgstr "İşlem ücretini artır"
@@ -2546,6 +2602,18 @@ msgstr "Toplam ücret"
 msgctxt "ExceptionDialog|"
 msgid "Sorry!"
 msgstr "Üzgünüm!"
+
+msgctxt "ExceptionDialog|"
+msgid "Something went wrong while executing Electrum."
+msgstr "Electrum'u çalıştırırken bir sorun oluştu."
+
+msgctxt "ExceptionDialog|"
+msgid "To help us diagnose and fix the problem, you can send us a bug report that contains useful debug information:"
+msgstr "Problemi öğrenip çözebilmemiz için bize problem hakkında bilgi veren bir sorun raporu gönderebilirsiniz:"
+
+msgctxt "ExceptionDialog|"
+msgid "Please briefly describe what led to the error (optional):"
+msgstr "Lütfen bu hataya nasıl ulaştığınızı kısaca açıklayın (isteğe bağlı):"
 
 msgctxt "ExceptionDialog|"
 msgid "Do you want to send this report?"
@@ -2582,6 +2650,10 @@ msgstr "ETA, Hesaplanan Varış Zamanı :"
 msgctxt "FeeMethodComboBox|"
 msgid "Mempool"
 msgstr "Bellek havuzu"
+
+msgctxt "FeeMethodComboBox|"
+msgid "Feerate"
+msgstr "İşlem ücreti oranı"
 
 msgctxt "FeePicker|"
 msgid "Target"
@@ -2883,14 +2955,6 @@ msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Seçenekler"
 
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "Bazı durumlarda, büyük ödemeler almak ve gönderilen adresini gizlemek için 3'e varan değişim adresi kullanın."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Bundan dolayı yüksek transfer ücreti ödemek durumunda kalabilirsiniz."
-
 msgctxt "ReceiveDetailsDialog|"
 msgid "Message"
 msgstr "Mesaj"
@@ -2982,6 +3046,14 @@ msgstr "Bağlandı"
 msgctxt "ServerConfigDialog|"
 msgid "Server settings"
 msgstr "Sunucu ayarları"
+
+msgctxt "ServerConnectModeComboBox|"
+msgid "Auto-connect"
+msgstr "Otomatik bağlantı"
+
+msgctxt "ServerConnectModeComboBox|"
+msgid "Connect only to a single server"
+msgstr "Sadece bir sunucuya bağlanın"
 
 msgctxt "ServerConnectWizard|"
 msgid "Next"

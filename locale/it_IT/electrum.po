@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: electrum\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-19 08:26+0000\n"
-"PO-Revision-Date: 2026-10-20 05:51\n"
+"POT-Creation-Date: 2026-12-15 15:50+0000\n"
+"PO-Revision-Date: 2026-12-15 15:50\n"
 "Last-Translator: \n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Qt-Contexts: true\n"
-"X-Electrum-SourceStringCount: 2759\n"
+"X-Electrum-SourceStringCount: 2735\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Crowdin-Project: electrum\n"
 "X-Crowdin-Project-ID: 20482\n"
@@ -1075,9 +1075,6 @@ msgstr "Usa indirizzi multipli per il resto"
 
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "In alcuni casi, usa fino a 3 indirizzi di resto per dividere grandi quantità di coin e offuscare l'indirizzo del destinatario."
-
-msgid "This may result in higher transactions fees."
-msgstr "Questo potrebbe risultare in una transazione con commissioni più elevate."
 
 msgid "Tools"
 msgstr "Utensili"
@@ -2556,6 +2553,9 @@ msgstr "Richieste di esportazione"
 msgid "Delete expired requests"
 msgstr "Elimina le richieste scadute"
 
+msgid "{} seconds"
+msgstr "{} secondi"
+
 msgid "Expiration period of your request."
 msgstr "Periodo di scadenza della richiesta."
 
@@ -3529,17 +3529,11 @@ msgstr "Cofirmatario"
 msgid "Keystore"
 msgstr "Keystore"
 
-msgid "Cannot disable keystore: You have active lightning channels"
-msgstr "Impossibile disabilitare il keystore: hai canali Lightning attivi"
-
 msgid "Disable keystore? This will make the keystore watching-only."
 msgstr "Disabilitare il keystore? In questo modo il keystore sarà in modalità di sola visualizzazione."
 
 msgid "Note that this will disable wallet file encryption, because it uses your hardware wallet device."
 msgstr "Tieni presente che questa operazione disabiliterà la crittografia dei file del portafoglio, poiché utilizza il dispositivo hardware del tuo portafoglio."
-
-msgid "Keystore not found in this wallet"
-msgstr "Keystore non trovato in questo portafoglio"
 
 msgid "Network and server configuration"
 msgstr "Configurazione di rete e server"
@@ -4359,123 +4353,6 @@ msgstr "Data della versione"
 msgid "Bootloader"
 msgstr "Bootloader"
 
-msgid "This device does not reveal xpubs corresponding to non-hardened paths"
-msgstr "Questo dispositivo non rivela gli xpub corrispondenti ai percorsi non protetti"
-
-msgid "Device communication error. Please unplug and replug your Digital Bitbox."
-msgstr "Errore di comunicazione con il dispositivo. Scollega e ricollega il Digital Bitbox."
-
-msgid "Enter the password used when the backup was created:"
-msgstr "Inserisci la password usata alla creazione del backup:"
-
-msgid "Password must have at least 4 characters."
-msgstr "La password deve essere come minimo di 4 caratteri."
-
-msgid "Enter password:"
-msgstr "Inserisci password:"
-
-msgid "Password must have less than 64 characters."
-msgstr "La password deve contenere meno di 64 caratteri."
-
-msgid "An uninitialized Digital Bitbox is detected."
-msgstr "È stato rilevato un Digital Bitbox non inizializzato."
-
-msgid "Enter a new password below."
-msgstr "Inserisci una nuova password qui sotto."
-
-msgid "REMEMBER THE PASSWORD!"
-msgstr "RICORDA LA PASSWORD!"
-
-msgid "You cannot access your coins or a backup without the password."
-msgstr "Non puoi accedere alle tue monete o ad un backup senza la password."
-
-msgid "A backup is saved automatically when generating a new wallet."
-msgstr "Un backup viene salvato automaticamente quando si genera una nuovo portafogli."
-
-msgid "Enter your Digital Bitbox password:"
-msgstr "Inserisci la password del tuo Digital Bitbox:"
-
-msgid "Incorrect password entered."
-msgstr "La password inserita è errata."
-
-msgid "Unexpected error occurred."
-msgstr "Si è verificato un errore inatteso."
-
-msgid "The Digital Bitbox is already seeded. Choose an option:"
-msgstr "Seed già applicato al tuo Digital Bitbox. Scegli un'opzione:"
-
-msgid "Create a wallet using the current seed"
-msgstr "Crea un portafogli usando il seed attuale"
-
-msgid "Erase the Digital Bitbox"
-msgstr "Cancella il Digital Bitbox"
-
-msgid "Full 2FA enabled. This is not supported yet."
-msgstr "2FA completo attivato. Questo non è ancora supportato."
-
-msgid "Choose how to initialize your Digital Bitbox:"
-msgstr "Scegli come inizializzare il tuo Digital Bitbox:"
-
-msgid "Generate a new random wallet"
-msgstr "Genera un nuovo portafogli casuale"
-
-msgid "Load a wallet from the micro SD card"
-msgstr "Carica un portafoglio dalla scheda microSD"
-
-msgid "Do not pair"
-msgstr "Non abbinare"
-
-msgid "Import pairing from the Digital Bitbox desktop app"
-msgstr "Importa l'abbinamento dall'app desktop Digital Bitbox"
-
-msgid "Mobile pairing options"
-msgstr "Opzioni di abbinamento dispositivi mobili"
-
-msgid "Are you sure you want to erase the Digital Bitbox?"
-msgstr "Sei sicuro di voler cancellare il Digital Bitbox?"
-
-msgid "To continue, touch the Digital Bitbox's light for 3 seconds."
-msgstr "Per proseguire, tocca la luce del Digital Bitbox per 3 secondi."
-
-msgid "To cancel, briefly touch the light or wait for the timeout."
-msgstr "Per annullare, tocca brevemente la luce o attendi il timeout."
-
-msgid "Choose a backup file:"
-msgstr "Scegli un file di backup:"
-
-msgid "Loading backup..."
-msgstr "Caricamento backup..."
-
-msgid "Could not sign message."
-msgstr "Impossibile firmare il messaggio."
-
-msgid "Signing message ..."
-msgstr "Firma messaggio..."
-
-msgid "To continue, touch the Digital Bitbox's blinking light for 3 seconds."
-msgstr "Per proseguire, tocca la luce lampeggiante del Digital Bitbox per 3 secondi."
-
-msgid "To cancel, briefly touch the blinking light or wait for the timeout."
-msgstr "Per annullare, tocca brevemente la luce lampeggiante o attendi il timeout."
-
-msgid "Could not sign message"
-msgstr "Impossibile firmare il messaggio"
-
-msgid "Signing large transaction. Please be patient ..."
-msgstr "Firma di transazione di grandi dimensioni. Porta pazienza..."
-
-msgid "(Touch {} of {})"
-msgstr "(Tocca {} di {})"
-
-msgid "This function is only available after pairing your {} with a mobile device."
-msgstr "Questa funzione è disponibile solo dopo aver accoppiato il tuo {} con un dispositivo mobile."
-
-msgid "This function is only available for p2pkh keystores when using {}."
-msgstr "Questa funzione è disponibile solo per keystore p2pkh usando {}."
-
-msgid "Device erased"
-msgstr "Dispositivo cancellato"
-
 msgid "Encryption and decryption are not implemented by {}"
 msgstr "La codifica e la decodifica non sono adottate da {}"
 
@@ -5042,39 +4919,6 @@ msgstr "Lato destro"
 msgid "Bottom"
 msgstr "Basso"
 
-msgid "Choose on your {} device where to enter your passphrase"
-msgstr "Scegli sul tuo {} il dispositivo dove inserire la password"
-
-msgid "{:d} words"
-msgstr "{:d} parole"
-
-msgid "Choose Homescreen"
-msgstr "Scegli schermata principale"
-
-msgid "Homescreen"
-msgstr "Schermata principale"
-
-msgid "Change..."
-msgstr "Cambia..."
-
-msgid "Required package 'PIL' is not available - Please install it."
-msgstr "I pacchetti 'PIL' richiesti non sono disponibili - Per favore installali."
-
-msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
-msgstr "Puoi impostare l'homescreen sul tuo dispositivo per personalizzarlo. Devi scegliere un'immagine bianca e nera monocroma {} x {}."
-
-msgid "Safe-T Setup"
-msgstr "Configurazione Safe-T"
-
-msgid ""
-"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
-"\n"
-"So please enter the words carefully!"
-msgstr ""
-"Ti sarà chiesto di inserire 24 parole indipendentemente dalla corretta lunghezza del tuo seed. Se inserisci una parola scorrettamente o ne fai lo spelling sbagliato, non puoi modificarla o tornare indietro - dovrai cominciare dall'inizio.\n"
-"\n"
-"Quindi per favore inserisci con attenzione le parole!"
-
 msgid "I understand that the Timelock Recovery plan will be broken if I keep using this wallet"
 msgstr "Comprendo che il piano di recupero Timelock non funzionerà correttamente se continuo a utilizzare questo portafoglio."
 
@@ -5249,6 +5093,9 @@ msgstr "Salva il PDF del piano di cancellazione..."
 msgid "Complete the initialization process on your {} device"
 msgstr "Completa il processo di inizializzazione sul tuo {} dispositivo"
 
+msgid "Choose on your {} device where to enter your passphrase"
+msgstr "Scegli sul tuo {} il dispositivo dove inserire la password"
+
 msgid "Please enter your passphrase on the {} device"
 msgstr "Inserisci la passphrase sul {} dispositivo"
 
@@ -5298,6 +5145,9 @@ msgstr "Super Shamir"
 msgid "Select seed/share length:"
 msgstr "Seleziona lunghezza seed/share:"
 
+msgid "{:d} words"
+msgstr "{:d} parole"
+
 msgid "Select seed length:"
 msgstr "Seleziona lunghezza del tuo seme:"
 
@@ -5322,8 +5172,20 @@ msgstr "Abilita la modalità senza seed"
 msgid "Firmware version too old."
 msgstr "Versione firmware troppo vecchia."
 
+msgid "Choose Homescreen"
+msgstr "Scegli schermata principale"
+
+msgid "Homescreen"
+msgstr "Schermata principale"
+
+msgid "Change..."
+msgstr "Cambia..."
+
 msgid "Required package 'PIL' is not available - Please install it or use the Trezor website instead."
 msgstr "Il pacchetto 'PIL' richiesto non è disponibile - Per favore installalo o usa il sito web Trezor piuttosto."
+
+msgid "You can set the homescreen on your device to personalize it.  You must choose a {} x {} monochrome black and white image."
+msgstr "Puoi impostare l'homescreen sul tuo dispositivo per personalizzarlo. Devi scegliere un'immagine bianca e nera monocroma {} x {}."
 
 msgid "Trezor Setup"
 msgstr "Installazione di Trezor"
@@ -5337,6 +5199,15 @@ msgstr ""
 
 msgid "Choose how you want to initialize your {}."
 msgstr "Scegli come vuoi inizializzare il tuo {}"
+
+msgid ""
+"You will be asked to enter 24 words regardless of your seed's actual length.  If you enter a word incorrectly or misspell it, you cannot change it or go back - you will need to start again from the beginning.\n"
+"\n"
+"So please enter the words carefully!"
+msgstr ""
+"Ti sarà chiesto di inserire 24 parole indipendentemente dalla corretta lunghezza del tuo seed. Se inserisci una parola scorrettamente o ne fai lo spelling sbagliato, non puoi modificarla o tornare indietro - dovrai cominciare dall'inizio.\n"
+"\n"
+"Quindi per favore inserisci con attenzione le parole!"
 
 msgid "Please enter your Google Authenticator code:"
 msgstr "Per favore inserisci il tuo codice Google Autenticator:"
@@ -5770,9 +5641,6 @@ msgstr "l'importo supera il valore massimo di {} del fornitore di scambio"
 msgid "Total swap costs are insane."
 msgstr "I costi totali dello scambio sono folli."
 
-msgid "Mining fee prepayment requested by the swap provider is insane."
-msgstr "La richiesta di pagamento anticipato delle commissioni di mining da parte del fornitore di swap è assurda."
-
 msgid "Swap amount outside of providers limits"
 msgstr "Importo dello scambio al di fuori dei limiti del fornitore"
 
@@ -5800,9 +5668,6 @@ msgstr "Trasferimento dello scambio non riuscito."
 msgid "Insufficient funds"
 msgstr "Fondi insufficienti"
 
-msgid "The fee for the transaction is higher than the funds gained from it."
-msgstr "La commissione per la transazione è superiore ai fondi ricavati dalla stessa."
-
 msgid "Dynamic fee estimates not available"
 msgstr "Stime commissioni dinamiche non disponibili"
 
@@ -5826,9 +5691,6 @@ msgstr "{} fa"
 
 msgid "in {}"
 msgstr "nel {}"
-
-msgid "{} seconds"
-msgstr "{} secondi"
 
 msgid "less than a minute"
 msgstr "meno di un minuto"
@@ -6134,18 +5996,6 @@ msgstr "Informazioni su Electrum"
 msgctxt "About|"
 msgid "Version"
 msgstr "Versione"
-
-msgctxt "About|"
-msgid "Protocol version"
-msgstr "Versione del protocollo"
-
-msgctxt "About|"
-msgid "Qt Version"
-msgstr "Versione Qt"
-
-msgctxt "About|"
-msgid "PyQt Version"
-msgstr "Versione PyQt"
 
 msgctxt "About|"
 msgid "License"
@@ -6702,10 +6552,6 @@ msgstr "Usa indirizzi multipli per il resto"
 msgctxt "ConfirmTxDialog|"
 msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
 msgstr "In alcuni casi, usa fino a 3 indirizzi di resto per dividere grandi quantità di coin e offuscare l'indirizzo del destinatario."
-
-msgctxt "ConfirmTxDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Questo potrebbe risultare in una transazione con commissioni più elevate."
 
 msgctxt "ConfirmTxDialog|"
 msgid "Inputs (%1)"
@@ -7694,18 +7540,6 @@ msgstr "Nuova commissione"
 msgctxt "RbfBumpFeeDialog|"
 msgid "Options"
 msgstr "Opzioni"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "Enable output value rounding"
-msgstr "Abilita arrotondamento valore di output"
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "In some cases, use up to 3 change addresses in order to break up large coin amounts and obfuscate the recipient address."
-msgstr "In alcuni casi, usa fino a 3 indirizzi di resto per dividere grandi quantità di coin e offuscare l'indirizzo del destinatario."
-
-msgctxt "RbfBumpFeeDialog|"
-msgid "This may result in higher transactions fees."
-msgstr "Questo potrebbe risultare in una transazione con commissioni più elevate."
 
 msgctxt "RbfBumpFeeDialog|"
 msgid "Inputs (%1)"
